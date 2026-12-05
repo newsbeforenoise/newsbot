@@ -1,0 +1,1482 @@
+{
+ "feeds": [
+  52,
+  58
+ ],
+ "fails": [
+  {
+   "ts": 1796340920.4859521,
+   "platform": "Facebook reel",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796341223.373413,
+   "platform": "Facebook reel",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796342436.166629,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796342719.0520175,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796349632.9098597,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796349923.3964565,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796353227.216575,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796353526.0256898,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796356829.8643758,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796357124.3662486,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796360426.5151799,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796360714.3171346,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796364033.2041392,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796364321.0610936,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796367631.3481052,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796367918.7418358,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796371231.1403115,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796371519.7449045,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796374834.0340607,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796375117.3609564,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796378430.4433475,
+   "platform": "Telegram",
+   "error": "network error: [Errno 104] Connection reset by peer"
+  },
+  {
+   "ts": 1796378430.4433475,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796378718.8063877,
+   "platform": "Telegram",
+   "error": "network error: [Errno 104] Connection reset by peer"
+  },
+  {
+   "ts": 1796378718.8063877,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796382034.1263275,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796382034.1263275,
+   "platform": "Facebook recap",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796382318.7000046,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796385631.1057742,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796385922.855583,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796389235.8432996,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796389518.2471864,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796391622.7636461,
+   "platform": "Telegram",
+   "error": "network error: [Errno 104] Connection reset by peer"
+  },
+  {
+   "ts": 1796392913.672181,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796392913.672181,
+   "platform": "Instagram",
+   "error": "HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  {
+   "ts": 1796393165.9280126,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796396431.3696504,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796396609.538453,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796400034.034043,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796400254.7675645,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796402721.8101754,
+   "platform": "Telegram",
+   "error": "network error: [Errno 104] Connection reset by peer"
+  },
+  {
+   "ts": 1796403634.893086,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796403925.898604,
+   "platform": "Telegram",
+   "error": "network error: [Errno 104] Connection reset by peer"
+  },
+  {
+   "ts": 1796403925.898604,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796407244.9113555,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796407244.9113555,
+   "platform": "YouTube",
+   "error": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of "
+  },
+  {
+   "ts": 1796407518.3900301,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796407518.3900301,
+   "platform": "YouTube",
+   "error": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of "
+  },
+  {
+   "ts": 1796410839.172544,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796411118.4690437,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796414428.6418173,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796414428.6418173,
+   "platform": "YouTube",
+   "error": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of "
+  },
+  {
+   "ts": 1796414718.380379,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796414718.380379,
+   "platform": "YouTube",
+   "error": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of "
+  },
+  {
+   "ts": 1796415324.6357062,
+   "platform": "Telegram",
+   "error": "network error: [Errno 104] Connection reset by peer"
+  },
+  {
+   "ts": 1796418027.7009954,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796418327.038993,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796421635.0835605,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796421635.0835605,
+   "platform": "YouTube",
+   "error": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of "
+  },
+  {
+   "ts": 1796421834.3502655,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796421834.3502655,
+   "platform": "YouTube",
+   "error": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of "
+  },
+  {
+   "ts": 1796422527.116895,
+   "platform": "Facebook recap",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796425226.9622245,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796425527.6338189,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796427024.7660203,
+   "platform": "Facebook reel",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796427317.3413208,
+   "platform": "Facebook reel",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796427619.0607975,
+   "platform": "Facebook reel",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796428831.796264,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796429121.3861835,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796436028.8640726,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796436326.2010252,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796439625.4156373,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796439916.17024,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796447117.9738967,
+   "platform": "Telegram",
+   "error": "network error: [Errno 104] Connection reset by peer"
+  },
+  {
+   "ts": 1796447117.9738967,
+   "platform": "Telegram",
+   "error": "network error: [Errno 104] Connection reset by peer"
+  },
+  {
+   "ts": 1796450427.121299,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796450719.740455,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796457628.906522,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796457920.268381,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796461225.941901,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796461517.135708,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796464833.508756,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796465123.8723211,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796472029.585396,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796472320.0406125,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796475625.5805259,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796475918.4114084,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796479231.3444057,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796479521.00211,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796482825.3455706,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796483117.9960027,
+   "platform": "Telegram",
+   "error": "network error: [Errno 104] Connection reset by peer"
+  },
+  {
+   "ts": 1796483117.9960027,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796486426.8072653,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796486719.830564,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796490026.017399,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796490315.4526093,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796493627.2079706,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796493952.2359474,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796497225.7315595,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796497516.8185127,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796500826.4915788,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796501116.7230268,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796504430.3881774,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796504718.2535124,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796508026.1164787,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796508026.1164787,
+   "platform": "YouTube",
+   "error": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of "
+  },
+  {
+   "ts": 1796508318.4820774,
+   "platform": "Facebook",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796508318.4820774,
+   "platform": "YouTube",
+   "error": "HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of "
+  },
+  {
+   "ts": 1796513423.3438008,
+   "platform": "Facebook reel",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  },
+  {
+   "ts": 1796513717.968969,
+   "platform": "Facebook reel",
+   "error": "HTTP 400: {\"error\":{\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn Mo"
+  }
+ ],
+ "digests": [
+  {
+   "ts": 1796342719.0520175,
+   "done": [
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1796344238.391232,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796346080.5591142,
+   "done": [
+    "Facebook",
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796347822.4808917,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796349923.3964565,
+   "done": [
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1796351423.6607664,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796353526.0256898,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796355025.058118,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796357124.3662486,
+   "done": [
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1796358625.0704222,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796360714.3171346,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796362224.8775463,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796364321.0610936,
+   "done": [
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1796365823.9936752,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796367918.7418358,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796369426.6098466,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796371519.7449045,
+   "done": [
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1796373026.4290197,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796375117.3609564,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796376626.5560453,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796378718.8063877,
+   "done": [
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1796380226.804445,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796382318.7000046,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796383830.427773,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796385922.855583,
+   "done": [
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1796387425.7755048,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796389518.2471864,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796391025.3481026,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796393165.9280126,
+   "done": [
+    "Threads",
+    "YouTube",
+    "Instagram"
+   ]
+  },
+  {
+   "ts": 1796394629.072425,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796396609.538453,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796398225.04863,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796400254.7675645,
+   "done": [
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1796401832.3177528,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796403925.898604,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796405426.325307,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796407518.3900301,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796409032.0198388,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796411118.4690437,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796412625.9861977,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796414718.380379,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796416225.7605643,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796418327.038993,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796419825.5252354,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796421834.3502655,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796423424.9540672,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796425527.6338189,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796427024.7660203,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796429121.3861835,
+   "done": [
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1796430625.3596725,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796432427.180438,
+   "done": [
+    "Facebook",
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796434222.8335428,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796436326.2010252,
+   "done": [
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1796437822.6053722,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796439916.17024,
+   "done": [
+    "Instagram"
+   ]
+  },
+  {
+   "ts": 1796448620.1623697,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796450719.740455,
+   "done": [
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1796457920.268381,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796459425.3194962,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796461517.135708,
+   "done": [
+    "Instagram"
+   ]
+  },
+  {
+   "ts": 1796463021.283381,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796465123.8723211,
+   "done": [
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1796470224.870944,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796472320.0406125,
+   "done": [
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1796473829.7460246,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796475918.4114084,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796477423.370139,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796479521.00211,
+   "done": [
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1796481029.7933106,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796483117.9960027,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796484624.167841,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796486719.830564,
+   "done": [
+    "Instagram",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1796488226.30528,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796490315.4526093,
+   "done": [
+    "Instagram"
+   ]
+  },
+  {
+   "ts": 1796491826.1789052,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796493952.2359474,
+   "done": [
+    "Instagram",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1796495425.398553,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796497516.8185127,
+   "done": [
+    "Instagram"
+   ]
+  },
+  {
+   "ts": 1796499024.8095431,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796501116.7230268,
+   "done": [
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1796502624.8061714,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796504718.2535124,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796506227.5706964,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1796508318.4820774,
+   "done": [
+    "Instagram"
+   ]
+  },
+  {
+   "ts": 1796513423.3438008,
+   "done": [
+    "Threads"
+   ]
+  }
+ ],
+ "reels": [
+  {
+   "ts": 1796341223.373413,
+   "done": [
+    "Instagram",
+    "Telegram",
+    "YouTube",
+    "Private"
+   ]
+  },
+  {
+   "ts": 1796427619.0607975,
+   "done": [
+    "Instagram",
+    "Telegram",
+    "YouTube",
+    "Private"
+   ]
+  }
+ ],
+ "followers_prev": {
+  "Telegram": 12,
+  "Instagram": 34,
+  "Facebook": 3,
+  "Threads": 1
+ },
+ "followers": {
+  "Telegram": 12,
+  "Instagram": 36,
+  "Facebook": 3,
+  "Threads": 1
+ },
+ "report_day": "2026-12-04",
+ "alarms": {
+  "fail:Facebook": 1796501116.7230268,
+  "fail:Telegram": 1796222128.9657762,
+  "fail:Facebook reel": 1796427619.0607975
+ },
+ "history": {
+  "2026-11-20": {
+   "followers": {
+    "Telegram": 7,
+    "Instagram": 12,
+    "Facebook": 2,
+    "Threads": 1
+   },
+   "posts": {
+    "Telegram": 416,
+    "Facebook": 41,
+    "Threads": 21,
+    "Instagram": 12,
+    "YouTube": 5
+   },
+   "fails": {
+    "Instagram": 7,
+    "Facebook": 4,
+    "Threads": 1,
+    "Telegram": 4
+   }
+  },
+  "2026-11-21": {
+   "followers": {
+    "Telegram": 9,
+    "Instagram": 12,
+    "Facebook": 2,
+    "Threads": 1
+   },
+   "posts": {
+    "Telegram": 48,
+    "Threads": 26,
+    "Facebook": 19,
+    "Instagram": 19,
+    "YouTube": 8
+   },
+   "fails": {
+    "YouTube": 2
+   }
+  },
+  "2026-11-22": {
+   "followers": {
+    "Telegram": 9,
+    "Instagram": 13,
+    "Facebook": 2,
+    "Threads": 1
+   },
+   "posts": {
+    "Telegram": 77,
+    "Facebook": 22,
+    "Instagram": 22,
+    "Threads": 37,
+    "YouTube": 10
+   },
+   "fails": {
+    "Threads weekly": 1,
+    "YouTube weekly": 1,
+    "YouTube": 2
+   }
+  },
+  "2026-11-23": {
+   "followers": {
+    "Telegram": 9,
+    "Instagram": 15,
+    "Facebook": 2,
+    "Threads": 1
+   },
+   "posts": {
+    "Telegram": 424,
+    "Facebook": 26,
+    "Threads": 50,
+    "Instagram": 23,
+    "YouTube": 9
+   },
+   "fails": {
+    "Telegram": 5,
+    "Instagram": 2,
+    "YouTube": 6
+   }
+  },
+  "2026-11-24": {
+   "followers": {
+    "Telegram": 10,
+    "Instagram": 19,
+    "Facebook": 3,
+    "Threads": 1
+   },
+   "posts": {
+    "Telegram": 354,
+    "Facebook": 26,
+    "Threads": 50,
+    "Instagram": 24,
+    "YouTube": 9
+   },
+   "fails": {
+    "Telegram": 2,
+    "YouTube": 6
+   }
+  },
+  "2026-11-25": {
+   "followers": {
+    "Telegram": 11,
+    "Instagram": 21,
+    "Facebook": 3,
+    "Threads": 1
+   },
+   "posts": {
+    "Telegram": 318,
+    "Facebook": 26,
+    "Threads": 50,
+    "Instagram": 23,
+    "YouTube": 9
+   },
+   "fails": {
+    "Instagram": 3,
+    "YouTube": 6
+   }
+  },
+  "2026-11-26": {
+   "followers": {
+    "Telegram": 11,
+    "Instagram": 24,
+    "Facebook": 3,
+    "Threads": 1
+   },
+   "posts": {
+    "Telegram": 205,
+    "Threads": 48,
+    "Facebook": 2,
+    "YouTube": 9,
+    "Instagram": 24
+   },
+   "fails": {
+    "Instagram": 3,
+    "Facebook": 45,
+    "Facebook recap": 2,
+    "YouTube": 6,
+    "Facebook reel": 3
+   }
+  },
+  "2026-11-27": {
+   "followers": {
+    "Telegram": 11,
+    "Instagram": 28,
+    "Facebook": 3,
+    "Threads": 1
+   },
+   "posts": {
+    "Telegram": 225,
+    "Threads": 47,
+    "Instagram": 23,
+    "YouTube": 9
+   },
+   "fails": {
+    "Facebook": 48,
+    "Facebook recap": 2,
+    "Instagram": 4,
+    "Telegram": 2,
+    "YouTube": 6,
+    "Facebook reel": 3,
+    "YouTube reel": 1
+   }
+  },
+  "2026-11-28": {
+   "followers": {
+    "Telegram": 11,
+    "Instagram": 29,
+    "Facebook": 3,
+    "Threads": 1
+   },
+   "posts": {
+    "Telegram": 53,
+    "Instagram": 21,
+    "Threads": 30,
+    "YouTube": 8,
+    "Facebook": 1
+   },
+   "fails": {
+    "Facebook": 40,
+    "Facebook reel": 3,
+    "YouTube reel": 1
+   }
+  },
+  "2026-11-29": {
+   "followers": {
+    "Telegram": 11,
+    "Instagram": 31,
+    "Facebook": 3,
+    "Threads": 2
+   },
+   "posts": {
+    "Telegram": 76,
+    "Instagram": 23,
+    "YouTube": 10,
+    "Threads": 35,
+    "Facebook": 1
+   },
+   "fails": {
+    "Facebook": 45,
+    "Facebook weekly": 1,
+    "Threads weekly": 1,
+    "YouTube weekly": 1,
+    "YouTube": 2,
+    "Facebook reel": 3,
+    "Instagram": 1
+   }
+  },
+  "2026-11-30": {
+   "followers": {
+    "Telegram": 12,
+    "Instagram": 32,
+    "Facebook": 3,
+    "Threads": 1
+   },
+   "posts": {
+    "Telegram": 386,
+    "Threads": 50,
+    "YouTube": 9,
+    "Instagram": 23,
+    "Facebook": 1
+   },
+   "fails": {
+    "Facebook": 46,
+    "Instagram": 2,
+    "Facebook recap": 2,
+    "YouTube": 6,
+    "Facebook reel": 3
+   }
+  },
+  "2026-12-01": {
+   "followers": {
+    "Telegram": 12,
+    "Instagram": 33,
+    "Facebook": 3,
+    "Threads": 1
+   },
+   "posts": {
+    "Telegram": 418,
+    "Threads": 50,
+    "Instagram": 23,
+    "YouTube": 9,
+    "Facebook": 1
+   },
+   "fails": {
+    "Facebook": 46,
+    "Instagram": 3,
+    "Facebook recap": 2,
+    "Telegram": 4,
+    "YouTube": 6,
+    "Instagram reel": 1,
+    "Facebook reel": 3
+   }
+  },
+  "2026-12-02": {
+   "followers": {
+    "Telegram": 12,
+    "Instagram": 34,
+    "Facebook": 3,
+    "Threads": 1
+   },
+   "posts": {
+    "Telegram": 313,
+    "Threads": 50,
+    "Instagram": 24,
+    "YouTube": 9,
+    "Facebook": 1
+   },
+   "fails": {
+    "Facebook": 46,
+    "Facebook recap": 2,
+    "Telegram": 4,
+    "Instagram": 2,
+    "YouTube": 6,
+    "Facebook reel": 3
+   }
+  },
+  "2026-12-03": {
+   "followers": {
+    "Telegram": 12,
+    "Instagram": 34,
+    "Facebook": 3,
+    "Threads": 1
+   },
+   "posts": {
+    "Telegram": 428,
+    "Threads": 50,
+    "Instagram": 22,
+    "YouTube": 9,
+    "Facebook": 1
+   },
+   "fails": {
+    "Facebook": 46,
+    "Telegram": 6,
+    "Instagram": 5,
+    "Facebook recap": 2,
+    "YouTube": 6,
+    "Facebook reel": 3
+   }
+  },
+  "2026-12-04": {
+   "followers": {
+    "Telegram": 12,
+    "Instagram": 36,
+    "Facebook": 3,
+    "Threads": 1
+   },
+   "posts": {
+    "Telegram": 357,
+    "Threads": 50,
+    "Instagram": 24,
+    "YouTube": 9,
+    "Facebook": 1
+   },
+   "fails": {
+    "Facebook": 47,
+    "Telegram": 6,
+    "Facebook recap": 2,
+    "Instagram": 1,
+    "YouTube": 6,
+    "Facebook reel": 3
+   }
+  }
+ }
+}

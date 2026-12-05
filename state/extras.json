@@ -1,0 +1,68 @@
+{
+ "bells": {
+  "in_open": "2026-12-04",
+  "in_close": "2026-12-04",
+  "us_open": "2026-12-04",
+  "us_close": "2026-12-04"
+ },
+ "cal": {
+  "events": [],
+  "fetched": 1796507802.7156086,
+  "sent": [
+   "1795613400|USD|Core PCE Price Index m/m",
+   "1795613400|USD|Prelim GDP q/q",
+   "1796000700|JPY|BOJ Gov Ueda Speaks",
+   "1796391000|USD|Average Hourly Earnings m/m",
+   "1796391000|USD|Non-Farm Employment Change",
+   "1796391000|USD|Unemployment Rate"
+  ],
+  "daily": "2026-12-04"
+ },
+ "spotlight": {
+  "count": 2,
+  "day": "2026-12-05",
+  "last": 1796509516.9742486,
+  "recent": [
+   {
+    "sym": "MSTR",
+    "ts": 1795285521.2578204
+   },
+   {
+    "sym": "BABA",
+    "ts": 1795306221.5235085
+   },
+   {
+    "sym": "BA",
+    "ts": 1795386318.1045213
+   },
+   {
+    "sym": "DIS",
+    "ts": 1795728019.301888
+   },
+   {
+    "sym": "AAPL",
+    "ts": 1795827027.0046802
+   },
+   {
+    "sym": "WMT",
+    "ts": 1795873218.7909114
+   },
+   {
+    "sym": "AMD",
+    "ts": 1795891223.124503
+   },
+   {
+    "sym": "PLTR",
+    "ts": 1795905026.1860402
+   },
+   {
+    "sym": "COIN",
+    "ts": 1796498120.0941136
+   },
+   {
+    "sym": "NIO",
+    "ts": 1796509516.9742486
+   }
+  ]
+ }
+}
