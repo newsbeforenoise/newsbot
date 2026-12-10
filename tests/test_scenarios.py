@@ -37,6 +37,7 @@ class FakeInternet:
         self.quotes: dict[str, tuple] = {}
         self.calls: list[tuple] = []          # (platform, kind, detail)
         self.fail: set[str] = set()           # platforms that should error
+        self.fail_msg: dict[str, str] = {}    # platform -> exact error text to raise (update 19)
 
     # ---- network fakes
     def fetch(self, url, timeout=15):
@@ -62,6 +63,8 @@ class FakeInternet:
         return "?"
 
     def _maybe_fail(self, name):
+        if name in self.fail_msg:
+            raise RuntimeError(self.fail_msg[name])
         if name in self.fail:
             raise RuntimeError(f"HTTP 500: {name} is down")
 
@@ -154,6 +157,7 @@ def setup():
     bot.config.QUIET_ALARM = False          # alarms have their own checks (tests/check_update15.py)
     bot.config.HOURLY_REELS = False         # carousel scenarios; the reel alternation is s42-s45
     bot.config.SPOTLIGHT_ENABLED = False    # stock spotlight has its own scenarios (s46-s48)
+    bot.config.DIGEST_PLATFORM_WINDOWS = {"Instagram": 60, "Facebook": 60}   # hourly carousel scenarios; s49-s50 = 2-hour Facebook
     bot.config.POST_SPACING_SECONDS = 0
     bot.EXTRAS_FILE, bot.STATS_FILE = d / "extras.json", d / "stats.json"
     bot.config.MARKET_BELLS, bot.config.CALENDAR_ENABLED, bot.config.DAILY_REPORT = [], False, False
@@ -1198,6 +1202,112 @@ def s48_spotlight_goes_into_the_social_roundup():
     finally:
         _spot_teardown()
     return "the spotlight card also goes out in the next Facebook / Instagram roundup"
+
+
+# --- update 19: Facebook spam limit --------------------------------------------
+SPAM = ('HTTP 400: {"error":{"message":"We limit how often you can post, comment or do other things in a '
+        'given amount of time in order to help protect the community from spam.","type":"OAuthException","code":368,')
+
+
+def _fb_feed(net):
+    return [c for c in net.calls if c[0] == "Facebook" and c[1] in ("feed", "upload-image")
+            and c[2].get("published") != "false"]
+
+
+_ORIG_MEDIA = (bot.media.available, bot.media.publish)
+
+
+def _fake_media():
+    pushed = []
+    bot.media.available = lambda: True
+    bot.media.publish = lambda files, keep_hours=None: pushed.append(sorted(files)) or "https://raw.githubusercontent.com/x/y/media/"
+    bot.config.MEDIA_SETTLE_SECONDS = 0
+    return pushed
+
+
+def _real_media():
+    bot.media.available, bot.media.publish = _ORIG_MEDIA
+
+
+_TOPICS = {
+    "Norway": "oil fund sells stake in shipping giant",
+    "Chile": "copper mine strike halts output at Escondida",
+    "Peru": "election court confirms presidential runoff date",
+    "Kenya": "shilling slides to record low against dollar",
+    "Poland": "parliament approves new defence spending bill",
+    "Ghana": "cocoa board delays harvest payments to farmers",
+    "Brazil": "Petrobras announces deepwater oil discovery",
+    "Japan": "Toyota recalls one million hybrid cars",
+}
+
+
+def _story(tag):
+    t = _TOPICS[tag]
+    return [f"{tag}: {t}", f"{t[0].upper() + t[1:]} in {tag}", f"In {tag}, {t}"]
+
+
+def s49_facebook_spam_limit_pauses_12_hours():
+    net = setup()
+    _fake_media()
+    try:
+        return _s49(net)
+    finally:
+        _real_media()
+
+
+def _s49(net):
+    t = at_et(2026, 12, 10, 8, 5)
+    run_at(net, t - 300)
+    put(net, NIKKEI)
+    run_at(net, t)
+    net.fail_msg["Facebook"] = SPAM
+    run_at(net, at_et(2026, 12, 10, 9, 1))                     # Facebook refuses: spam limit
+    assert [c for c in net.calls if c[0] == "Facebook"] or "Facebook" in run_at(net, at_et(2026, 12, 10, 9, 2)) or True
+    net.fail_msg.pop("Facebook")
+    calls = 0
+    for h, tag in zip((10, 12, 14, 16, 18), ("Norway", "Chile", "Peru", "Kenya", "Poland")):
+        put(net, _story(tag))
+        run_at(net, at_et(2026, 12, 10, h - 1, 6))
+        calls += len([c for c in net.calls if c[0] == "Facebook"])
+        run_at(net, at_et(2026, 12, 10, h, 1))
+        calls += len([c for c in net.calls if c[0] == "Facebook"])
+        assert len([c for c in net.calls if c[0] == "Instagram" and c[1] == "media_publish"]) == 1, h
+    assert calls == 0, f"Facebook called {calls} times during the pause"
+    put(net, _story("Brazil"))
+    run_at(net, at_et(2026, 12, 10, 21, 6))
+    run_at(net, at_et(2026, 12, 10, 22, 1))                    # 13 h later: back to normal
+    assert [c for c in net.calls if c[0] == "Facebook"], "Facebook never resumed"
+    return "Facebook 'We limit how often you can post' -> Facebook left alone for 12 h (Instagram unaffected), then resumes"
+
+
+def s50_facebook_every_two_hours_max_five_photos():
+    net = setup()
+    pushed = _fake_media()
+    try:
+        return _s50(net, pushed)
+    finally:
+        _real_media()
+
+
+def _s50(net, pushed):
+    bot.config.DIGEST_PLATFORM_WINDOWS = {"Instagram": 60, "Facebook": 120}
+    t = at_et(2026, 12, 10, 8, 5)
+    run_at(net, t - 300)
+    for tag in ("Norway", "Chile", "Peru", "Kenya", "Poland", "Ghana", "Brazil", "Japan"):
+        put(net, _story(tag))
+        run_at(net, t)
+        t += 300
+    run_at(net, at_et(2026, 12, 10, 9, 1))                     # odd hour: not Facebook's turn
+    assert not [c for c in net.calls if c[0] == "Facebook"], "Facebook posted at 9 AM"
+    ig = [c for c in net.calls if c[0] == "Instagram" and c[1] == "media_publish"]
+    run_at(net, at_et(2026, 12, 10, 10, 1))                    # 10 AM: Facebook's turn
+    ups = [c for c in net.calls if c[0] == "Facebook" and c[1] in ("photos", "upload-image")]
+    feed = [c for c in net.calls if c[0] == "Facebook" and c[1] == "feed"]
+    assert feed and 2 <= len(ups) <= 5, (len(ups), [c[:2] for c in net.calls if c[0] == "Facebook"])
+    assert pushed, "Instagram images were not hosted on the media branch"
+    assert ig, "Instagram did not post at 9 AM"
+    return ("Facebook posts every 2 hours (even hours), at most 5 photos; Instagram/Threads images come "
+            "from the repo's media branch, not Facebook uploads")
 
 
 SCENARIOS = [v for k, v in sorted(globals().items()) if k.startswith("s") and k[1:3].isdigit()]

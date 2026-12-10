@@ -447,16 +447,21 @@ IMAGE_DAILY_LIMITS = {"Facebook": 40, "Instagram": 25}   # only used if a platfo
 # Set DIGEST_PLATFORMS = [] to go back to one Facebook/Instagram post per headline.
 DIGEST_PLATFORMS = ["Facebook", "Instagram", "Threads"]   # update 13: Threads joins the roundup
 DIGEST_WINDOW_MINUTES = 30       # one roundup post every 30 minutes (Telegram stays instant)
-DIGEST_PLATFORM_WINDOWS = {"Instagram": 60, "Facebook": 60}   # update 16: Facebook + Instagram hourly  # was: update 13.2: Instagram posts hourly (stays well under its
+DIGEST_PLATFORM_WINDOWS = {"Instagram": 60, "Facebook": 120}   # update 19: Facebook every 2 hours (its spam limit)
                                               # ~50 posts/day cap and request budget); others every 30 min
 DIGEST_MIN_PRIORITY = 2          # 2 = markets + geopolitics; 3 = markets & price alerts only
 DIGEST_MAX_SLIDES = 10           # update 14: was 15 - per 30-min roundup (20 an hour); frees Meta's request budget for Instagram
-DIGEST_SLIDE_LIMITS = {"Instagram": 10, "Threads": 20}   # API maximums per post; the rest go in the caption
+DIGEST_SLIDE_LIMITS = {"Instagram": 10, "Threads": 20, "Facebook": 5}   # API maximums per post; the rest go in the caption
 DIGEST_SIMILAR_HOURS = 6         # a story already in a roundup in the last 6 h is never posted again, even reworded
 DIGEST_COVER = False             # False = slide 1 is the top headline itself (no summary cover slide)
 DIGEST_TIMEZONE = "America/New_York"   # hours & labels in Eastern time ("16:00–17:00 EST"); or "UTC", "Asia/Kolkata"
 DIGEST_MAX_ATTEMPTS = 2          # retries per platform if Facebook/Instagram is down (never on rate limits)
-DIGEST_RATE_LIMIT_COOLDOWN_HOURS = 2   # after "request limit reached", skip that platform's carousels this long
+DIGEST_RATE_LIMIT_COOLDOWN_HOURS = 2
+SPAM_LIMIT_COOLDOWN_HOURS = 12        # update 19: Facebook "We limit how often you can post" -> pause 12 h
+# update 19: where Instagram / Threads card images are hosted. "github" = the repo's `media` branch
+# (served from raw.githubusercontent.com, nothing uploaded to the Facebook Page); "facebook" = old way.
+MEDIA_HOST = "github"
+MEDIA_KEEP_HOURS = 6   # after "request limit reached", skip that platform's carousels this long
 DIGEST_SKIP_IF_NO_NEW = True     # no new headlines since the last carousel = post nothing that hour
 TELEGRAM_SILENT = True           # update 15: channel posts arrive silently, except 🔴 BREAKING and market
                                  # open/close bells (stops subscribers muting or leaving a busy channel)
@@ -615,7 +620,7 @@ DAILY_REPORT_AT = "21:00"
 # hour" reel on odd hours (1 PM, 3 PM, ...). The same reel goes to YouTube Shorts (covering the last
 # 2 hours). Fewer than HOURLY_REEL_MIN_STORIES headlines -> a normal carousel instead (YouTube waits).
 HOURLY_REELS = True
-HOURLY_REEL_PLATFORMS = ["Instagram", "Facebook", "YouTube"]
+HOURLY_REEL_PLATFORMS = ["Instagram", "YouTube"]   # update 19: Facebook keeps only the 6:30 PM daily reel
 HOURLY_REEL_EVERY_HOURS = 2       # 2 = every other hour (12 reels a day); 1 = reel every hour
 HOURLY_REEL_MIN_STORIES = 3
 HOURLY_REEL_STORIES = 10

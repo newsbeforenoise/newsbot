@@ -46,6 +46,7 @@ import extras  # noqa: E402
 import images  # noqa: E402
 import prices  # noqa: E402
 import spotlight  # noqa: E402
+import media  # noqa: E402
 import recap  # noqa: E402
 import daily_recap  # noqa: E402
 
@@ -1013,9 +1014,35 @@ def _host_slides(dg: dict, need_ids: bool = False) -> list[str]:
     if dg.get("urls") and (not need_ids or dg.get("photo_ids")):
         return dg["urls"]
     keys = dg.get("slide_keys") or [None] * len(dg["slides"])
+    if not need_ids and media.available():
+        # update 19: Instagram / Threads images are served from the repo's media branch,
+        # not uploaded to the Facebook Page (those uploads tripped Facebook's spam limit)
+        try:
+            urls, todo = [], {}
+            for i, (data, key) in enumerate(zip(dg["slides"], keys)):
+                hit = CARD_CACHE.get(key) if key else None
+                if hit and str(hit.get("url", "")).startswith("https://raw.githubusercontent.com/"):
+                    urls.append(hit["url"])
+                    continue
+                name = f"{int(time.time())}-{hashlib.sha1(data).hexdigest()[:16]}.jpg"
+                todo[name] = data
+                urls.append(name)
+            if todo:
+                base = media.publish(todo)
+                time.sleep(getattr(config, "MEDIA_SETTLE_SECONDS", 3))
+                urls = [u if u.startswith("https://") else base + u for u in urls]
+                for u, key in zip(urls, keys):
+                    if key:
+                        CARD_CACHE[key] = {**CARD_CACHE.get(key, {}), "url": u, "ts": time.time()}
+            dg["urls"] = urls
+            return urls
+        except Exception as e:  # noqa: BLE001  fall back to the old Facebook-hosted images
+            print(f"    ! media branch hosting failed, using Facebook hosting: {e}")
     ids, urls = [], []
     for data, key in zip(dg["slides"], keys):
         hit = CARD_CACHE.get(key) if key else None
+        if need_ids and hit and not hit.get("photo_id"):
+            hit = None                                  # a repo-hosted card: Facebook needs its own upload
         if hit and hit.get("url") and not (need_ids and hit.get("used_fb")):
             ids.append(hit.get("photo_id", ""))
             urls.append(hit["url"])
@@ -1030,6 +1057,10 @@ def _host_slides(dg: dict, need_ids: bool = False) -> list[str]:
 
 
 def post_facebook_digest(dg: dict) -> str:
+    n = config.DIGEST_SLIDE_LIMITS.get("Facebook", 10)
+    if len(dg["slides"]) > n:     # fewer photo uploads per post (each one counts toward Facebook's spam limit)
+        dg["slides"], dg["slide_keys"] = dg["slides"][:n], (dg.get("slide_keys") or [])[:n]
+        dg.pop("photo_ids", None)
     if len(dg["slides"]) == 1:
         pid, url, post_id = fb_photo(dg["slides"][0], published=True, message=dg["caption"])
         dg.setdefault("urls", [url])
@@ -1125,7 +1156,8 @@ DIGEST_POSTERS = {"Facebook": post_facebook_digest, "Instagram": post_instagram_
                   "Threads": post_threads_digest}
 
 RATE_LIMIT_MARKERS = ('"code":4,', '"code":17,', '"code":32,', '"code":613,', "request limit",
-                      "2207042", "2207051", "HTTP 429")
+                      "2207042", "2207051", "HTTP 429", '"code":368,', "We limit how often")
+SPAM_LIMIT_MARKERS = ('"code":368,', "We limit how often")    # Facebook's page spam limit (update 19)
 
 
 def is_rate_limit(err: Exception | str) -> bool:
@@ -1136,9 +1168,18 @@ def is_rate_limit(err: Exception | str) -> bool:
 
 
 def digest_cooldown_until(name: str) -> float:
-    last = max((f["ts"] for f in STATS.get("fails", [])
-                if f.get("platform") == name and is_rate_limit(f.get("error", ""))), default=0)
-    return last + config.DIGEST_RATE_LIMIT_COOLDOWN_HOURS * 3600 if last else 0
+    """After a rate-limit error, skip that platform for a while (reel failures count too).
+    Facebook's "We limit how often you can post" spam limit gets a much longer pause (update 19):
+    hammering it with retries is what keeps the page blocked."""
+    until = 0.0
+    for f in STATS.get("fails", []):
+        p, err = f.get("platform", ""), str(f.get("error", ""))
+        if p.split(" ")[0] != name or not is_rate_limit(err):
+            continue
+        spam = any(m.replace(" ", "") in err.replace(" ", "") for m in SPAM_LIMIT_MARKERS)
+        hours = getattr(config, "SPAM_LIMIT_COOLDOWN_HOURS", 12) if spam else config.DIGEST_RATE_LIMIT_COOLDOWN_HOURS
+        until = max(until, f["ts"] + hours * 3600)
+    return until
 
 
 def headline_key(text: str) -> str:
@@ -1903,6 +1944,10 @@ def run_recaps(now: float, dry: bool, posted: list, platforms: list[str]) -> Non
                 reel["done"] = list(config.REEL_PLATFORMS)
             reel["attempts"] += 1
             for name in targets:
+                if now < digest_cooldown_until(name):
+                    print(f"    - {name}: rate-limited recently, skipping its daily reel")
+                    reel["done"].append(name)
+                    continue
                 try:
                     pid = REEL_POSTERS[name][0](rl)
                     reel["done"].append(name)
