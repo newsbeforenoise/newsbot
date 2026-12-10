@@ -447,7 +447,7 @@ IMAGE_DAILY_LIMITS = {"Facebook": 40, "Instagram": 25}   # only used if a platfo
 # Set DIGEST_PLATFORMS = [] to go back to one Facebook/Instagram post per headline.
 DIGEST_PLATFORMS = ["Facebook", "Instagram", "Threads"]   # update 13: Threads joins the roundup
 DIGEST_WINDOW_MINUTES = 30       # one roundup post every 30 minutes (Telegram stays instant)
-DIGEST_PLATFORM_WINDOWS = {"Instagram": 60, "Facebook": 120}   # update 19: Facebook every 2 hours (its spam limit)
+DIGEST_PLATFORM_WINDOWS = {"Instagram": 120, "Facebook": 180}   # update 20: IG every 2 h; Facebook every 3 h (+ 4 reels) to stay under its spam limit
                                               # ~50 posts/day cap and request budget); others every 30 min
 DIGEST_MIN_PRIORITY = 2          # 2 = markets + geopolitics; 3 = markets & price alerts only
 DIGEST_MAX_SLIDES = 10           # update 14: was 15 - per 30-min roundup (20 an hour); frees Meta's request budget for Instagram
@@ -583,6 +583,46 @@ CLOSE_MOVERS_COUNT = 3
 # technical snapshot of one stock from STOCK_TICKERS that is near its 52-week high/low (or a big
 # 5-day mover): price vs range, 50/200-day averages, RSI, volume, and a signal count.
 # Never a buy/sell call - every post says "not financial advice".
+# --- Update 20: growth (Facebook / Instagram / Threads; Telegram unchanged) ---------------------------
+# Daily briefs at fixed times (weekdays) - a routine people can follow.
+BRIEFS_ENABLED = True
+BRIEF_PLATFORMS = ["Facebook", "Instagram", "Threads"]
+BRIEFS = [
+    {"key": "morning", "at": "08:45", "title": "Morning Brief", "emoji": "☀️", "emoji_text": "OVERNIGHT MARKETS",
+     "tags": ["#StockMarket", "#Nifty", "#Sensex", "#MarketNews", "#Investing"],
+     "symbols": [
+        {"symbol": "^NSEI", "name": "Nifty 50", "flag": "🇮🇳", "dp": 0},
+        {"symbol": "^BSESN", "name": "Sensex", "flag": "🇮🇳", "dp": 0},
+        {"symbol": "^N225", "name": "Nikkei 225", "flag": "🇯🇵", "dp": 0},
+        {"symbol": "^HSI", "name": "Hang Seng", "flag": "🇭🇰", "dp": 0},
+        {"symbol": "^GDAXI", "name": "DAX", "flag": "🇩🇪", "dp": 0},
+        {"symbol": "ES=F", "name": "S&P 500 futures", "flag": "🇺🇸", "dp": 0},
+        {"symbol": "CL=F", "name": "Crude oil", "flag": "🛢️", "dp": 2},
+        {"symbol": "BTC-USD", "name": "Bitcoin", "flag": "₿", "dp": 0}]},
+    {"key": "close", "at": "16:15", "title": "Closing Bell", "emoji": "🔔", "emoji_text": "WALL STREET CLOSE",
+     "tags": ["#StockMarket", "#WallStreet", "#SP500", "#Nasdaq", "#Investing"],
+     "symbols": [
+        {"symbol": "^GSPC", "name": "S&P 500", "flag": "🇺🇸", "dp": 0},
+        {"symbol": "^IXIC", "name": "Nasdaq", "flag": "🇺🇸", "dp": 0},
+        {"symbol": "^DJI", "name": "Dow Jones", "flag": "🇺🇸", "dp": 0},
+        {"symbol": "^VIX", "name": "VIX", "flag": "😨", "dp": 2},
+        {"symbol": "CL=F", "name": "Crude oil", "flag": "🛢️", "dp": 2},
+        {"symbol": "GC=F", "name": "Gold", "flag": "🥇", "dp": 0},
+        {"symbol": "BTC-USD", "name": "Bitcoin", "flag": "₿", "dp": 0},
+        {"symbol": "INR=X", "name": "USD/INR", "flag": "🇮🇳", "dp": 2}]},
+]
+# Questions at the end of Facebook / Instagram / Threads captions (comments boost reach); rotated.
+ENGAGE_QUESTIONS = [
+    "Which story matters most to you? 👇",
+    "Bullish or bearish after this? 👇",
+    "Did you see this coming? Tell us 👇",
+    "Which one moves your portfolio? 👇",
+    "What are you watching next? 👇",
+    "Good news or bad news for markets? 👇",
+]
+# Reels: 4 strong reels a day at fixed hours instead of every other hour.
+HOURLY_REEL_HOURS = [9, 13, 17, 21]
+
 SPOTLIGHT_ENABLED = True
 SPOTLIGHT_QUIET_MINUTES = 60      # no posts for this long -> spotlight
 SPOTLIGHT_GAP_HOURS = 3           # at most one every 3 hours
@@ -620,7 +660,7 @@ DAILY_REPORT_AT = "21:00"
 # hour" reel on odd hours (1 PM, 3 PM, ...). The same reel goes to YouTube Shorts (covering the last
 # 2 hours). Fewer than HOURLY_REEL_MIN_STORIES headlines -> a normal carousel instead (YouTube waits).
 HOURLY_REELS = True
-HOURLY_REEL_PLATFORMS = ["Instagram", "YouTube"]   # update 19: Facebook keeps only the 6:30 PM daily reel
+HOURLY_REEL_PLATFORMS = ["Instagram", "Facebook", "YouTube"]   # update 20: Facebook back in, 4 reels/day
 HOURLY_REEL_EVERY_HOURS = 2       # 2 = every other hour (12 reels a day); 1 = reel every hour
 HOURLY_REEL_MIN_STORIES = 3
 HOURLY_REEL_STORIES = 10

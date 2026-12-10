@@ -47,6 +47,7 @@ import images  # noqa: E402
 import prices  # noqa: E402
 import spotlight  # noqa: E402
 import media  # noqa: E402
+import briefs  # noqa: E402
 import recap  # noqa: E402
 import daily_recap  # noqa: E402
 
@@ -921,7 +922,7 @@ def queue_for_digest(p: dict, story: dict, now: float) -> dict:
 
 def platform_window(name: str) -> int:
     if name in reel_only_platforms():                # YouTube: everything since its last reel
-        return 60 * reel_every()
+        return reel_gap_minutes()
     return int(getattr(config, "DIGEST_PLATFORM_WINDOWS", {}).get(name, getattr(config, "DIGEST_WINDOW_MINUTES", 60)))
 
 
@@ -953,7 +954,9 @@ def build_digest(items: list[dict], minutes: int | None = None, end_ts: float | 
     head = (f"🕐 Global markets {span} ({window})" if len(items) > 1 else picked[0]["plain"])
     promo = getattr(config, "TELEGRAM_PROMO", "")
     swipe = ("Swipe for every headline ➡️" if len(slides) >= len(items) else "Swipe for the top headlines ➡️")
-    tail = " ".join(tags) + ("\n\n" + swipe if len(slides) > 1 else "") + "\nAutomated headline alerts. Not financial advice."
+    qs = getattr(config, "ENGAGE_QUESTIONS", [])
+    ask = ("💬 " + qs[int(end_ts or time.time()) // 3600 % len(qs)] + "\n\n") if qs else ""
+    tail = ask + " ".join(tags) + ("\n\n" + swipe if len(slides) > 1 else "") + "\nAutomated headline alerts. Not financial advice."
     # update 14: the caption lists EVERY headline that fits (slides are capped at DIGEST_MAX_SLIDES)
     ranked = sorted(items, key=lambda q: (q["priority"], q.get("focus", False), q["ts"]), reverse=True)
     budget = 2150 - len(head) - len(promo) - len(tail) - 60
@@ -1246,15 +1249,30 @@ def reel_every() -> int:
 
 
 def is_reel_slot(w0: datetime) -> bool:
-    """Reel turn: on the hour, every HOURLY_REEL_EVERY_HOURS (2 -> odd hours)."""
+    """Reel turn: on the hour at HOURLY_REEL_HOURS (update 20), else every HOURLY_REEL_EVERY_HOURS."""
+    if not getattr(config, "HOURLY_REELS", False) or w0.minute:
+        return False
+    hours = getattr(config, "HOURLY_REEL_HOURS", None)
+    if hours:
+        return w0.hour in hours
     e = reel_every()
-    return bool(getattr(config, "HOURLY_REELS", False)) and w0.minute == 0 and w0.hour % e == e - 1
+    return w0.hour % e == e - 1
+
+
+def reel_gap_minutes() -> int:
+    """Minutes between reels (YouTube's reel covers everything since the last one)."""
+    hours = sorted(getattr(config, "HOURLY_REEL_HOURS", None) or [])
+    if len(hours) >= 2:
+        return 60 * max(b - a for a, b in zip(hours, hours[1:] + [hours[0] + 24]))
+    return 60 * reel_every()
 
 
 def platform_due(name: str, w0: datetime) -> bool:
     """Is it this platform's turn to post at window start w0?"""
     if name in reel_only_platforms():
         return is_reel_slot(w0)
+    if name in getattr(config, "HOURLY_REEL_PLATFORMS", []) and is_reel_slot(w0):
+        return True                                  # a reel hour is always this platform's turn
     win = platform_window(name)
     if win <= int(getattr(config, "DIGEST_WINDOW_MINUTES", 60)):
         return True
@@ -1754,6 +1772,59 @@ def run_extras(now: float, dry: bool, posted: list, price_state: dict, platforms
             room -= 1
     cal["sent"] = cal.get("sent", [])[-300:]
     save(EXTRAS_FILE, st)
+
+
+# --- Daily briefs (update 20) -------------------------------------------------
+def run_briefs(now: float, dry: bool) -> None:
+    if not getattr(config, "BRIEFS_ENABLED", False):
+        return
+    local = datetime.fromtimestamp(now, _tz())
+    if local.weekday() >= 5:
+        return
+    ex = load(EXTRAS_FILE, {})
+    st = ex.setdefault("briefs", {})
+    on = set(digest_platforms())
+    for spec in config.BRIEFS:
+        bs = st.setdefault(spec["key"], {})
+        day = recap.due(spec["at"], config.DIGEST_TIMEZONE, bs.get("day", ""), now, window_hours=2)
+        if not day:
+            continue
+        if bs.get("pending") != day:
+            bs.update({"pending": day, "done": []})
+        targets = [n for n in config.BRIEF_PLATFORMS if n in on and n in DIGEST_POSTERS and n not in bs["done"]]
+        rows = briefs.rows_for(spec, prices.fetch_quote)
+        if len(rows) < 3:
+            print(f"  ! {spec['title']}: only {len(rows)} prices, trying again next run")
+            continue
+        log = load(RECAP_FILE, {"log": []}).get("log", [])
+        stories = [x["headline"] for x in recap.top_stories(log, now - 12 * 3600, now + 1, 3)]
+        hook = briefs.headline_of(rows, spec)
+        qs = getattr(config, "ENGAGE_QUESTIONS", ["What are you watching today? 👇"])
+        cap = briefs.caption(spec, rows, stories, hook, qs[local.toordinal() % len(qs)])
+        card = briefs.render(spec, rows, stories, local)
+        dg = {"slides": [card], "slide_keys": [f"brief|{spec['key']}|{day}"], "caption": cap["long"],
+              "count": 1, "window": spec["title"], "head": cap["short"],
+              "picked": [{"plain": cap["short"], "headline": hook}], "tags": spec.get("tags", [])}
+        print(f"\n=== {spec['title']} ({day}): {hook} ===")
+        if dry:
+            PREVIEW_DIR.mkdir(exist_ok=True)
+            (PREVIEW_DIR / f"brief_{spec['key']}.jpg").write_bytes(card)
+            bs["day"] = day
+            continue
+        for name in targets:
+            if now < digest_cooldown_until(name) or (name == "Threads" and now < threads_blocked_until(now)):
+                print(f"    - {name}: rate-limited recently, skipping the brief")
+                bs["done"].append(name)
+                continue
+            try:
+                pid = DIGEST_POSTERS[name](dict(dg))
+                print(f"    ✓ {name} brief {pid}")
+            except Exception as e:  # noqa: BLE001  one try only: never risk a duplicate brief
+                print(f"    ! {name} brief failed: {e}")
+                record_fail(name, e, now)
+            bs["done"].append(name)
+        bs["day"] = day
+    save(EXTRAS_FILE, ex)
 
 
 # --- Stock Spotlight (update 17): fills quiet hours / weekends -----------------
@@ -2359,6 +2430,10 @@ def main() -> int:
             print(f"  ! digest error: {e}")
     try:
         run_recaps(now, dry, posted, platforms)
+        try:
+            run_briefs(now, dry)
+        except Exception as e:  # noqa: BLE001  briefs must never break live posting
+            print(f"  ! briefs error: {e}")
     except Exception as e:  # noqa: BLE001  recaps must never break live posting
         print(f"  ! recap error: {e}")
     save(POSTED_FILE, posted)          # again: recaps/welcome add entries

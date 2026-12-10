@@ -157,6 +157,7 @@ def setup():
     bot.config.QUIET_ALARM = False          # alarms have their own checks (tests/check_update15.py)
     bot.config.HOURLY_REELS = False         # carousel scenarios; the reel alternation is s42-s45
     bot.config.SPOTLIGHT_ENABLED = False    # stock spotlight has its own scenarios (s46-s48)
+    bot.config.BRIEFS_ENABLED = False       # daily briefs: s52
     bot.config.DIGEST_PLATFORM_WINDOWS = {"Instagram": 60, "Facebook": 60}   # hourly carousel scenarios; s49-s50 = 2-hour Facebook
     bot.config.POST_SPACING_SECONDS = 0
     bot.EXTRAS_FILE, bot.STATS_FILE = d / "extras.json", d / "stats.json"
@@ -1007,6 +1008,7 @@ def _reel_setup(net, video_ok=True):
     bot.config.HOURLY_REELS = True
     bot.config.HOURLY_REEL_PLATFORMS = ["Instagram", "Facebook", "YouTube"]
     bot.config.HOURLY_REEL_EVERY_HOURS = 2
+    bot.config.HOURLY_REEL_HOURS = None       # these scenarios test the every-other-hour mode; s51 = fixed hours
     bot.config.HOURLY_REEL_MIN_STORIES = 3
     bot.config.DIGEST_PLATFORM_WINDOWS = {"Instagram": 60, "Facebook": 60}
     reels = []
@@ -1308,6 +1310,62 @@ def _s50(net, pushed):
     assert ig, "Instagram did not post at 9 AM"
     return ("Facebook posts every 2 hours (even hours), at most 5 photos; Instagram/Threads images come "
             "from the repo's media branch, not Facebook uploads")
+
+
+# --- update 20: fixed reel hours + daily briefs -----------------------------------
+def s51_four_reels_a_day_at_fixed_hours():
+    net = setup()
+    reels = _reel_setup(net)
+    bot.config.HOURLY_REEL_HOURS = [9, 13, 17, 21]
+    bot.config.HOURLY_REEL_PLATFORMS = ["Instagram", "Facebook", "YouTube"]
+    bot.config.DIGEST_PLATFORM_WINDOWS = {"Instagram": 120, "Facebook": 180}
+    try:
+        run_at(net, at_et(2026, 12, 10, 10, 30))
+        put(net, NIKKEI); put(net, VOLGOGRAD); put(net, MSFT)
+        run_at(net, at_et(2026, 12, 10, 11, 10))
+        run_at(net, at_et(2026, 12, 10, 12, 1))                 # 12: carousel time, no reel
+        assert not reels, reels
+        put(net, _story("Norway")); put(net, _story("Chile")); put(net, _story("Peru"))
+        run_at(net, at_et(2026, 12, 10, 12, 20))
+        run_at(net, at_et(2026, 12, 10, 13, 1))                 # 13: reel hour
+        assert sorted(n for n, _ in reels) == ["Facebook", "Instagram", "YouTube"], reels
+        assert not [c for c in net.calls if c[0] == "Facebook" and c[1] == "feed"], "Facebook carousel at a reel hour"
+    finally:
+        _reel_teardown()
+    return "reels only at 9 AM / 1 / 5 / 9 PM on Instagram + Facebook + YouTube; carousels in between"
+
+
+def s52_daily_briefs_once_each_weekday():
+    net = setup()
+    _fake_media()
+    bot.config.BRIEFS_ENABLED = True
+    old_dp = list(bot.config.DIGEST_PLATFORMS)
+    bot.config.DIGEST_PLATFORMS = ["Facebook", "Instagram", "Threads"]
+    quotes = {"^GSPC": (6000, 5940), "^IXIC": (20000, 19600), "^DJI": (44000, 44100), "^VIX": (15, 16),
+              "CL=F": (70, 69), "GC=F": (2600, 2590), "BTC-USD": (100000, 98000), "INR=X": (84.5, 84.4)}
+    orig = bot.prices.fetch_quote
+    bot.prices.fetch_quote = lambda sym: (quotes[sym][0], quotes[sym][1], 0) if sym in quotes else None
+    try:
+        run_at(net, at_et(2026, 12, 10, 16, 0))
+        run_at(net, at_et(2026, 12, 10, 16, 16))               # Closing Bell
+        ig = [c for c in net.calls if c[0] == "Instagram" and c[1] == "media_publish"]
+        fb = [c for c in net.calls if c[0] == "Facebook" and c[2].get("text", "").startswith("🔔 CLOSING BELL")]
+        th = [c for c in net.calls if c[0] == "Threads" and "Closing Bell" in c[2].get("text", "")]
+        assert ig and fb and th, ([c[:2] for c in net.calls], fb)
+        assert "Nasdaq jumps 2.0%" in fb[0][2]["text"] and "💬" in fb[0][2]["text"], fb[0][2]["text"]
+        assert not [c for c in net.calls if c[0] == "Telegram" and "CLOSING BELL" in c[2].get("text", "").upper()]
+        run_at(net, at_et(2026, 12, 10, 16, 21))
+        run_at(net, at_et(2026, 12, 10, 17, 30))
+        again = [c for c in net.calls if "Closing Bell" in str(c[2]) or "CLOSING BELL" in str(c[2])]
+        assert not again, "brief posted twice"
+        run_at(net, at_et(2026, 12, 12, 16, 16))                # Saturday: no brief
+        assert not [c for c in net.calls if "CLOSING BELL" in str(c[2]).upper()]
+    finally:
+        bot.prices.fetch_quote = orig
+        bot.config.BRIEFS_ENABLED = False
+        bot.config.DIGEST_PLATFORMS = old_dp
+        _real_media()
+    return "4:15 PM Closing Bell card on Facebook + Instagram + Threads (hook = biggest mover, ends with a question); once a day, weekdays only, not on Telegram"
 
 
 SCENARIOS = [v for k, v in sorted(globals().items()) if k.startswith("s") and k[1:3].isdigit()]

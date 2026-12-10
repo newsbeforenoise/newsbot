@@ -107,6 +107,33 @@ def frame_intro(title: str, subtitle: str, pill: str) -> bytes:
     return _png(img)
 
 
+def frame_hook(headline: str, pill: str, subtitle: str) -> bytes:
+    """update 20: reels open on the biggest story itself (the first second decides reach)."""
+    img, d = _canvas()
+    B, M = _fonts()
+    lg = _logo(150)
+    if lg:
+        img.paste(lg[0], ((RW - 150) // 2, 300), lg[1])
+    f_pill = B(34)
+    tw = d.textlength(pill, font=f_pill)
+    x = (RW - tw - 56) / 2
+    d.rounded_rectangle([x, 520, x + tw + 56, 590], radius=35, fill=(255, 70, 70))
+    d.text((x + 28, 531), pill, font=f_pill, fill=config.CARD_TEXT)
+    width = RW - 2 * images.MARGIN
+    for size in range(96, 50, -4):
+        f = B(size)
+        lines = images._wrap(d, headline, f, width)
+        if len(lines) * size * 1.2 <= 640:
+            break
+    y = 660
+    for ln in lines:
+        _centered(d, y, ln, f, config.CARD_TEXT)
+        y += int(size * 1.2)
+    _centered(d, y + 40, subtitle, M(40), config.CARD_ACCENT_MARKETS)
+    _centered(d, RH - 300, config.BRAND_NAME.upper(), M(36), config.CARD_TEXT)
+    return _png(img)
+
+
 def frame_story(item: dict, idx: int, total: int, label: str) -> bytes:
     from PIL import ImageDraw
     B, M = _fonts()
@@ -238,14 +265,18 @@ def build_hour_reel(items: list[dict], window: str, when: datetime) -> dict:
     top = sorted(items, key=lambda q: (q["priority"], q.get("focus", False), q["ts"]),
                  reverse=True)[: config.HOURLY_REEL_STORIES]
     n = len(top)
-    frames = [(frame_intro(f"Top {n}\nThis Hour", window, "MARKETS & WORLD"), config.REEL_INTRO_SECONDS)]
+    lead = top[0]["headline"].strip()
+    frames = [(frame_hook(lead, "BIG STORY", f"+ {n - 1} more stories · {window}" if n > 1 else window),
+               config.REEL_INTRO_SECONDS + 0.6)]
     for i, item in enumerate(top, 1):
         frames.append((frame_story(item, i, n, f"TOP {n} THIS HOUR"), config.HOURLY_REEL_STORY_SECONDS))
     frames.append((frame_outro(), config.REEL_OUTRO_SECONDS))
     video = make_video(frames, pick_track(when, hourly=True))
     plain = [q.get("plain") or q["headline"] for q in top]
     lines = [f"{i}. {h}" for i, h in enumerate(plain, 1)]
-    caption = (f"🎬 Top {n} stories ({window})\n\n" + "\n".join(lines)
+    qs = getattr(config, "ENGAGE_QUESTIONS", [])
+    ask = ("\n\n💬 " + qs[when.hour % len(qs)]) if qs else ""
+    caption = (f"🚨 {top[0]['headline'].strip()}\n\n🎬 Top {n} stories ({window})\n\n" + "\n".join(lines) + ask
                + "\n\n❤️ Like · ➕ Follow · 🔔 Subscribe " + config.BRAND_HANDLE
                + " for markets & world news before the noise.\n"
                + " ".join(config.REEL_HASHTAGS) + "\nAutomated headline alerts. Not financial advice.")
