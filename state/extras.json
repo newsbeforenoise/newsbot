@@ -1,0 +1,102 @@
+{
+ "bells": {
+  "in_open": "2026-12-11",
+  "in_close": "2026-12-11",
+  "us_open": "2026-12-11",
+  "us_close": "2026-12-11"
+ },
+ "cal": {
+  "events": [],
+  "fetched": 1797090329.9625607,
+  "sent": [
+   "1795613400|USD|Core PCE Price Index m/m",
+   "1795613400|USD|Prelim GDP q/q",
+   "1796000700|JPY|BOJ Gov Ueda Speaks",
+   "1796391000|USD|Average Hourly Earnings m/m",
+   "1796391000|USD|Non-Farm Employment Change",
+   "1796391000|USD|Unemployment Rate",
+   "1796650200|EUR|ECB President-Designate Hernandez de Cos Speaks",
+   "1796842800|USD|Federal Funds Rate",
+   "1796842800|USD|FOMC Economic Projections",
+   "1796842800|USD|FOMC Statement",
+   "1796844600|USD|FOMC Press Conference",
+   "1796909400|USD|Core CPI m/m",
+   "1796909400|USD|Core CPI y/y",
+   "1796909400|USD|CPI m/m",
+   "1796909400|USD|CPI y/y",
+   "1796972400|GBP|GDP m/m"
+  ],
+  "daily": "2026-12-11"
+ },
+ "spotlight": {
+  "count": 1,
+  "day": "2026-12-06",
+  "last": 1796595326.6669102,
+  "recent": [
+   {
+    "sym": "MSTR",
+    "ts": 1795285521.2578204
+   },
+   {
+    "sym": "BABA",
+    "ts": 1795306221.5235085
+   },
+   {
+    "sym": "BA",
+    "ts": 1795386318.1045213
+   },
+   {
+    "sym": "DIS",
+    "ts": 1795728019.301888
+   },
+   {
+    "sym": "AAPL",
+    "ts": 1795827027.0046802
+   },
+   {
+    "sym": "WMT",
+    "ts": 1795873218.7909114
+   },
+   {
+    "sym": "AMD",
+    "ts": 1795891223.124503
+   },
+   {
+    "sym": "PLTR",
+    "ts": 1795905026.1860402
+   },
+   {
+    "sym": "COIN",
+    "ts": 1796498120.0941136
+   },
+   {
+    "sym": "NIO",
+    "ts": 1796509516.9742486
+   },
+   {
+    "sym": "ORCL",
+    "ts": 1796595326.6669102
+   }
+  ]
+ },
+ "briefs": {
+  "morning": {
+   "pending": "2026-12-11",
+   "done": [
+    "Facebook",
+    "Instagram",
+    "Threads"
+   ],
+   "day": "2026-12-11"
+  },
+  "close": {
+   "pending": "2026-12-11",
+   "done": [
+    "Facebook",
+    "Instagram",
+    "Threads"
+   ],
+   "day": "2026-12-11"
+  }
+ }
+}
