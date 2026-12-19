@@ -1,0 +1,3195 @@
+{
+ "log": [
+  {
+   "ts": 1797628228.0725324,
+   "headline": "Kevin Warsh’s Battle Against Inflation Spells ‘Tough Love’ For Wall Street",
+   "credit": "FT",
+   "story_id": "28be75af7b98b281",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "FT World"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797628228.0725324,
+   "headline": "Kandal M Venture Receives Nasdaq Noncompliance Notice",
+   "credit": "Seeking Alpha",
+   "story_id": "554fe75ecd1812b9",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797628526.1123924,
+   "headline": "Eaton Vance Floating-Rate Income Trust Declares $0.074 Dividend",
+   "credit": "Seeking Alpha",
+   "story_id": "cee9c67181931d3b",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797628526.1123924,
+   "headline": "Virtus Diversified Income & Convertible Fund Declares $1.154 Dividend",
+   "credit": "Seeking Alpha",
+   "story_id": "a10c0ee18a6249ba",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797628526.1123924,
+   "headline": "Killam Apartment REIT Declares CAD 0.06 Dividend",
+   "credit": "Seeking Alpha",
+   "story_id": "87a0d04c799c528a",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797628526.1123924,
+   "headline": "Capitol Federal Financial Declares $0.04 Dividend",
+   "credit": "Seeking Alpha",
+   "story_id": "506246df9d30803b",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797628526.1123924,
+   "headline": "Fold Jumps 30% In After-Hours After Setting 1-For-25 Reverse Stock Split",
+   "credit": "Seeking Alpha",
+   "story_id": "cea0edeb10e519ed",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797628827.6859279,
+   "headline": "Anthropic Gains 12% As Nasdaq 100 Inclusion Approaches",
+   "credit": "Seeking Alpha",
+   "story_id": "209e9a2d0f33d2c1",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797628827.6859279,
+   "headline": "Nasdaq Adds 5.5% This Week As Wall Street Ends In The Green",
+   "credit": "Seeking Alpha",
+   "story_id": "84755a80b4201d70",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797628827.6859279,
+   "headline": "FF Robotics Gets Minimum Bid Price Deficiency Notice From Nasdaq",
+   "credit": "Seeking Alpha",
+   "story_id": "ccdf79785ffc0203",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797628827.6859279,
+   "headline": "France Adopts Pre-Election Budget, Warding Off Market Backlash",
+   "credit": "FT",
+   "story_id": "2c7214041f8cb23a",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Prime minister’s minority government survives confidence votes in the National Assembly after agreeing to more generous state pensions",
+   "countries": [
+    "FR"
+   ],
+   "sources": [
+    "FT World"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "FR"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797628827.6859279,
+   "headline": "Central & Eastern Europe Fund Declares $0.7515 Dividend",
+   "credit": "Seeking Alpha",
+   "story_id": "cee9c67181931d3b",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": true,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797628827.6859279,
+   "headline": "Japan's Defense Strategy Overhaul A 'Step In Right Direction': Pentagon Official",
+   "credit": "Nikkei",
+   "story_id": "c1fc6385ad82e086",
+   "priority": 2,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "JP",
+    "US"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "JP",
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797629120.423605,
+   "headline": "S&P 500 Logs Strong Weekly Advance As AI Stocks Fuel Rally",
+   "credit": "Seeking Alpha",
+   "story_id": "36d058c17c5f04b3",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797629120.423605,
+   "headline": "Franklin Templeton Raises Quarterly Dividend By 3% To $0.34/share",
+   "credit": "Seeking Alpha",
+   "story_id": "308fed3cb4aaa2e3",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797629120.423605,
+   "headline": "Growing Recession Fears Lurk In Stock-Yield Lockstep - Economist",
+   "credit": "Seeking Alpha",
+   "story_id": "b5e009a9ab47e0e0",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797629120.423605,
+   "headline": "Congress Is Poised To Take The Lead On AI Regulation In 2027",
+   "credit": "Bloomberg",
+   "story_id": "893625074fefa212",
+   "priority": 2,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Trump could complicate the push for guardrails.",
+   "countries": [],
+   "sources": [
+    "Bloomberg Politics"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797629432.7040637,
+   "headline": "Bumble Taps $300 Million Private Credit Loan For Take-Private",
+   "credit": "Bloomberg",
+   "story_id": "65ff8dba809ab2b6",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Bumble Inc., the dating app known for having women make the first move, has lined up a $300 million private credit loan to help newly formed Ithaca Holdings take it private.",
+   "countries": [],
+   "sources": [
+    "Bloomberg Tech"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797629432.7040637,
+   "headline": "Centrus Energy Climbs 8% Amid Broader Market Upswing",
+   "credit": "Seeking Alpha",
+   "story_id": "b0e605682ad31315",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797629432.7040637,
+   "headline": "Starwood Property Trust Declares $0.33 Dividend",
+   "credit": "Seeking Alpha",
+   "story_id": "cee9c67181931d3b",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": true,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797629432.7040637,
+   "headline": "Lumen Technologies Advances 10% Alongside Sector Rally",
+   "credit": "Seeking Alpha",
+   "story_id": "fef5545a25162199",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797629432.7040637,
+   "headline": "Permianville Royalty Trust Raises Monthly Dividend By 14.7% To $0.0109/share",
+   "credit": "Seeking Alpha",
+   "story_id": "cee9c67181931d3b",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": true,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797629432.7040637,
+   "headline": "Gas Bills To Rise By £237 A Year From January",
+   "credit": "BBC",
+   "story_id": "a21ed01fb67b7a24",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
+   "countries": [],
+   "sources": [
+    "BBC Business"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797629724.3828733,
+   "headline": "Goldman’s Chief Economist On Navigating Volatility",
+   "credit": "Bloomberg",
+   "story_id": "c2d1a47fb51e6d51",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "On this episode of the Odd Lots podcast, Goldman Sachs Chief Economist Jan Hatzius and Chief US Equity Strategist Ben Snider join Joe Weisenthal and Tracy Alloway to unpack how they make market predictions in an age of uncertainty. (Source: Bloomberg)",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Markets"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797629724.3828733,
+   "headline": "Token Cat Faces Nasdaq Deficiency Notice After 30-Day Price Breach",
+   "credit": "Seeking Alpha",
+   "story_id": "ccdf79785ffc0203",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": true,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797629724.3828733,
+   "headline": "Stocks Rise For Third Day But Micron Stalls Chip Rally",
+   "credit": "Investing.com",
+   "story_id": "f9eee6b5e6aaa607",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 2,
+   "summary": "US stocks closed higher for a third consecutive session on Friday, with the Dow Jones, S&P 500 and Nasdaq extending their rally. Gains in consumer discretionary stocks lifted Wall Street, while Micron's demand concerns dragged semiconductor shares lower. Nike also declined after missing revenue estimates and reporting a steep fall in China sales.",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Economic Times",
+    "Investing.com"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797629724.3828733,
+   "headline": "Joby Aviation Gains 13% As Peers Rally",
+   "credit": "Seeking Alpha",
+   "story_id": "c9beccb460f6e238",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797629724.3828733,
+   "headline": "EU At Impasse On Excluding Japan, South Korea From EV Parts Incentives",
+   "credit": "Nikkei",
+   "story_id": "1d8b8c6ed6f90ffc",
+   "priority": 2,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "EU",
+    "JP",
+    "KR"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "EU",
+     "JP",
+     "KR"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797630027.23809,
+   "headline": "Marijuana Stocks Plunge After Judge Recommends Against Rescheduling For Recreational Weed",
+   "credit": "WSJ",
+   "story_id": "738c333f7d41fa5c",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
+   "countries": [],
+   "sources": [
+    "MarketWatch"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797630027.23809,
+   "headline": "Luigi Mangione Sentenced To 35 Years In Prison In Killing Of UnitedHealthcare CEO",
+   "credit": "Guardian",
+   "story_id": "bb6a9036fcb98cdb",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 2,
+   "summary": "Prosecutors asked for life sentence after Mangione pleaded guilty to fatally shooting Brian Thompson Luigi Mangione sentencing – live Luigi Mangione has been sentenced to 35 years and five months in the New York City killing of Brian Thompson, CEO of the US health insurance giant UnitedHealthcare. Mangione, during the hearing in Manhattan federal court on Friday, responded to emotional statements from Thompson’s family by saying: “I feel for you – my apology is real.”",
+   "countries": [],
+   "sources": [
+    "Guardian World",
+    "Investing.com"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797630027.23809,
+   "headline": "Honda's Young New CEO Says Bosses Own Mistakes. Now He's The Boss",
+   "credit": "Nikkei",
+   "story_id": "62fe6ca038fa5830",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797630325.4382234,
+   "headline": "Anthropic Soars 12% To Close Above $2 Trillion Market Cap For The First Time",
+   "credit": "CNBC",
+   "story_id": "ba8d65cd26d730e3",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "CNBC"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797630325.4382234,
+   "headline": "Nasdaq Jumps ~6% For The Week As Tech Stocks Lead Rally",
+   "credit": "Seeking Alpha",
+   "story_id": "7506bfa4476edb41",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797630325.4382234,
+   "headline": "Anthropic Tops $2 Trillion, Nike Stock Eyes Its Worst Year Ever: This Week On Wall Street",
+   "credit": "Benzinga",
+   "story_id": "3bda61f6a9514483",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "By Tuesday night, the S&P 500 had almost nothing left to show for 2026, and the artificial intelligence trade looked out of buyers . Three days later, the index had its first weekly gain of December, and a company that went public a month ago was worth more than $2 trillion. The turn came Thursday. Anthropic PBC (NASDAQ:ANT) is in talks to raise about $17 billion in debt to buy Nvidia Corp. (NASDAQ: NVDA ) chips, easing a doubt that had followed the sector for two months: whether the buyers can keep paying. Nvidia jumped almost 12% that day, its best since Nov. 23, and the 16 largest U.S.-list",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Benzinga"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797630627.505116,
+   "headline": "Bitcoin Paper Losses Top $400 Billion After Painful Rout",
+   "credit": "Bloomberg",
+   "story_id": "d35c27bb3ee59ee2",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Bitcoin investors are sitting on more than $400 billion in paper losses after AI security concerns and fresh industry woes pushed the cryptocurrency to a nearly three-year low earlier this month. Bitcoin’s market value has grown substantially since the last downturn, meaning the sheer dollar scale of unrealized losses doesn’t necessarily reflect a comparable increase in financial distress — even with aggregate value down around $1.6 trillion from its October 2025 peak. Bloomberg News crypto reporter Emma Haidar speaks with hosts Tim Stenovec and Alexis Christoforous. (Source: Bloomberg)",
+   "countries": [],
+   "sources": [
+    "Bloomberg Tech"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797630627.505116,
+   "headline": "NuScale Power Climbs 16% Alongside Broader Market Gains",
+   "credit": "Seeking Alpha",
+   "story_id": "c29223256769e343",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797630925.29449,
+   "headline": "Bessent Spoke To Nvidia Board On Security, Company Tells Senator",
+   "credit": "Bloomberg",
+   "story_id": "726316fb47273c23",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Treasury Secretary Scott Bessent spoke to Nvidia Corp.’s board while the firm weighed reinstating Jensen Huang as its chief executive officer, according to a letter the board sent to Senator Cory Booker.",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Politics"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797631828.518907,
+   "headline": "Trump Floats Potential Meeting With North Korea’s Kim Next Year",
+   "credit": "Bloomberg",
+   "story_id": "b4f0381d9d3e0a50",
+   "priority": 2,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "President Donald Trump said he may meet with North Korean leader Kim Jong Un next year, reiterating his desire to reengage with the reclusive regime while suggesting US troops could exit South Korea if the two countries can’t work out a “fair” deal.",
+   "countries": [
+    "US",
+    "KP"
+   ],
+   "sources": [
+    "Bloomberg Politics"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "US",
+     "KP"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797632129.012792,
+   "headline": "US Stocks Extend Gains On AI Optimism",
+   "credit": "Bloomberg",
+   "story_id": "ccd21ee3445698f3",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "US equities were headed for a third day of gains on Friday, extending their dramatic rebound as fears eased over the sustainability of the artificial intelligence trade. The Trump administration has added Megaspeed International and dozens of other firms to a government blacklist as part of a broader export control crackdown. Goldman Sachs is facing congressional scrutiny over a series of lucrative Pentagon-related deals amid concerns about potential conflicts of interest. Plus - Betterment CEO Sarah Levy joins to discuss the firm’s annual Retirement Readiness Report. All on the latest edition",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Politics"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797632129.012792,
+   "headline": "Principal Real Estate Income Fund Renews Share Buyback Program",
+   "credit": "Investing.com",
+   "story_id": "d5e925f3c17e2129",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 2,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Investing.com",
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797632129.012792,
+   "headline": "ChargePoint Extends Recent Rally With Another 14% Advance",
+   "credit": "Seeking Alpha",
+   "story_id": "8153767fe6a2078e",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797632724.1530082,
+   "headline": "Opportunity Bancorp CEO To Retire In May 2027, President To Succeed",
+   "credit": "Investing.com",
+   "story_id": "b7675776ebe0685a",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 2,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Investing.com",
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797632724.1530082,
+   "headline": "Trump Brings Bessent, Lutnick In For ‘Unity’ Meeting Amid Feud",
+   "credit": "Bloomberg",
+   "story_id": "f0d438c61b98b0e8",
+   "priority": 2,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "President Donald Trump said he met Friday with Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick to smooth out a brewing fight over the controversy about Nvidia Corp. chips evading restrictions and reaching China.",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Politics"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797633027.974664,
+   "headline": "Goldman’s Top Analysts On Why They Expect Lower Inflation In 2027",
+   "credit": "Bloomberg",
+   "story_id": "c7607f95833155ad",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "On this episode of the Odd Lots podcast, Goldman Sachs Chief Economist Jan Hatzius and Chief US Equity Strategist Ben Snider join Joe Weisenthal and Tracy Alloway to share their forecast for 2027 and why they see a much lower inflation. (Source: Bloomberg)",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Markets"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797633027.974664,
+   "headline": "Judge Orders Trump Tariff Refunds In Class Action Opposed By US",
+   "credit": "Bloomberg",
+   "story_id": "c20df2da82cda793",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "A trade judge ordered the US government to process tariff refunds for tens of thousands of importers covered by a class action opposed by the Justice Department, teeing up potential new litigation over billions of dollars in levies that the Supreme Court found unlawful.",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Politics"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797633027.974664,
+   "headline": "Trump Refers To China As Top Chipmaker In Slight To Taiwan",
+   "credit": "Bloomberg",
+   "story_id": "2f01b1ca641e75f0",
+   "priority": 2,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "President Donald Trump named China as the global center of semiconductor manufacturing, in a subtle blow to Taiwan’s reputation as a global chipmaking hub and status as a self-governing democracy.",
+   "countries": [
+    "US",
+    "CN",
+    "TW"
+   ],
+   "sources": [
+    "Bloomberg Politics"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "US",
+     "CN",
+     "TW"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797633322.156641,
+   "headline": "Guggenheim’s Siegel On Nike Earnings, Turnaround Plans",
+   "credit": "Bloomberg",
+   "story_id": "1755e56922bcc90f",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Simeon Siegel, Senior Retail and E-Commerce Analyst at Guggenheim Securities, discusses financial restructuring measures discussed at Nike’s Investor Day and earnings call, including whether they could improve the bottom line even if they do not lift sales. Siegel says compelling products are essential to fixing the brand, while also acknowledging the need to improve profitability. He speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Tech"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797633322.156641,
+   "headline": "Carnival Forecasts 2027 Net Income Of $3.4B On 3.2% Normalized Yield Growth And 1.8% Unit Cost Growth",
+   "credit": "Seeking Alpha",
+   "story_id": "507680bf4873a7c8",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797633927.3484652,
+   "headline": "Gold Resumes Sharp Slide On Fed Rate-Hike Outlook",
+   "credit": "Seeking Alpha",
+   "story_id": "34509776532a6100",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797633927.3484652,
+   "headline": "JD Sports CEO On Shopping Trends, Retail Outlook",
+   "credit": "Bloomberg",
+   "story_id": "26aa6cba6ad38851",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "JD Sports CEO Régis Schultz sat down with Bloomberg’s Romaine Bostick to discuss the brands consumers are buying this holiday season, how they’re shopping and how the company is adjusting to the changing consumer. (Source: Bloomberg)",
+   "countries": [],
+   "sources": [
+    "Bloomberg Tech"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797633927.3484652,
+   "headline": "Sparta Capital CEO Resigns",
+   "credit": "Seeking Alpha",
+   "story_id": "5ba026f8a31afe9e",
+   "priority": 3,
+   "focus": false,
+   "breaking": true,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797634523.431321,
+   "headline": "Gopuff CEO On Partnership With Influencer IShowSpeed",
+   "credit": "Bloomberg",
+   "story_id": "b338b246c6153f65",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Gopuff Co-Founder and Co-CEO Yakir Gola discusses the company’s partnership with streamer IShowSpeed and sneaker brand Balun to launch a $60 shoe line in the U.S. through GoPuff’s app and website. GoPuff is the retailer of record, using its fulfillment centers, delivery network, technology and customer base to sell and deliver the shoes, with some orders arriving in as little as 10 minutes. Gola speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)",
+   "countries": [],
+   "sources": [
+    "Bloomberg Markets"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797634523.431321,
+   "headline": "Mark Walter’s Insurers Get Credit Ratings Downgraded By AM Best",
+   "credit": "Bloomberg",
+   "story_id": "98178668ee92d534",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "AM Best downgraded the credit ratings of Mark Walter’s insurers, with analysts warning they expect the firms’ “risk profile to remain elevated into the second half of 2027.”",
+   "countries": [],
+   "sources": [
+    "Bloomberg Markets"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797634833.9077811,
+   "headline": "US Soldier Who Bet On Maduro Capture Convicted In Polymarket Trading Case",
+   "credit": "FT",
+   "story_id": "8228b105e7925da6",
+   "priority": 2,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
+   "countries": [
+    "US",
+    "VE"
+   ],
+   "sources": [
+    "FT World"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "US",
+     "VE"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797635141.5548787,
+   "headline": "Closing Out 2026, Riding Out Volatility, ‘Cash-Maxxxing’",
+   "credit": "Bloomberg",
+   "story_id": "0ee4a811f76f5ed7",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Bloomberg Money takes the pulse of your financial life, powered by the reporting of our global newsroom. Today's guests: Morgan Stanley Wealth Management CIO Lisa Shalett and Datatrek Research Co-Founder Nick Colas. (Source: Bloomberg)",
+   "countries": [],
+   "sources": [
+    "Bloomberg Markets"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797635426.6309466,
+   "headline": "Trump Threatens To Withdraw Troops From Korea Over Trade Deficit",
+   "credit": "Bloomberg",
+   "story_id": "9c26be1776bf0349",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 2,
+   "summary": "President Donald Trump warned he will pull American troops from South Korea if no deal is reached to address the US trade deficit with the Asian nation, seeking to tie the two countries’ military alliance to their trade relationship.",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Politics",
+    "Investing.com"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797635426.6309466,
+   "headline": "United Nations Expected To Name Guyanese Diplomat Interim Chief",
+   "credit": "Bloomberg",
+   "story_id": "233100d57c54fcaf",
+   "priority": 2,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "The United Nations is expected to appoint Guyanese diplomat Catherine Pollard to serve as interim secretary-general for two months as it continues to seek a new permanent leader, two diplomats familiar with the matter said.",
+   "countries": [],
+   "sources": [
+    "Bloomberg Politics"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797636042.1949189,
+   "headline": "Canada, US ‘Almost There’ On Tariff Deal, Carney Tells CBC",
+   "credit": "Bloomberg",
+   "story_id": "eb352c5a2f7492d7",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Prime Minister Mark Carney told Canada’s public broadcaster that his government is edging closer to a deal with the US to reduce tariffs.",
+   "countries": [
+    "CA",
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Politics"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "CA",
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797636042.1949189,
+   "headline": "Anthropic Is Now In Rarefied Air As Stock Surge Pushes Valuation Above $2 Trillion",
+   "credit": "WSJ",
+   "story_id": "ba8d65cd26d730e3",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "MarketWatch"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": true,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797636042.1949189,
+   "headline": "Michaels CEO On Seasonal Crafts And Analog Experiences",
+   "credit": "Bloomberg",
+   "story_id": "59dd1fe2429458cd",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Michaels CEO David Boone said seasonal craft sales are up 20% as consumers embrace an “analog lifestyle” and seek to reduce screen time. He described the shift, which has been developing for roughly 18 months, as an ongoing trend, with Gen Z and younger consumers among the fastest-growing age groups in Michaels’ business. He speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)",
+   "countries": [],
+   "sources": [
+    "Bloomberg Markets"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797636321.3655734,
+   "headline": "Oracle-OpenAI Data Center Gas Pipeline Delayed For Three Months",
+   "credit": "Bloomberg",
+   "story_id": "21e34454284b5941",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "The natural gas pipeline needed to power a massive data center that Oracle Corp. is building for OpenAI in New Mexico has been delayed by another three months.",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Tech"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797636321.3655734,
+   "headline": "US Soldier Found Guilty Of Wire Fraud In $400,000 Bet On Maduro's Ouster",
+   "credit": "BBC",
+   "story_id": "8228b105e7925da6",
+   "priority": 2,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 2,
+   "summary": "A US soldier who made bets on Polymarket tied to the capture of then-Venezuelan President Nicolás Maduro was found guilty of wire fraud and acquitted of other charges in the first criminal trial over alleged insider trading on a prediction market.",
+   "countries": [
+    "US",
+    "VE"
+   ],
+   "sources": [
+    "BBC World",
+    "Bloomberg Markets"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "US",
+     "VE"
+    ],
+    "followup": true,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797636635.8567462,
+   "headline": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+   "credit": "Bloomberg",
+   "story_id": "0be768a667228d08",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "The US Securities and Exchange Commission finalized a measure Friday to scrap a decades-old rule that ensured investors get the best possible price for their trades.",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Markets"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797636635.8567462,
+   "headline": "Trump Renews Wish To Fire Fed’s Lisa Cook With Report Due Soon",
+   "credit": "Bloomberg",
+   "story_id": "27cf74f909cb613d",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 2,
+   "summary": "President Donald Trump reasserted his wish to fire Federal Reserve Governor Lisa Cook as an internal White House process moves toward a decision.",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Politics",
+    "Investing.com"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797636922.5451047,
+   "headline": "Esper Says China Is Getting Access To Advanced US Chips",
+   "credit": "Bloomberg",
+   "story_id": "cabe8f11b74c6643",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Former US Defense Secretary Mark Esper says congressional hearings have exposed China’s access to advanced US chips and computing power through overseas data centers. He also says the war in Ukraine is unlikely to end anytime soon and reacts to President Trump's comments about a campaign in Cuba before his term is up. Esper speaks with Kailey Leinz and Joe Mathieu on Bloomberg’s Balance of Power. (Source: Bloomberg)",
+   "countries": [
+    "CN",
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Politics"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "CN",
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797636922.5451047,
+   "headline": "Hill Says Nvidia Chip Investigation Is Not Over",
+   "credit": "Bloomberg",
+   "story_id": "db316cddf3fba235",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "House Financial Services Committee Chair and House Intelligence Committee member French Hill says lawmakers still lack answers after Nvidia CEO Jensen Huang’s classified testimony and that the investigation into how advanced chips reached China is not over. The Arkansas Republican also discusses the stalled defense authorization bill and cybersecurity risks facing the banking system with Kailey Leinz and Joe Mathieu on Bloomberg’s Balance of Power. (Source: Bloomberg)",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Politics"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797638119.8637798,
+   "headline": "Trump’s Foreign Student Ban Sent Back To Judge For Fresh Review",
+   "credit": "Bloomberg",
+   "story_id": "96a1f5ded950953f",
+   "priority": 2,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "A US appeals court left in place, for now, a Boston judge’s ruling blocking President Donald Trump from trying to ban international students from Harvard University, finding that there was nothing the court could do at this stage because the executive order in the legal fight had expired.",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Politics"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797638720.0493996,
+   "headline": "Nvidia’s Madison Huang Turns On Charm To Rebuild Father’s Status",
+   "credit": "Bloomberg",
+   "story_id": "512b23e952248f1b",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Jensen Huang wasn’t the only Nvidia Corp. executive to make a dramatic appearance at the GTC conference in Washington in early December.",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Tech"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797638720.0493996,
+   "headline": "Senate Prepares To Work Through Weekend",
+   "credit": "Bloomberg",
+   "story_id": "d54d9a9ea02f542d",
+   "priority": 2,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "\"Balance of Power: Late Edition\" focuses on the intersection of politics and global business. On today's show, Rep. French Hill (R) Arkansas, Former US Defense Secretary Mark Esper, Sen. Jim Justice (R) West Virginia, Harvard Kennedy School's Ash Center Democracy Visiting Fellow Jeanne Sheehan Zaino, Stonecourt Capital LP Rick Davis, and Bloomberg News' Megan Scully and Norah Mulinda. (Source: Bloomberg)",
+   "countries": [],
+   "sources": [
+    "Bloomberg Politics"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797639322.1673653,
+   "headline": "Sanofi-Backed Biotech Diagonal Therapeutics Files For US IPO",
+   "credit": "Bloomberg",
+   "story_id": "6c891dbce12a40e1",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Diagonal Therapeutics Inc. filed for a US initial public offering, positioning the drug developer to potentially be among the first listings slated for the new year.",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Markets"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797641128.6174436,
+   "headline": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year In Review",
+   "credit": "Bloomberg",
+   "story_id": "daa01071dbd382d3",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "This week, after the G20 Summit, questions about America’s reliability are getting harder to ignore. And, Tulsa’s economic comeback shows why rebuilding struggling cities takes more than capital alone. Plus, what does America’s milk tea boom tell us about China’s consumer economy. Later, after another year of massive AI spending, Wall Street is asking whether the revenue can justify the investment. (Source: Bloomberg)",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Markets"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797641128.6174436,
+   "headline": "Oil Prices Mixed Friday After Ending Week Higher On Middle East Attacks",
+   "credit": "Seeking Alpha",
+   "story_id": "5dc7bb12d3ef8bdc",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797641423.4328012,
+   "headline": "Amazon Plans To Back Vistra Nuclear Project In Pennsylvania",
+   "credit": "Bloomberg",
+   "story_id": "4a3af83d0f61e5bf",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Amazon.com Inc. plans to invest in a project to build a dozen small next-generation reactors at Vistra Corp.’s Pennsylvania nuclear plant, part of its efforts to power the artificial intelligence build-out.",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Tech"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797645924.0414174,
+   "headline": "Blackstone Mortgage Trust Foreclosing On Debt Of NYC’s Terminal Warehouse",
+   "credit": "Bloomberg",
+   "story_id": "f6475bb80d28a577",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Blackstone Mortgage Trust Inc. is foreclosing on a $244 million loan on a redevelopment project near Manhattan’s Hudson Yards where an ownership group including an affiliate of Pacific Investment Management Co. has invested roughly $2 billion.",
+   "countries": [],
+   "sources": [
+    "Bloomberg Markets"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797645924.0414174,
+   "headline": "Trump Faces Legal Challenge Over ICE Use Of Passenger Data To Make Airport Arrests",
+   "credit": "ET",
+   "story_id": "04a362ebf30bcc0a",
+   "priority": 2,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 2,
+   "summary": "",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Investing.com",
+    "Times of India"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797650742.2667012,
+   "headline": "VietJet To Take Delivery Of 14 New Aircraft After Legal Dispute",
+   "credit": "Bloomberg",
+   "story_id": "2c23e3f6ccad8956",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 2,
+   "summary": "VietJet Aviation JSC is set to take delivery of 14 new aircraft over the next two weeks as it seeks to put a long-running leasing dispute that has overshadowed its ambitious expansion plans behind it.",
+   "countries": [
+    "VN",
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Markets",
+    "Investing.com"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "VN",
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797650742.2667012,
+   "headline": "'More Popular Than Ever': Trump Brushes Off Republican Revolt Over Epstein Files",
+   "credit": "ET",
+   "story_id": "e1a8cb8142581eca",
+   "priority": 2,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 2,
+   "summary": "This live blog is now closed. Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed Cory Mills making a series of deposits at ATMs, “frequently made within days of each other, and sometimes on the same day,” in increments under $10,000 – a federal threshold for mandatory bank reporting – “suggesting an intent to evade federal money laundering safeguards”. The committee added in its report that it could not determine the source of the funds.",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Guardian World",
+    "Times of India"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797652242.48142,
+   "headline": "Trump Administration Advances Nearly $7bn In Arms Sales To Israel - NYT",
+   "credit": "Investing.com",
+   "story_id": "bcb4b13003748f07",
+   "priority": 2,
+   "focus": true,
+   "breaking": true,
+   "n_sources": 2,
+   "summary": "",
+   "countries": [
+    "US",
+    "IL"
+   ],
+   "sources": [
+    "Investing.com",
+    "Times of India"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "US",
+     "IL"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797654035.8101337,
+   "headline": "Lion Group GAAP EPS Of $0.00, Revenue Of $306.7M",
+   "credit": "Seeking Alpha",
+   "story_id": "ef59dd5cef159832",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797654035.8101337,
+   "headline": "Flanigan's GAAP EPS Of $4.32, Revenue Of $22.69M",
+   "credit": "Seeking Alpha",
+   "story_id": "bf7642ea4afea2c3",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797654320.1764612,
+   "headline": "Sunrise New Energy GAAP EPS Of -$5.86, Revenue Of $31.31M",
+   "credit": "Seeking Alpha",
+   "story_id": "ef59dd5cef159832",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": true,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797658528.6840105,
+   "headline": "‘The Truth Is Too Ominous For Our Brains’: Simon Rich On His OpenAI Movie Artificial",
+   "credit": "FT",
+   "story_id": "e7fde61b1bf3c895",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "What makes the American comedy writer well-placed to chart the rise of Sam Altman and our replacement by ‘a new species’?",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "FT Companies"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797658528.6840105,
+   "headline": "Tidings From ‘A Christmas Carol’ For The IPO Market",
+   "credit": "FT",
+   "story_id": "92cb08a60377988e",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detached",
+   "countries": [],
+   "sources": [
+    "FT Markets"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797658528.6840105,
+   "headline": "The FT Stock Picking Game Reaches A Thrilling Conclusion",
+   "credit": "",
+   "story_id": "99109b2a4cb07efa",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "It was like the hare and the tortoise — if the hare won",
+   "countries": [],
+   "sources": [
+    "FT Markets"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797658528.6840105,
+   "headline": "Macquarie Hands KCom To Lenders After £500mn Writedown",
+   "credit": "",
+   "story_id": "23f8ee3ccae54de6",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Move by Australian financial services group comes as UK broadband sector battles fierce competition and rising borrowing costs",
+   "countries": [],
+   "sources": [
+    "FT Companies"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797661222.109136,
+   "headline": "Countries Are Racing To Build Small Nuclear Reactors. They Disagree On Who Should Pay",
+   "credit": "CNBC",
+   "story_id": "c869072cbea72c6f",
+   "priority": 2,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+   "countries": [],
+   "sources": [
+    "CNBC Tech"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797668425.929915,
+   "headline": "China Extends Rubber Anti-Dumping Duties On US, EU And Korea",
+   "credit": "Bloomberg",
+   "story_id": "4614c003ad30182d",
+   "priority": 2,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "China will extend anti-dumping duties on imports of ethylene propylene diene monomer rubber from the US, the European Union and South Korea for another five years starting Dec. 20, the Ministry of Commerce said Saturday.",
+   "countries": [
+    "CN",
+    "US",
+    "EU"
+   ],
+   "sources": [
+    "Bloomberg Politics"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "CN",
+     "US",
+     "EU"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797670519.7703767,
+   "headline": "Merz Is Piling Debt Onto World’s Last Big Top-Rated Sovereign",
+   "credit": "Bloomberg",
+   "story_id": "327fa15101cfe08c",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Chancellor Friedrich Merz is about to test just how far Germany can keep banking on the world’s best credit ratings.",
+   "countries": [
+    "DE"
+   ],
+   "sources": [
+    "Bloomberg Economics"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "DE"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797670845.6312084,
+   "headline": "Japan's Renesas To Buy US Chip Software Developer Aras In $2.25bn Deal",
+   "credit": "Nikkei",
+   "story_id": "cf3086a550344a95",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "JP",
+    "US"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "JP",
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797670845.6312084,
+   "headline": "Japan Cooking Oil Maker Nisshin Oillio To Buy US Peer, Build Italy Factory",
+   "credit": "Nikkei",
+   "story_id": "e9902d304ece3953",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "JP",
+    "US",
+    "IT"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "JP",
+     "US",
+     "IT"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797670845.6312084,
+   "headline": "Asian Shares Gain After Nvidia Powers Rise In US Tech Stocks",
+   "credit": "Nikkei",
+   "story_id": "698128fbf14b2721",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797670845.6312084,
+   "headline": "US Set To Wall Off Market From Chinese Cars As Analysts Warn Of Pitfalls",
+   "credit": "Nikkei",
+   "story_id": "25a7862a1e0c43c2",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "US",
+    "CN"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797670845.6312084,
+   "headline": "Foxconn Says Nvidia AI Chips Stolen In Taiwan",
+   "credit": "Nikkei",
+   "story_id": "ff014ae60a35fdeb",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "US",
+    "TW"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US",
+     "TW"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797670845.6312084,
+   "headline": "Toyota Workers Union Sets 1st Group-Wide Pay Raise Target In 7 Years",
+   "credit": "Nikkei",
+   "story_id": "7dab20e8bef100d0",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "JP"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "JP"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797670845.6312084,
+   "headline": "Kansai Electric Buys Rihga Royal Hotel Osaka From Property Investor BGO",
+   "credit": "Nikkei",
+   "story_id": "9be24adfca3b19fa",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797670845.6312084,
+   "headline": "SoftBank, Sony-Backed Venture Develops Sovereign Physical AI Models For Japan",
+   "credit": "Nikkei",
+   "story_id": "3f9c0646be1cf925",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "JP"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "JP"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797670845.6312084,
+   "headline": "BOJ Chief Ueda Puts Wage Talks, Consumption Tax Cut In Focus For 2027",
+   "credit": "Nikkei",
+   "story_id": "1c6c6792639daba4",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "JP"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "JP"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797670845.6312084,
+   "headline": "Kioxia To Buy Toshiba's Philippine SSD Assembly Plant Amid AI Boom",
+   "credit": "Nikkei",
+   "story_id": "c843a9fdca9677aa",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "PH"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "PH"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797671136.3988166,
+   "headline": "Pakistan Signals J-35 Buy From China To Gain Stealth Capability",
+   "credit": "Nikkei",
+   "story_id": "af066320c96e967c",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "PK",
+    "CN"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "PK",
+     "CN"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797671136.3988166,
+   "headline": "Myanmar Military's Fight For Border Trade Puts Thailand In A Bind",
+   "credit": "Nikkei",
+   "story_id": "73418c8364e9654f",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "TH"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "TH"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797671136.3988166,
+   "headline": "The Yuan Is Chasing Borrowers; The Yen Kept Its Investors",
+   "credit": "Nikkei",
+   "story_id": "ab9cbb7adaa2921d",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "CN",
+    "JP"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "CN",
+     "JP"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797671136.3988166,
+   "headline": "BYD Loses Out On Hong Kong Next-Gen Smart Mass Transit Project",
+   "credit": "Nikkei",
+   "story_id": "61510cb21d278881",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "CN",
+    "HK"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "CN",
+     "HK"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797671136.3988166,
+   "headline": "Columbia-Nikkei Journalism Scholarship Awarded To Thisanka Siripala",
+   "credit": "",
+   "story_id": "309951fce2a17a71",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "JP"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "JP"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797671136.3988166,
+   "headline": "Energy Giants Greenlight $14bn Papua New Guinea LNG Project",
+   "credit": "Nikkei",
+   "story_id": "f9e0dc95d673bdb8",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797671136.3988166,
+   "headline": "Editor's Choice: Singapore's Tech Hub Status Tested By U.S.-China Rivalry",
+   "credit": "Nikkei",
+   "story_id": "92c5a3d7c9167ceb",
+   "priority": 2,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "SG",
+    "US",
+    "CN"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "SG",
+     "US",
+     "CN"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797671136.3988166,
+   "headline": "South Korea Approves $7.6bn For Texas Power Plant Ahead Of Lee-Trump Talks",
+   "credit": "Nikkei",
+   "story_id": "9c26be1776bf0349",
+   "priority": 2,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "KR",
+    "US"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "KR",
+     "US"
+    ],
+    "followup": true,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797671136.3988166,
+   "headline": "Seoul's Czech Nuclear Power Plans Advance But US Royalties Limit EU Scope",
+   "credit": "Nikkei",
+   "story_id": "ea4478bd4793013c",
+   "priority": 2,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "KR",
+    "CZ",
+    "US",
+    "EU"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "KR",
+     "CZ",
+     "US",
+     "EU"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797671136.3988166,
+   "headline": "Japan Shelves Nuclear-Armed US Vessel Exemptions In Security Documents",
+   "credit": "Nikkei",
+   "story_id": "d6f198e376483248",
+   "priority": 2,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "JP",
+    "US"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "JP",
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797671424.9808633,
+   "headline": "Eurasia Moves To Center Of US Strategic Competition With China",
+   "credit": "Nikkei",
+   "story_id": "2a0c13e40a17fb3e",
+   "priority": 2,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "US",
+    "CN"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797671424.9808633,
+   "headline": "'Time Running Out' As China Bends Taiwan Strait Status Quo: Think Tank",
+   "credit": "Nikkei",
+   "story_id": "3993b1aea62628ce",
+   "priority": 2,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "CN",
+    "TW"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "CN",
+     "TW"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797671424.9808633,
+   "headline": "Japan Startup Uses Laser To Keep Drone Flying For 12 Hours",
+   "credit": "Nikkei",
+   "story_id": "9ea618159b924527",
+   "priority": 2,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "JP"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "JP"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797671424.9808633,
+   "headline": "Philippine Senate Convicts Sara Duterte, Removes Her From Office",
+   "credit": "Nikkei",
+   "story_id": "3ca50b10e28cd0aa",
+   "priority": 2,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "PH"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "PH"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797671424.9808633,
+   "headline": "Mitsubishi Heavy Open To Building Nuclear Subs, If Japan Asks",
+   "credit": "Nikkei",
+   "story_id": "7fff75f62a38ec07",
+   "priority": 2,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "JP"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "JP"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797678320.7706375,
+   "headline": "Iran Stand-Off Threatens To Derail US Defence Bill For First Time In 65 Years",
+   "credit": "FT",
+   "story_id": "1dcb85131b57d1f6",
+   "priority": 2,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
+   "countries": [
+    "IR",
+    "US"
+   ],
+   "sources": [
+    "FT World"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "IR",
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797679826.8948643,
+   "headline": "IMF Boosts Congo Loan Programs By $530 Million To Fight Ebola",
+   "credit": "Bloomberg",
+   "story_id": "1b6195ab47f598cb",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "The International Monetary Fund increased funding available to the Democratic Republic of Congo by around $530 million, bringing its two lending programs to more than $3 billion as the nation battles an Ebola outbreak and an armed conflict in its mineral-rich east.",
+   "countries": [],
+   "sources": [
+    "Bloomberg Markets"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797680422.952485,
+   "headline": "Japan To Give Ukraine $3.5 Billion In Budget Aid, Zelenskyy Says",
+   "credit": "Bloomberg",
+   "story_id": "c57e9c2f62f14524",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Japan will provide Ukraine with an additional $3.5 billion for state budget programs through World Bank mechanisms, President Volodymyr Zelenskyy said, as Kyiv works to close a widening financing gap.",
+   "countries": [
+    "JP",
+    "UA"
+   ],
+   "sources": [
+    "Bloomberg Politics"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "JP",
+     "UA"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797681630.0177906,
+   "headline": "'Obviously Completely Political': In Sonia Gandhi FIR Order, Congress Senses Opportunity",
+   "credit": "NDTV",
+   "story_id": "89470a3d26da621a",
+   "priority": 2,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 2,
+   "summary": "Sonia Gandhi with PM Modi and Lok Sabha Speaker Om Birla at an event.NDTV File",
+   "countries": [],
+   "sources": [
+    "NDTV",
+    "Times of India"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797681920.4072425,
+   "headline": "'Avengers: Doomsday' Puts CEO Josh D'Amaro's 'One Disney' Strategy In Focus",
+   "credit": "CNBC",
+   "story_id": "63d862313e55b942",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "CNBC"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797682226.0415065,
+   "headline": "KeyBanc Sees 2027 As Stock Pickers' Market For Software Shares, Favors Procore, JFrog",
+   "credit": "Seeking Alpha",
+   "story_id": "eecf4914ab995c6f",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797686140.8930821,
+   "headline": "Trump’s Asia Policy Raises Risks For US Allies",
+   "credit": "Bloomberg",
+   "story_id": "0fc54c5a63905c9e",
+   "priority": 2,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Bloomberg’s Jeff Mason and Adam Farrar join Bloomberg This Weekend to discuss President Donald Trump’s suggestion that he could withdraw US troops from South Korea and how his remarks on Taiwan’s semiconductor industry raise questions about US foreign policy and American AI ambitions. Speaking with hosts David Gura and Christina Ruffini, they also examine tensions between Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick amid the ongoing controversy surrounding Nvidia. (Source: Bloomberg)",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Tech"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797686729.4318137,
+   "headline": "Wall Street’s New ‘Chipdollar’ Theory — That AI Is Fueling The Dollar — Has One Fatal Flaw",
+   "credit": "WSJ",
+   "story_id": "6fa8ba067f71294d",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Chipdollar describes a new era of U.S. dollar strength driven by commerce tied to artificial intelligence and semiconductors rather than oil.",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "MarketWatch"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797687633.518737,
+   "headline": "Shops Boarded Up In Paris As France Prepares For Fresh Protests, 70k Police Deployed",
+   "credit": "ET",
+   "story_id": "7133f38bccacecb0",
+   "priority": 2,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 2,
+   "summary": "France has deployed 70,000 police officers ahead of Saturday protests, seeking to prevent renewed violence and looting. Authorities banned demonstrations in parts of Paris and Marseille, while courts upheld restrictions on a central march. The unrest began with student demands before expanding into cost-of-living protests involving unions, activists and Yellow Vests supporters. October clashes brought looting, fires and attacks, alongside allegations of excessive police force and internal investigations.",
+   "countries": [
+    "FR"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "Times of India"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "FR"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797689725.7918231,
+   "headline": "Nepal Demands \"Full Accountability\" After Israeli Strike Kills Peacekeepers",
+   "credit": "NDTV",
+   "story_id": "a94524711ffdfab9",
+   "priority": 2,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 2,
+   "summary": "Nepal's FM, on a trip to Damascus and Tel Aviv, says those responsible for the deaths of four Nepalis must face justice.",
+   "countries": [
+    "NP",
+    "IL"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "NDTV"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "NP",
+     "IL"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797690026.1548147,
+   "headline": "Russia Kills One, Injures Three In Attacks On Ukraine’s Zaporizhzhia",
+   "credit": "Al Jazeera",
+   "story_id": "7cec86bd99fa5501",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 2,
+   "summary": "Ukrainian drone attacks overnight injured several people in Russia's Rostov region and damaged power lines.",
+   "countries": [
+    "RU",
+    "UA"
+   ],
+   "sources": [
+    "Al Jazeera",
+    "Investing.com"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "RU",
+     "UA"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797690630.6725128,
+   "headline": "Anglo Faces Copper-Mine Shutdown After Fresh Spill In Chile",
+   "credit": "Bloomberg",
+   "story_id": "546176efd4c5d528",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Chile’s environmental regulator is seeking court authorization to suspend operations at Anglo American Plc’s Los Bronces copper mine for 30 days following a fresh spill reported Saturday.",
+   "countries": [
+    "CL"
+   ],
+   "sources": [
+    "Bloomberg Markets"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "CL"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797690630.6725128,
+   "headline": "Vance And Rubio Pivot Away From Trump As 2028 Shadow Campaign Heats Up",
+   "credit": "FT",
+   "story_id": "61d4b3123f8efcf9",
+   "priority": 2,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Vice-president and secretary of state lay groundwork for a potential run while holding key positions in the unpopular administration",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "FT World"
+   ],
+   "story": {
+    "priority": 2,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797692721.39993,
+   "headline": "Buy-Now-Pay-Later Is A ‘Slippery Slope’ For Teens Learning To Use Money",
+   "credit": "WSJ",
+   "story_id": "209fdb7a59195966",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "How to prepare your kids for those pervasive consumer installment loans.",
+   "countries": [],
+   "sources": [
+    "MarketWatch"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797693024.6653833,
+   "headline": "Iraq Lures Exxon, Chevron With Oil Riches As OPEC Relations Sour",
+   "credit": "Bloomberg",
+   "story_id": "2c515b98921b8a48",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "Iraq is offering lucrative new contracts to lure US oil companies back to its vast crude fields, a move its leaders say will boost revenue and help fund pipelines to bypass the Strait of Hormuz. It could also raise tensions with OPEC.",
+   "countries": [
+    "IQ",
+    "US"
+   ],
+   "sources": [
+    "Bloomberg Markets"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "IQ",
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797693024.6653833,
+   "headline": "Japanese Companies Issue Record $160bn In Foreign-Currency Bonds",
+   "credit": "Nikkei",
+   "story_id": "733994b170444366",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "JP"
+   ],
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "JP"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797693333.2456439,
+   "headline": "Crypto Stocks Cap Brutal Year Of Hacks, AI Fears And Politics",
+   "credit": "Bloomberg",
+   "story_id": "8a9e43c6a15798a1",
+   "priority": 3,
+   "focus": false,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "In early December, crypto stocks sank to the lowest level in years, Bitcoin gave up all of the gains it experienced after the 2024 election and Bitwise Asset Management Chief Investment Officer Matt Hougan’s phone wouldn’t stop ringing.",
+   "countries": [],
+   "sources": [
+    "Bloomberg Markets"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [],
+    "followup": false,
+    "is_price": null
+   }
+  },
+  {
+   "ts": 1797695719.5097597,
+   "headline": "Battle Of The Bots: SpaceX's Grok Bot Wins Early AI Agent Ranking Over Meta's Muse",
+   "credit": "Seeking Alpha",
+   "story_id": "c9ed3bd54d870d99",
+   "priority": 3,
+   "focus": true,
+   "breaking": false,
+   "n_sources": 1,
+   "summary": "",
+   "countries": [
+    "US"
+   ],
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "story": {
+    "priority": 3,
+    "countries": [
+     "US"
+    ],
+    "followup": false,
+    "is_price": null
+   }
+  }
+ ],
+ "reel": {
+  "pending": "2026-12-18",
+  "done": [
+   "Instagram",
+   "Facebook",
+   "Telegram",
+   "YouTube",
+   "Private"
+  ],
+  "attempts": 1,
+  "day": "2026-12-18"
+ },
+ "weekly": {},
+ "daily_recap": {
+  "us": {
+   "day": "2026-12-18",
+   "ts": 1797632129.012792
+  },
+  "in": {}
+ },
+ "welcome_done": true
+}

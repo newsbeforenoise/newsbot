@@ -1,0 +1,3681 @@
+[
+ {
+  "ts": 1797627047.0803714,
+  "text": "🔍 STOCK SPOTLIGHT: Nike (NKE)\n\n📍 $32.00 (−5.9% last session)\n🎯 At a new 52-week low\n📏 52-week range: $31.93 – $68.49\n\n📊 Technical picture\n• Below its 50-day average ($36.42)\n• Below its 200-day average ($41.47)\n• RSI 28: oversold zone (selling stretched)\n• Volume 2.0× its 20-day average (heavy trading)\n• 5-day change −6.3%\n\n🧭 Technical tone: Leans negative (4 of 4 trend signals down)\n\n⚠️ Data snapshot only, not financial advice and not a buy/sell recommendation. Do your own research.",
+  "words": [],
+  "sources": [],
+  "item_ids": [],
+  "story_id": "spotlight:1797627047",
+  "platforms": [
+   "Telegram"
+  ],
+  "kind": "spotlight",
+  "telegram_id": "8438"
+ },
+ {
+  "ts": 1797627047.0803714,
+  "text": "👋 Welcome to News Before Noise\n\nGlobal markets & geopolitics headlines, as they break. Every story is confirmed by multiple sources or comes from an official source. No noise.\n\n🔴 Breaking news\n🔔 Market open & close\n🗓 Economic calendar & data releases\n📈 Live price alerts\n🎬 Daily top-5 reel · 📅 Weekly recap\n\nAll our channels: https://newsbeforenoise.github.io/newsbot/\n\nAutomated headline alerts. Not financial advice.",
+  "words": [],
+  "sources": [],
+  "item_ids": [],
+  "story_id": "welcome:1797627047",
+  "platforms": [
+   "Telegram"
+  ],
+  "kind": "welcome",
+  "telegram_id": "8439"
+ },
+ {
+  "ts": 1797627323.4699981,
+  "text": "Ether Up 4.1% On The Day At $1,494\n\n#Ethereum #Markets",
+  "words": [],
+  "sources": [
+   "Market Data"
+  ],
+  "item_ids": [],
+  "story_id": "price:ETH-USD:1797627323",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": true
+ },
+ {
+  "ts": 1797627631.9972804,
+  "text": "🇺🇸 S&P 500 Rises Above 7,300, Now At 7,302\n\n#SPX #Markets",
+  "words": [],
+  "sources": [
+   "Market Data"
+  ],
+  "item_ids": [],
+  "story_id": "price:^GSPC:1797627631",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": true
+ },
+ {
+  "ts": 1797627923.2045493,
+  "text": "🔔 US Stocks Close\nS&P 500 7,301 ▲ +1.46%\nNasdaq 24,888 ▲ +1.92%\nDow Jones 49,575 ▲ +1.23%\nVIX 17.59 ▼ -13.69%\nDollar Index (DXY) 106.43 ▲ +0.36%\nGold $3,667.3 ▼ -1.80%\nWTI Crude $80.96 ▲ +0.06%\nBitcoin $45,547 ▲ +1.74%\n📈 Top gainers: CRWV +7.6%, NIO +5.1%, PLTR +4.9%\n📉 Top losers: NKE −6.5%, MU −6.2%, NVO −4.2%",
+  "words": [],
+  "sources": [],
+  "item_ids": [],
+  "story_id": "market:1797627923",
+  "platforms": [
+   "Telegram"
+  ],
+  "kind": "market",
+  "telegram_id": "8443"
+ },
+ {
+  "ts": 1797628228.0725324,
+  "text": "🇺🇸 Kevin Warsh’s Battle Against Inflation Spells ‘Tough Love’ For Wall Street – FT\n\n#Inflation #WallStreet #USA",
+  "words": [
+   "battle",
+   "infl",
+   "kevin",
+   "love",
+   "spell",
+   "street",
+   "tough",
+   "wall",
+   "warsh"
+  ],
+  "sources": [
+   "FT World"
+  ],
+  "item_ids": [
+   "28be75af7b98b281"
+  ],
+  "story_id": "28be75af7b98b281",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797628228.0725324,
+  "text": "🇺🇸 Kandal M Venture Receives Nasdaq Noncompliance Notice – Seeking Alpha\n\n#WallStreet #USA #Markets",
+  "words": [
+   "kandal",
+   "nasdaq",
+   "noncompliance",
+   "notice",
+   "receiv",
+   "venture"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "554fe75ecd1812b9"
+  ],
+  "story_id": "554fe75ecd1812b9",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797628526.1123924,
+  "text": "🇺🇸 Eaton Vance Floating-Rate Income Trust Declares $0.074 Dividend – Seeking Alpha\n\n#USA #Markets",
+  "words": [
+   "0",
+   "074",
+   "declar",
+   "dividend",
+   "eaton",
+   "float",
+   "income",
+   "rate",
+   "trust",
+   "vance"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "cee9c67181931d3b"
+  ],
+  "story_id": "cee9c67181931d3b",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797628526.1123924,
+  "text": "🇺🇸 VIX Down 15.8% On The Day At 17.17\n\n#VIX #Markets",
+  "words": [],
+  "sources": [
+   "Market Data"
+  ],
+  "item_ids": [],
+  "story_id": "price:^VIX:1797628526",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": true
+ },
+ {
+  "ts": 1797628526.1123924,
+  "text": "Virtus Diversified Income & Convertible Fund Declares $1.154 Dividend – Seeking Alpha\n\n#Markets",
+  "words": [
+   "1",
+   "154",
+   "convertible",
+   "declar",
+   "diversifi",
+   "dividend",
+   "fund",
+   "income",
+   "virtu"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "a10c0ee18a6249ba"
+  ],
+  "story_id": "a10c0ee18a6249ba",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797628526.1123924,
+  "text": "Killam Apartment REIT Declares CAD 0.06 Dividend – Seeking Alpha\n\n#Markets",
+  "words": [
+   "0",
+   "06",
+   "apartment",
+   "cad",
+   "declar",
+   "dividend",
+   "killam",
+   "reit"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "87a0d04c799c528a"
+  ],
+  "story_id": "87a0d04c799c528a",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797628526.1123924,
+  "text": "Capitol Federal Financial Declares $0.04 Dividend – Seeking Alpha\n\n#Markets",
+  "words": [
+   "0",
+   "04",
+   "capitol",
+   "declar",
+   "dividend",
+   "federal",
+   "financial"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "506246df9d30803b"
+  ],
+  "story_id": "506246df9d30803b",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797628526.1123924,
+  "text": "Fold Jumps 30% In After-Hours After Setting 1-For-25 Reverse Stock Split – Seeking Alpha\n\n#Markets",
+  "words": [
+   "1",
+   "25",
+   "30",
+   "fold",
+   "hour",
+   "jump",
+   "reverse",
+   "sett",
+   "split",
+   "stock"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "cea0edeb10e519ed"
+  ],
+  "story_id": "cea0edeb10e519ed",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797628827.6859279,
+  "text": "🇺🇸 Anthropic Gains 12% As Nasdaq 100 Inclusion Approaches – Seeking Alpha\n\n#WallStreet #USA #Markets",
+  "words": [
+   "100",
+   "12",
+   "anthropic",
+   "approach",
+   "gain",
+   "inclusion",
+   "nasdaq"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "209e9a2d0f33d2c1"
+  ],
+  "story_id": "209e9a2d0f33d2c1",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797628827.6859279,
+  "text": "🇺🇸 Nasdaq Adds 5.5% This Week As Wall Street Ends In The Green – Seeking Alpha\n\n#WallStreet #USA #Markets",
+  "words": [
+   "5",
+   "adds",
+   "ends",
+   "green",
+   "nasdaq",
+   "street",
+   "wall"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "84755a80b4201d70"
+  ],
+  "story_id": "84755a80b4201d70",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797628827.6859279,
+  "text": "🇺🇸 FF Robotics Gets Minimum Bid Price Deficiency Notice From Nasdaq – Seeking Alpha\n\n#WallStreet #USA #Markets",
+  "words": [
+   "bid",
+   "deficiency",
+   "minimum",
+   "nasdaq",
+   "notice",
+   "price",
+   "robotic"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "ccdf79785ffc0203"
+  ],
+  "story_id": "ccdf79785ffc0203",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797628827.6859279,
+  "text": "🇫🇷 France Adopts Pre-Election Budget, Warding Off Market Backlash – FT\n\n#Elections #France #Markets",
+  "words": [
+   "adopt",
+   "backlash",
+   "budget",
+   "election",
+   "france",
+   "market",
+   "pre",
+   "ward"
+  ],
+  "sources": [
+   "FT World"
+  ],
+  "item_ids": [
+   "2c7214041f8cb23a"
+  ],
+  "story_id": "2c7214041f8cb23a",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797628827.6859279,
+  "text": "Central & Eastern Europe Fund Declares $0.7515 Dividend – Seeking Alpha\n\n#Markets",
+  "words": [
+   "0",
+   "7515",
+   "central",
+   "declar",
+   "dividend",
+   "eastern",
+   "europe",
+   "fund"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "aa19960a0fcff113"
+  ],
+  "story_id": "cee9c67181931d3b",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797628827.6859279,
+  "text": "🇯🇵🇺🇸 Japan's Defense Strategy Overhaul A 'Step In Right Direction': Pentagon Official – Nikkei\n\n#Japan #USA #Geopolitics",
+  "words": [
+   "defense",
+   "direction",
+   "japan",
+   "official",
+   "overhaul",
+   "pentagon",
+   "right",
+   "step",
+   "strategy"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "c1fc6385ad82e086"
+  ],
+  "story_id": "c1fc6385ad82e086",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797629120.423605,
+  "text": "🇺🇸 S&P 500 Logs Strong Weekly Advance As AI Stocks Fuel Rally – Seeking Alpha\n\n#WallStreet #AI #USA",
+  "words": [
+   "500",
+   "advance",
+   "fuel",
+   "logs",
+   "rally",
+   "s&p",
+   "stock",
+   "strong",
+   "weekly"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "36d058c17c5f04b3"
+  ],
+  "story_id": "36d058c17c5f04b3",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797629120.423605,
+  "text": "Franklin Templeton Raises Quarterly Dividend By 3% To $0.34/share – Seeking Alpha\n\n#Markets",
+  "words": [
+   "0",
+   "3",
+   "34",
+   "dividend",
+   "franklin",
+   "quarterly",
+   "rais",
+   "share",
+   "templeton"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "308fed3cb4aaa2e3"
+  ],
+  "story_id": "308fed3cb4aaa2e3",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797629120.423605,
+  "text": "Growing Recession Fears Lurk In Stock-Yield Lockstep - Economist – Seeking Alpha\n\n#Bonds #Markets",
+  "words": [
+   "economist",
+   "fear",
+   "grow",
+   "lockstep",
+   "lurk",
+   "recession",
+   "stock",
+   "yield"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "b5e009a9ab47e0e0"
+  ],
+  "story_id": "b5e009a9ab47e0e0",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797629120.423605,
+  "text": "Congress Is Poised To Take The Lead On AI Regulation In 2027 – Bloomberg\n\n#AI #Geopolitics",
+  "words": [
+   "2027",
+   "congres",
+   "lead",
+   "pois",
+   "regul",
+   "take"
+  ],
+  "sources": [
+   "Bloomberg Politics"
+  ],
+  "item_ids": [
+   "893625074fefa212"
+  ],
+  "story_id": "893625074fefa212",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797629432.7040637,
+  "text": "Bumble Taps $300 Million Private Credit Loan For Take-Private – Bloomberg\n\n#Markets",
+  "words": [
+   "300",
+   "bumble",
+   "credit",
+   "loan",
+   "million",
+   "private",
+   "take",
+   "taps"
+  ],
+  "sources": [
+   "Bloomberg Tech"
+  ],
+  "item_ids": [
+   "65ff8dba809ab2b6"
+  ],
+  "story_id": "65ff8dba809ab2b6",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797629432.7040637,
+  "text": "Centrus Energy Climbs 8% Amid Broader Market Upswing – Seeking Alpha\n\n#Markets",
+  "words": [
+   "8",
+   "broader",
+   "centru",
+   "climb",
+   "energy",
+   "market",
+   "upsw"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "b0e605682ad31315"
+  ],
+  "story_id": "b0e605682ad31315",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797629432.7040637,
+  "text": "Starwood Property Trust Declares $0.33 Dividend – Seeking Alpha\n\n#Markets",
+  "words": [
+   "0",
+   "33",
+   "declar",
+   "dividend",
+   "property",
+   "starwood",
+   "trust"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "ed04eed5020fbfc9"
+  ],
+  "story_id": "cee9c67181931d3b",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797629432.7040637,
+  "text": "Lumen Technologies Advances 10% Alongside Sector Rally – Seeking Alpha\n\n#Markets",
+  "words": [
+   "10",
+   "advanc",
+   "alongside",
+   "lumen",
+   "rally",
+   "sector",
+   "technologi"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "fef5545a25162199"
+  ],
+  "story_id": "fef5545a25162199",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797629432.7040637,
+  "text": "Permianville Royalty Trust Raises Monthly Dividend By 14.7% To $0.0109/share – Seeking Alpha\n\n#Markets",
+  "words": [
+   "0",
+   "0109",
+   "14",
+   "7",
+   "dividend",
+   "monthly",
+   "permianville",
+   "rais",
+   "royalty",
+   "share",
+   "trust"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "f10e9657cc3a7ac0"
+  ],
+  "story_id": "cee9c67181931d3b",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797629432.7040637,
+  "text": "Gas Bills To Rise By £237 A Year From January – BBC\n\n#Markets",
+  "words": [
+   "237",
+   "bill",
+   "gas",
+   "january",
+   "rise"
+  ],
+  "sources": [
+   "BBC Business"
+  ],
+  "item_ids": [
+   "a21ed01fb67b7a24"
+  ],
+  "story_id": "a21ed01fb67b7a24",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797629724.3828733,
+  "text": "🇺🇸 Goldman’s Chief Economist On Navigating Volatility – Bloomberg\n\n#USA #Markets",
+  "words": [
+   "chief",
+   "economist",
+   "goldman",
+   "navigat",
+   "volatility"
+  ],
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "item_ids": [
+   "c2d1a47fb51e6d51"
+  ],
+  "story_id": "c2d1a47fb51e6d51",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797629724.3828733,
+  "text": "🇺🇸 Token Cat Faces Nasdaq Deficiency Notice After 30-Day Price Breach – Seeking Alpha\n\n#WallStreet #USA #Markets",
+  "words": [
+   "30",
+   "breach",
+   "cat",
+   "deficiency",
+   "face",
+   "nasdaq",
+   "notice",
+   "price",
+   "token"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "350744bfc9c066b2"
+  ],
+  "story_id": "ccdf79785ffc0203",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797629724.3828733,
+  "text": "🇺🇸 Stocks Rise For Third Day But Micron Stalls Chip Rally – Investing.com\n\n#USA #Markets",
+  "words": [
+   "chip",
+   "micron",
+   "rally",
+   "rise",
+   "stall",
+   "stock",
+   "third"
+  ],
+  "sources": [
+   "Economic Times",
+   "Investing.com"
+  ],
+  "item_ids": [
+   "f9eee6b5e6aaa607",
+   "0a04c95872db859a"
+  ],
+  "story_id": "f9eee6b5e6aaa607",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797629724.3828733,
+  "text": "Joby Aviation Gains 13% As Peers Rally – Seeking Alpha\n\n#Markets",
+  "words": [
+   "13",
+   "aviation",
+   "gain",
+   "joby",
+   "peer",
+   "rally"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "c9beccb460f6e238"
+  ],
+  "story_id": "c9beccb460f6e238",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797629724.3828733,
+  "text": "🇨🇳 USD/CNY Falls Below 6.7, Now At 6.6950\n\n#Yuan #Markets",
+  "words": [],
+  "sources": [
+   "Market Data"
+  ],
+  "item_ids": [],
+  "story_id": "price:CNY=X:1797629724",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": true
+ },
+ {
+  "ts": 1797629724.3828733,
+  "text": "🇪🇺🇯🇵 EU At Impasse On Excluding Japan, South Korea From EV Parts Incentives – Nikkei\n\n#EU #Japan #SouthKorea",
+  "words": [
+   "exclud",
+   "impasse",
+   "incentiv",
+   "japan",
+   "korea",
+   "part",
+   "south"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "1d8b8c6ed6f90ffc"
+  ],
+  "story_id": "1d8b8c6ed6f90ffc",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797630027.23809,
+  "text": "Marijuana Stocks Plunge After Judge Recommends Against Rescheduling For Recreational Weed – WSJ\n\n#Markets",
+  "words": [
+   "judge",
+   "marijuana",
+   "plunge",
+   "recommend",
+   "recreational",
+   "reschedul",
+   "stock",
+   "weed"
+  ],
+  "sources": [
+   "MarketWatch"
+  ],
+  "item_ids": [
+   "738c333f7d41fa5c"
+  ],
+  "story_id": "738c333f7d41fa5c",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797630027.23809,
+  "text": "Luigi Mangione Sentenced To 35 Years In Prison In Killing Of UnitedHealthcare CEO – Guardian\n\n#Markets",
+  "words": [
+   "35",
+   "ceo",
+   "health",
+   "insurance",
+   "kill",
+   "luigi",
+   "mangione",
+   "prison",
+   "sentenc",
+   "unitedhealthcare"
+  ],
+  "sources": [
+   "Guardian World",
+   "Investing.com"
+  ],
+  "item_ids": [
+   "bb6a9036fcb98cdb",
+   "39e723f52b06d61e"
+  ],
+  "story_id": "bb6a9036fcb98cdb",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797630027.23809,
+  "text": "Honda's Young New CEO Says Bosses Own Mistakes. Now He's The Boss – Nikkei\n\n#Markets",
+  "words": [
+   "boss",
+   "ceo",
+   "honda",
+   "mistak",
+   "own",
+   "young"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "62fe6ca038fa5830"
+  ],
+  "story_id": "62fe6ca038fa5830",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797630325.4382234,
+  "text": "🇺🇸 Anthropic Soars 12% To Close Above $2 Trillion Market Cap For The First Time – CNBC\n\n#USA #Markets",
+  "words": [
+   "12",
+   "2",
+   "above",
+   "anthropic",
+   "cap",
+   "close",
+   "market",
+   "soar",
+   "time",
+   "trillion"
+  ],
+  "sources": [
+   "CNBC"
+  ],
+  "item_ids": [
+   "ba8d65cd26d730e3"
+  ],
+  "story_id": "ba8d65cd26d730e3",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797630325.4382234,
+  "text": "🇺🇸 Nasdaq Jumps ~6% For The Week As Tech Stocks Lead Rally – Seeking Alpha\n\n#WallStreet #USA #Markets",
+  "words": [
+   "6",
+   "jump",
+   "lead",
+   "nasdaq",
+   "rally",
+   "stock",
+   "tech"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "7506bfa4476edb41"
+  ],
+  "story_id": "7506bfa4476edb41",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797630325.4382234,
+  "text": "🇺🇸 Anthropic Tops $2 Trillion, Nike Stock Eyes Its Worst Year Ever: This Week On Wall Street – Benzinga\n\n#WallStreet #USA #Markets",
+  "words": [
+   "2",
+   "anthropic",
+   "ever",
+   "eyes",
+   "nike",
+   "stock",
+   "street",
+   "tops",
+   "trillion",
+   "wall",
+   "worst"
+  ],
+  "sources": [
+   "Benzinga"
+  ],
+  "item_ids": [
+   "3bda61f6a9514483"
+  ],
+  "story_id": "3bda61f6a9514483",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797630325.4382234,
+  "text": "Ether Rises Above $1,500, Now At $1,506\n\n#Ethereum #Markets",
+  "words": [],
+  "sources": [
+   "Market Data"
+  ],
+  "item_ids": [],
+  "story_id": "price:ETH-USD:1797630325",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": true
+ },
+ {
+  "ts": 1797630627.505116,
+  "text": "Bitcoin Paper Losses Top $400 Billion After Painful Rout – Bloomberg\n\n#Bitcoin #Markets",
+  "words": [
+   "400",
+   "billion",
+   "bitcoin",
+   "loss",
+   "painful",
+   "paper",
+   "rout"
+  ],
+  "sources": [
+   "Bloomberg Tech"
+  ],
+  "item_ids": [
+   "d35c27bb3ee59ee2"
+  ],
+  "story_id": "d35c27bb3ee59ee2",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797630627.505116,
+  "text": "NuScale Power Climbs 16% Alongside Broader Market Gains – Seeking Alpha\n\n#Markets",
+  "words": [
+   "16",
+   "alongside",
+   "broader",
+   "climb",
+   "gain",
+   "market",
+   "nuscale",
+   "power"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "c29223256769e343"
+  ],
+  "story_id": "c29223256769e343",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797630925.29449,
+  "text": "🇺🇸 Bessent Spoke To Nvidia Board On Security, Company Tells Senator – Bloomberg\n\n#Nvidia #USA #Markets",
+  "words": [
+   "bessent",
+   "board",
+   "company",
+   "nvidia",
+   "security",
+   "senator",
+   "spoke",
+   "tell"
+  ],
+  "sources": [
+   "Bloomberg Politics"
+  ],
+  "item_ids": [
+   "726316fb47273c23"
+  ],
+  "story_id": "726316fb47273c23",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797631828.518907,
+  "text": "🇺🇸🇰🇵 Trump Floats Potential Meeting With North Korea’s Kim Next Year – Bloomberg\n\n#Trump #USA #NorthKorea",
+  "words": [
+   "float",
+   "kim",
+   "korea",
+   "meet",
+   "next",
+   "north",
+   "potential",
+   "trump"
+  ],
+  "sources": [
+   "Bloomberg Politics"
+  ],
+  "item_ids": [
+   "b4f0381d9d3e0a50"
+  ],
+  "story_id": "b4f0381d9d3e0a50",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797632129.012792,
+  "text": "🇺🇸 US Stocks Extend Gains On AI Optimism – Bloomberg\n\n#AI #USA #Markets",
+  "words": [
+   "extend",
+   "gain",
+   "optimism",
+   "stock"
+  ],
+  "sources": [
+   "Bloomberg Politics"
+  ],
+  "item_ids": [
+   "ccd21ee3445698f3"
+  ],
+  "story_id": "ccd21ee3445698f3",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797632129.012792,
+  "text": "Principal Real Estate Income Fund Renews Share Buyback Program – Investing.com\n\n#Markets",
+  "words": [
+   "buyback",
+   "estate",
+   "fund",
+   "income",
+   "principal",
+   "program",
+   "real",
+   "renew",
+   "repurchase",
+   "share"
+  ],
+  "sources": [
+   "Investing.com",
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "d5e925f3c17e2129",
+   "f293befc837d6677"
+  ],
+  "story_id": "d5e925f3c17e2129",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797632129.012792,
+  "text": "ChargePoint Extends Recent Rally With Another 14% Advance – Seeking Alpha\n\n#Markets",
+  "words": [
+   "14",
+   "advance",
+   "another",
+   "chargepoint",
+   "extend",
+   "rally",
+   "recent"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "8153767fe6a2078e"
+  ],
+  "story_id": "8153767fe6a2078e",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797632129.012792,
+  "text": "🧾 A LOT HAPPENED IN GLOBAL MARKETS TODAY (18 Dec)\nS&P 500 7,301 ▲ +1.46%\nNasdaq 24,888 ▲ +1.92%\nDow Jones 49,575 ▲ +1.23%\nVIX 17.39 ▼ -14.67%\n10 stories today. Full recap on Telegram: t.me/NewsB4Noise",
+  "words": [],
+  "sources": [],
+  "item_ids": [],
+  "story_id": "recap:us:1797632129",
+  "platforms": [
+   "Telegram",
+   "Facebook",
+   "Threads"
+  ],
+  "kind": "recap"
+ },
+ {
+  "ts": 1797632724.1530082,
+  "text": "Opportunity Bancorp CEO To Retire In May 2027, President To Succeed – Investing.com\n\n#Markets",
+  "words": [
+   "2027",
+   "bancorp",
+   "ceo",
+   "darryl",
+   "may",
+   "name",
+   "opportunity",
+   "president",
+   "rensmon",
+   "retire",
+   "succe"
+  ],
+  "sources": [
+   "Investing.com",
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "b7675776ebe0685a",
+   "759da7c5e3ed1a3c"
+  ],
+  "story_id": "b7675776ebe0685a",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797632724.1530082,
+  "text": "🇺🇸 Trump Brings Bessent, Lutnick In For ‘Unity’ Meeting Amid Feud – Bloomberg\n\n#Trump #USA #Geopolitics",
+  "words": [
+   "bessent",
+   "bring",
+   "feud",
+   "lutnick",
+   "meet",
+   "trump",
+   "unity"
+  ],
+  "sources": [
+   "Bloomberg Politics"
+  ],
+  "item_ids": [
+   "f0d438c61b98b0e8"
+  ],
+  "story_id": "f0d438c61b98b0e8",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797633027.974664,
+  "text": "🇺🇸 Goldman’s Top Analysts On Why They Expect Lower Inflation In 2027 – Bloomberg\n\n#Inflation #USA #Markets",
+  "words": [
+   "2027",
+   "analyst",
+   "expect",
+   "goldman",
+   "infl",
+   "lower"
+  ],
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "item_ids": [
+   "c7607f95833155ad"
+  ],
+  "story_id": "c7607f95833155ad",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797633027.974664,
+  "text": "🇺🇸 Judge Orders Trump Tariff Refunds In Class Action Opposed By US – Bloomberg\n\n#Tariffs #Trump #USA",
+  "words": [
+   "action",
+   "clas",
+   "judge",
+   "oppos",
+   "order",
+   "refund",
+   "tariff",
+   "trump"
+  ],
+  "sources": [
+   "Bloomberg Politics"
+  ],
+  "item_ids": [
+   "c20df2da82cda793"
+  ],
+  "story_id": "c20df2da82cda793",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797633027.974664,
+  "text": "🇺🇸🇨🇳 Trump Refers To China As Top Chipmaker In Slight To Taiwan – Bloomberg\n\n#Trump #USA #China",
+  "words": [
+   "china",
+   "chipmaker",
+   "refer",
+   "slight",
+   "taiwan",
+   "trump"
+  ],
+  "sources": [
+   "Bloomberg Politics"
+  ],
+  "item_ids": [
+   "2f01b1ca641e75f0"
+  ],
+  "story_id": "2f01b1ca641e75f0",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797633322.156641,
+  "text": "🇺🇸 Guggenheim’s Siegel On Nike Earnings, Turnaround Plans – Bloomberg\n\n#Earnings #USA #Markets",
+  "words": [
+   "earn",
+   "guggenheim",
+   "nike",
+   "plan",
+   "siegel",
+   "turnaround"
+  ],
+  "sources": [
+   "Bloomberg Tech"
+  ],
+  "item_ids": [
+   "1755e56922bcc90f"
+  ],
+  "story_id": "1755e56922bcc90f",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797633322.156641,
+  "text": "Carnival Forecasts 2027 Net Income Of $3.4B On 3.2% Normalized Yield Growth And 1.8% Unit Cost Growth – Seeking Alpha\n\n#Bonds #Markets",
+  "words": [
+   "1",
+   "2",
+   "2027",
+   "3",
+   "8",
+   "carnival",
+   "cost",
+   "forecast",
+   "growth",
+   "income",
+   "net",
+   "normaliz",
+   "unit",
+   "yield"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "507680bf4873a7c8"
+  ],
+  "story_id": "507680bf4873a7c8",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797633927.3484652,
+  "text": "🇺🇸 Gold Resumes Sharp Slide On Fed Rate-Hike Outlook – Seeking Alpha\n\n#Fed #Gold #USA",
+  "words": [
+   "fed",
+   "gold",
+   "hike",
+   "outlook",
+   "rate",
+   "resum",
+   "sharp",
+   "slide"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "34509776532a6100"
+  ],
+  "story_id": "34509776532a6100",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797633927.3484652,
+  "text": "JD Sports CEO On Shopping Trends, Retail Outlook – Bloomberg\n\n#Markets",
+  "words": [
+   "ceo",
+   "outlook",
+   "retail",
+   "shopp",
+   "sport",
+   "trend"
+  ],
+  "sources": [
+   "Bloomberg Tech"
+  ],
+  "item_ids": [
+   "26aa6cba6ad38851"
+  ],
+  "story_id": "26aa6cba6ad38851",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797633927.3484652,
+  "text": "🔴 BREAKING: Sparta Capital CEO Resigns – Seeking Alpha\n\n#Markets",
+  "words": [
+   "capital",
+   "ceo",
+   "resign",
+   "sparta"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "5ba026f8a31afe9e"
+  ],
+  "story_id": "5ba026f8a31afe9e",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": true,
+  "is_price": false
+ },
+ {
+  "ts": 1797634523.431321,
+  "text": "Gopuff CEO On Partnership With Influencer IShowSpeed – Bloomberg\n\n#Markets",
+  "words": [
+   "ceo",
+   "gopuff",
+   "influencer",
+   "ishowspe",
+   "partnership"
+  ],
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "item_ids": [
+   "b338b246c6153f65"
+  ],
+  "story_id": "b338b246c6153f65",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797634523.431321,
+  "text": "Mark Walter’s Insurers Get Credit Ratings Downgraded By AM Best – Bloomberg\n\n#Markets",
+  "words": [
+   "best",
+   "credit",
+   "downgrad",
+   "insurer",
+   "mark",
+   "rating",
+   "walter"
+  ],
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "item_ids": [
+   "98178668ee92d534"
+  ],
+  "story_id": "98178668ee92d534",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797634833.9077811,
+  "text": "🇺🇸🇻🇪 US Soldier Who Bet On Maduro Capture Convicted In Polymarket Trading Case – FT\n\n#USA #Venezuela #Geopolitics",
+  "words": [
+   "bet",
+   "capture",
+   "case",
+   "convict",
+   "maduro",
+   "polymarket",
+   "soldier",
+   "trad"
+  ],
+  "sources": [
+   "FT World"
+  ],
+  "item_ids": [
+   "8228b105e7925da6"
+  ],
+  "story_id": "8228b105e7925da6",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797635141.5548787,
+  "text": "Closing Out 2026, Riding Out Volatility, ‘Cash-Maxxxing’ – Bloomberg\n\n#Markets",
+  "words": [
+   "2026",
+   "cash",
+   "clos",
+   "maxxx",
+   "riding",
+   "volatility"
+  ],
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "item_ids": [
+   "0ee4a811f76f5ed7"
+  ],
+  "story_id": "0ee4a811f76f5ed7",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797635426.6309466,
+  "text": "🇺🇸 Trump Threatens To Withdraw Troops From Korea Over Trade Deficit – Bloomberg\n\n#Trump #USA #Markets",
+  "words": [
+   "deficit",
+   "korea",
+   "pays",
+   "pull",
+   "seoul",
+   "south",
+   "threaten",
+   "trade",
+   "troop",
+   "trump",
+   "unles",
+   "withdraw"
+  ],
+  "sources": [
+   "Bloomberg Politics",
+   "Investing.com"
+  ],
+  "item_ids": [
+   "9c26be1776bf0349",
+   "10d0c49b9f4639fe"
+  ],
+  "story_id": "9c26be1776bf0349",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797635426.6309466,
+  "text": "United Nations Expected To Name Guyanese Diplomat Interim Chief – Bloomberg\n\n#Geopolitics",
+  "words": [
+   "chief",
+   "diplomat",
+   "expect",
+   "guyanese",
+   "interim",
+   "name",
+   "nation",
+   "unit"
+  ],
+  "sources": [
+   "Bloomberg Politics"
+  ],
+  "item_ids": [
+   "233100d57c54fcaf"
+  ],
+  "story_id": "233100d57c54fcaf",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797636042.1949189,
+  "text": "🇨🇦🇺🇸 Canada, US ‘Almost There’ On Tariff Deal, Carney Tells CBC – Bloomberg\n\n#Tariffs #Canada #USA",
+  "words": [
+   "almost",
+   "canada",
+   "carney",
+   "cbc",
+   "deal",
+   "tariff",
+   "tell",
+   "there"
+  ],
+  "sources": [
+   "Bloomberg Politics"
+  ],
+  "item_ids": [
+   "eb352c5a2f7492d7"
+  ],
+  "story_id": "eb352c5a2f7492d7",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797636042.1949189,
+  "text": "🇺🇸 Anthropic Is Now In Rarefied Air As Stock Surge Pushes Valuation Above $2 Trillion – WSJ\n\n#USA #Markets",
+  "words": [
+   "2",
+   "above",
+   "air",
+   "anthropic",
+   "push",
+   "rarefi",
+   "stock",
+   "surge",
+   "trillion",
+   "valu"
+  ],
+  "sources": [
+   "MarketWatch"
+  ],
+  "item_ids": [
+   "c531e3f2c047c650"
+  ],
+  "story_id": "ba8d65cd26d730e3",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797636042.1949189,
+  "text": "Michaels CEO On Seasonal Crafts And Analog Experiences – Bloomberg\n\n#Markets",
+  "words": [
+   "analog",
+   "ceo",
+   "craft",
+   "experienc",
+   "michael",
+   "seasonal"
+  ],
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "item_ids": [
+   "59dd1fe2429458cd"
+  ],
+  "story_id": "59dd1fe2429458cd",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797636321.3655734,
+  "text": "🇺🇸 Oracle-OpenAI Data Center Gas Pipeline Delayed For Three Months – Bloomberg\n\n#AI #OpenAI #USA",
+  "words": [
+   "center",
+   "data",
+   "delay",
+   "gas",
+   "month",
+   "openai",
+   "oracle",
+   "pipeline",
+   "three"
+  ],
+  "sources": [
+   "Bloomberg Tech"
+  ],
+  "item_ids": [
+   "21e34454284b5941"
+  ],
+  "story_id": "21e34454284b5941",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797636321.3655734,
+  "text": "🇺🇸🇻🇪 US Soldier Found Guilty Of Wire Fraud In $400,000 Bet On Maduro's Ouster – BBC\n\n#USA #Venezuela #Geopolitics",
+  "words": [
+   "000",
+   "400",
+   "bet",
+   "bett",
+   "case",
+   "found",
+   "fraud",
+   "guilty",
+   "maduro",
+   "ouster",
+   "soldier",
+   "wire"
+  ],
+  "sources": [
+   "BBC World",
+   "Bloomberg Markets"
+  ],
+  "item_ids": [
+   "6f982123254ad0ec",
+   "7b7d0944571d4d80"
+  ],
+  "story_id": "8228b105e7925da6",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797636635.8567462,
+  "text": "🇺🇸 Wall Street Regulator Scraps Equities Trade-Through Rule – Bloomberg\n\n#WallStreet #USA #Markets",
+  "words": [
+   "equiti",
+   "regulator",
+   "rule",
+   "scrap",
+   "street",
+   "through",
+   "trade",
+   "wall"
+  ],
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "item_ids": [
+   "0be768a667228d08"
+  ],
+  "story_id": "0be768a667228d08",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797636635.8567462,
+  "text": "🇺🇸 Trump Renews Wish To Fire Fed’s Lisa Cook With Report Due Soon – Bloomberg\n\n#Fed #Trump #USA",
+  "words": [
+   "cook",
+   "due",
+   "fed",
+   "fire",
+   "hassett",
+   "lisa",
+   "prepar",
+   "renew",
+   "soon",
+   "trump",
+   "want",
+   "wish"
+  ],
+  "sources": [
+   "Bloomberg Politics",
+   "Investing.com"
+  ],
+  "item_ids": [
+   "27cf74f909cb613d",
+   "c90c7af3773817ea"
+  ],
+  "story_id": "27cf74f909cb613d",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797636922.5451047,
+  "text": "🇨🇳🇺🇸 Esper Says China Is Getting Access To Advanced US Chips – Bloomberg\n\n#China #USA #Markets",
+  "words": [
+   "acces",
+   "advanc",
+   "china",
+   "chip",
+   "esper",
+   "gett"
+  ],
+  "sources": [
+   "Bloomberg Politics"
+  ],
+  "item_ids": [
+   "cabe8f11b74c6643"
+  ],
+  "story_id": "cabe8f11b74c6643",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797636922.5451047,
+  "text": "🇺🇸 Hill Says Nvidia Chip Investigation Is Not Over – Bloomberg\n\n#Nvidia #USA #Markets",
+  "words": [
+   "chip",
+   "hill",
+   "investig",
+   "nvidia"
+  ],
+  "sources": [
+   "Bloomberg Politics"
+  ],
+  "item_ids": [
+   "db316cddf3fba235"
+  ],
+  "story_id": "db316cddf3fba235",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797638119.8637798,
+  "text": "🇺🇸 Trump’s Foreign Student Ban Sent Back To Judge For Fresh Review – Bloomberg\n\n#Trump #USA #Geopolitics",
+  "words": [
+   "back",
+   "ban",
+   "foreign",
+   "fresh",
+   "judge",
+   "review",
+   "sent",
+   "student",
+   "trump"
+  ],
+  "sources": [
+   "Bloomberg Politics"
+  ],
+  "item_ids": [
+   "96a1f5ded950953f"
+  ],
+  "story_id": "96a1f5ded950953f",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797638431.4503493,
+  "text": "Ether Up 5.5% On The Day At $1,514\n\n#Ethereum #Markets",
+  "words": [],
+  "sources": [
+   "Market Data"
+  ],
+  "item_ids": [],
+  "story_id": "price:ETH-USD:1797638431",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": true
+ },
+ {
+  "ts": 1797638720.0493996,
+  "text": "🇺🇸 Nvidia’s Madison Huang Turns On Charm To Rebuild Father’s Status – Bloomberg\n\n#Nvidia #USA #Markets",
+  "words": [
+   "charm",
+   "father",
+   "huang",
+   "madison",
+   "nvidia",
+   "rebuild",
+   "statu",
+   "turn"
+  ],
+  "sources": [
+   "Bloomberg Tech"
+  ],
+  "item_ids": [
+   "512b23e952248f1b"
+  ],
+  "story_id": "512b23e952248f1b",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797638720.0493996,
+  "text": "Senate Prepares To Work Through Weekend – Bloomberg\n\n#Geopolitics",
+  "words": [
+   "prepar",
+   "senate",
+   "through",
+   "weekend",
+   "work"
+  ],
+  "sources": [
+   "Bloomberg Politics"
+  ],
+  "item_ids": [
+   "d54d9a9ea02f542d"
+  ],
+  "story_id": "d54d9a9ea02f542d",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797639322.1673653,
+  "text": "🇺🇸 Sanofi-Backed Biotech Diagonal Therapeutics Files For US IPO – Bloomberg\n\n#IPO #USA #Markets",
+  "words": [
+   "back",
+   "biotech",
+   "diagonal",
+   "file",
+   "ipo",
+   "sanofi",
+   "therapeutic"
+  ],
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "item_ids": [
+   "6c891dbce12a40e1"
+  ],
+  "story_id": "6c891dbce12a40e1",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797641128.6174436,
+  "text": "🇺🇸 Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year In Review – Bloomberg\n\n#WallStreet #AI #USA",
+  "words": [
+   "citi",
+   "global",
+   "goes",
+   "investable",
+   "making",
+   "milk",
+   "review",
+   "street",
+   "tea",
+   "wall"
+  ],
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "item_ids": [
+   "daa01071dbd382d3"
+  ],
+  "story_id": "daa01071dbd382d3",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797641128.6174436,
+  "text": "Oil Prices Mixed Friday After Ending Week Higher On Middle East Attacks – Seeking Alpha\n\n#CrudeOil #Markets",
+  "words": [
+   "attack",
+   "east",
+   "ending",
+   "friday",
+   "higher",
+   "middle",
+   "mixed",
+   "oil",
+   "pric"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "5dc7bb12d3ef8bdc"
+  ],
+  "story_id": "5dc7bb12d3ef8bdc",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797641423.4328012,
+  "text": "🇺🇸 Amazon Plans To Back Vistra Nuclear Project In Pennsylvania – Bloomberg\n\n#Amazon #USA #Markets",
+  "words": [
+   "amazon",
+   "back",
+   "nuclear",
+   "pennsylvania",
+   "plan",
+   "project",
+   "vistra"
+  ],
+  "sources": [
+   "Bloomberg Tech"
+  ],
+  "item_ids": [
+   "4a3af83d0f61e5bf"
+  ],
+  "story_id": "4a3af83d0f61e5bf",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797644129.3137386,
+  "text": "Bitcoin Up 3.1% On The Day At $47,100\n\n#Bitcoin #Markets",
+  "words": [],
+  "sources": [
+   "Market Data"
+  ],
+  "item_ids": [],
+  "story_id": "price:BTC-USD:1797644129",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": true
+ },
+ {
+  "ts": 1797645924.0414174,
+  "text": "Blackstone Mortgage Trust Foreclosing On Debt Of NYC’s Terminal Warehouse – Bloomberg\n\n#Markets",
+  "words": [
+   "blackstone",
+   "debt",
+   "foreclos",
+   "mortgage",
+   "nyc",
+   "terminal",
+   "trust",
+   "warehouse"
+  ],
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "item_ids": [
+   "f6475bb80d28a577"
+  ],
+  "story_id": "f6475bb80d28a577",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797645924.0414174,
+  "text": "🇺🇸 Trump Faces Legal Challenge Over ICE Use Of Passenger Data To Make Airport Arrests – ET\n\n#Trump #USA #Geopolitics",
+  "words": [
+   "administr",
+   "airline",
+   "airport",
+   "arrest",
+   "challenge",
+   "data",
+   "face",
+   "ice",
+   "immigr",
+   "legal",
+   "passenger",
+   "sued",
+   "trump",
+   "use"
+  ],
+  "sources": [
+   "Investing.com",
+   "Times of India"
+  ],
+  "item_ids": [
+   "04a362ebf30bcc0a",
+   "7a9e1a85b3679368"
+  ],
+  "story_id": "04a362ebf30bcc0a",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797650742.2667012,
+  "text": "🇻🇳🇺🇸 VietJet To Take Delivery Of 14 New Aircraft After Legal Dispute – Bloomberg\n\n#Vietnam #USA #Markets",
+  "words": [
+   "14",
+   "2",
+   "airbu",
+   "aircraft",
+   "boeing",
+   "delivery",
+   "dispute",
+   "legal",
+   "take",
+   "vietjet",
+   "vietnam",
+   "week"
+  ],
+  "sources": [
+   "Bloomberg Markets",
+   "Investing.com"
+  ],
+  "item_ids": [
+   "2c23e3f6ccad8956",
+   "8295f226ceb75970"
+  ],
+  "story_id": "2c23e3f6ccad8956",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797650742.2667012,
+  "text": "🇺🇸 'More Popular Than Ever': Trump Brushes Off Republican Revolt Over Epstein Files – ET\n\n#Trump #USA #Geopolitics",
+  "words": [
+   "bill",
+   "brush",
+   "call",
+   "claim",
+   "epstein",
+   "ever",
+   "file",
+   "happen",
+   "him",
+   "lawmaker",
+   "popular",
+   "republican",
+   "revolt",
+   "thank",
+   "trump",
+   "veto"
+  ],
+  "sources": [
+   "Guardian World",
+   "Times of India"
+  ],
+  "item_ids": [
+   "e1a8cb8142581eca",
+   "764b10914df476e7"
+  ],
+  "story_id": "e1a8cb8142581eca",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797652242.48142,
+  "text": "🔴 BREAKING: 🇺🇸🇮🇱 Trump Administration Advances Nearly $7bn In Arms Sales To Israel - NYT – Investing.com\n\n#Trump #USA #Israel",
+  "words": [
+   "7bn",
+   "administr",
+   "advanc",
+   "airstrike",
+   "arms",
+   "bomb",
+   "clear",
+   "equipment",
+   "israel",
+   "nearly",
+   "nyt",
+   "sale",
+   "tens",
+   "thousand",
+   "trump"
+  ],
+  "sources": [
+   "Investing.com",
+   "Times of India"
+  ],
+  "item_ids": [
+   "bcb4b13003748f07",
+   "9b7cc60c79cf221f"
+  ],
+  "story_id": "bcb4b13003748f07",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": true,
+  "is_price": false
+ },
+ {
+  "ts": 1797654035.8101337,
+  "text": "Lion Group GAAP EPS Of $0.00, Revenue Of $306.7M – Seeking Alpha\n\n#Markets",
+  "words": [
+   "0",
+   "00",
+   "01",
+   "03",
+   "03m",
+   "10m",
+   "2",
+   "306",
+   "95",
+   "commoditi",
+   "davi",
+   "eps",
+   "gaap",
+   "group",
+   "hospitality",
+   "innsuit",
+   "limit",
+   "lion",
+   "revenue",
+   "trust"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "ef59dd5cef159832",
+   "0abf382d131edf09",
+   "361e960b5929828b"
+  ],
+  "story_id": "ef59dd5cef159832",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797654035.8101337,
+  "text": "Flanigan's GAAP EPS Of $4.32, Revenue Of $22.69M – Seeking Alpha\n\n#Markets",
+  "words": [
+   "22",
+   "32",
+   "4",
+   "69m",
+   "eps",
+   "flanigan",
+   "gaap",
+   "revenue"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "bf7642ea4afea2c3"
+  ],
+  "story_id": "bf7642ea4afea2c3",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797654320.1764612,
+  "text": "Sunrise New Energy GAAP EPS Of -$5.86, Revenue Of $31.31M – Seeking Alpha\n\n#Markets",
+  "words": [
+   "31",
+   "31m",
+   "5",
+   "86",
+   "energy",
+   "eps",
+   "gaap",
+   "revenue",
+   "sunrise"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "49a0a7c88f3f62ea"
+  ],
+  "story_id": "ef59dd5cef159832",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797658528.6840105,
+  "text": "🇺🇸 ‘The Truth Is Too Ominous For Our Brains’: Simon Rich On His OpenAI Movie Artificial – FT\n\n#OpenAI #USA #Markets",
+  "words": [
+   "artificial",
+   "brain",
+   "movie",
+   "ominou",
+   "openai",
+   "rich",
+   "simon",
+   "too",
+   "truth"
+  ],
+  "sources": [
+   "FT Companies"
+  ],
+  "item_ids": [
+   "e7fde61b1bf3c895"
+  ],
+  "story_id": "e7fde61b1bf3c895",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797658528.6840105,
+  "text": "Tidings From ‘A Christmas Carol’ For The IPO Market – FT\n\n#IPO #Markets",
+  "words": [
+   "carol",
+   "christma",
+   "ipo",
+   "market",
+   "tiding"
+  ],
+  "sources": [
+   "FT Markets"
+  ],
+  "item_ids": [
+   "92cb08a60377988e"
+  ],
+  "story_id": "92cb08a60377988e",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797658528.6840105,
+  "text": "The FT Stock Picking Game Reaches A Thrilling Conclusion\n\n#Markets",
+  "words": [
+   "conclusion",
+   "game",
+   "pick",
+   "reach",
+   "stock",
+   "thrill"
+  ],
+  "sources": [
+   "FT Markets"
+  ],
+  "item_ids": [
+   "99109b2a4cb07efa"
+  ],
+  "story_id": "99109b2a4cb07efa",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797658528.6840105,
+  "text": "Macquarie Hands KCom To Lenders After £500mn Writedown\n\n#Markets",
+  "words": [
+   "500mn",
+   "hand",
+   "kcom",
+   "lender",
+   "macquarie",
+   "writedown"
+  ],
+  "sources": [
+   "FT Companies"
+  ],
+  "item_ids": [
+   "23f8ee3ccae54de6"
+  ],
+  "story_id": "23f8ee3ccae54de6",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797661222.109136,
+  "text": "Countries Are Racing To Build Small Nuclear Reactors. They Disagree On Who Should Pay – CNBC\n\n#Geopolitics",
+  "words": [
+   "build",
+   "countri",
+   "disagree",
+   "nuclear",
+   "pay",
+   "racing",
+   "reactor",
+   "should",
+   "small"
+  ],
+  "sources": [
+   "CNBC Tech"
+  ],
+  "item_ids": [
+   "c869072cbea72c6f"
+  ],
+  "story_id": "c869072cbea72c6f",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797668425.929915,
+  "text": "🇨🇳🇺🇸 China Extends Rubber Anti-Dumping Duties On US, EU And Korea – Bloomberg\n\n#China #USA #EU",
+  "words": [
+   "anti",
+   "china",
+   "dump",
+   "duti",
+   "extend",
+   "korea",
+   "rubber"
+  ],
+  "sources": [
+   "Bloomberg Politics"
+  ],
+  "item_ids": [
+   "4614c003ad30182d"
+  ],
+  "story_id": "4614c003ad30182d",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797670519.7703767,
+  "text": "🇩🇪 Merz Is Piling Debt Onto World’s Last Big Top-Rated Sovereign – Bloomberg\n\n#Germany #Markets",
+  "words": [
+   "debt",
+   "merz",
+   "onto",
+   "piling",
+   "rated",
+   "sovereign",
+   "world"
+  ],
+  "sources": [
+   "Bloomberg Economics"
+  ],
+  "item_ids": [
+   "327fa15101cfe08c"
+  ],
+  "story_id": "327fa15101cfe08c",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797670845.6312084,
+  "text": "🇯🇵🇺🇸 Japan's Renesas To Buy US Chip Software Developer Aras In $2.25bn Deal – Nikkei\n\n#Japan #USA #Markets",
+  "words": [
+   "2",
+   "25bn",
+   "aras",
+   "buy",
+   "chip",
+   "deal",
+   "developer",
+   "japan",
+   "renesa",
+   "software"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "cf3086a550344a95"
+  ],
+  "story_id": "cf3086a550344a95",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797670845.6312084,
+  "text": "🇯🇵🇺🇸 Japan Cooking Oil Maker Nisshin Oillio To Buy US Peer, Build Italy Factory – Nikkei\n\n#CrudeOil #Japan #USA",
+  "words": [
+   "build",
+   "buy",
+   "cook",
+   "factory",
+   "italy",
+   "japan",
+   "maker",
+   "nisshin",
+   "oil",
+   "oillio",
+   "peer"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "e9902d304ece3953"
+  ],
+  "story_id": "e9902d304ece3953",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797670845.6312084,
+  "text": "🇺🇸 Asian Shares Gain After Nvidia Powers Rise In US Tech Stocks – Nikkei\n\n#Nvidia #USA #Markets",
+  "words": [
+   "asian",
+   "gain",
+   "nvidia",
+   "power",
+   "rise",
+   "shar",
+   "stock",
+   "tech"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "698128fbf14b2721"
+  ],
+  "story_id": "698128fbf14b2721",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797670845.6312084,
+  "text": "🇺🇸🇨🇳 US Set To Wall Off Market From Chinese Cars As Analysts Warn Of Pitfalls – Nikkei\n\n#USA #China #Markets",
+  "words": [
+   "analyst",
+   "cars",
+   "chinese",
+   "market",
+   "pitfall",
+   "wall",
+   "warn"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "25a7862a1e0c43c2"
+  ],
+  "story_id": "25a7862a1e0c43c2",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797670845.6312084,
+  "text": "🇺🇸🇹🇼 Foxconn Says Nvidia AI Chips Stolen In Taiwan – Nikkei\n\n#AI #Nvidia #USA",
+  "words": [
+   "chip",
+   "foxconn",
+   "nvidia",
+   "stolen",
+   "taiwan"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "ff014ae60a35fdeb"
+  ],
+  "story_id": "ff014ae60a35fdeb",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797670845.6312084,
+  "text": "🇯🇵 Toyota Workers Union Sets 1st Group-Wide Pay Raise Target In 7 Years – Nikkei\n\n#Japan #Markets",
+  "words": [
+   "1st",
+   "7",
+   "group",
+   "pay",
+   "raise",
+   "target",
+   "toyota",
+   "union",
+   "wide",
+   "worker"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "7dab20e8bef100d0"
+  ],
+  "story_id": "7dab20e8bef100d0",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797670845.6312084,
+  "text": "Kansai Electric Buys Rihga Royal Hotel Osaka From Property Investor BGO – Nikkei\n\n#Markets",
+  "words": [
+   "bgo",
+   "buys",
+   "electric",
+   "hotel",
+   "investor",
+   "kansai",
+   "osaka",
+   "property",
+   "rihga",
+   "royal"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "9be24adfca3b19fa"
+  ],
+  "story_id": "9be24adfca3b19fa",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797670845.6312084,
+  "text": "🇯🇵 SoftBank, Sony-Backed Venture Develops Sovereign Physical AI Models For Japan – Nikkei\n\n#AI #SoftBank #Japan",
+  "words": [
+   "back",
+   "develop",
+   "japan",
+   "model",
+   "physical",
+   "softbank",
+   "sony",
+   "sovereign",
+   "venture"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "3f9c0646be1cf925"
+  ],
+  "story_id": "3f9c0646be1cf925",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797670845.6312084,
+  "text": "🇯🇵 BOJ Chief Ueda Puts Wage Talks, Consumption Tax Cut In Focus For 2027 – Nikkei\n\n#BOJ #Japan #Markets",
+  "words": [
+   "2027",
+   "boj",
+   "chief",
+   "consumption",
+   "cut",
+   "focu",
+   "puts",
+   "talk",
+   "tax",
+   "ueda",
+   "wage"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "1c6c6792639daba4"
+  ],
+  "story_id": "1c6c6792639daba4",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797670845.6312084,
+  "text": "🇵🇭 Kioxia To Buy Toshiba's Philippine SSD Assembly Plant Amid AI Boom – Nikkei\n\n#AI #Philippines #Markets",
+  "words": [
+   "assembly",
+   "boom",
+   "buy",
+   "kioxia",
+   "philippine",
+   "plant",
+   "ssd",
+   "toshiba"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "c843a9fdca9677aa"
+  ],
+  "story_id": "c843a9fdca9677aa",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797671136.3988166,
+  "text": "🇵🇰🇨🇳 Pakistan Signals J-35 Buy From China To Gain Stealth Capability – Nikkei\n\n#Pakistan #China #Markets",
+  "words": [
+   "35",
+   "buy",
+   "capability",
+   "china",
+   "gain",
+   "pakistan",
+   "signal",
+   "stealth"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "af066320c96e967c"
+  ],
+  "story_id": "af066320c96e967c",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797671136.3988166,
+  "text": "🇹🇭 Myanmar Military's Fight For Border Trade Puts Thailand In A Bind – Nikkei\n\n#Thailand #Markets",
+  "words": [
+   "bind",
+   "border",
+   "fight",
+   "military",
+   "myanmar",
+   "puts",
+   "thailand",
+   "trade"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "73418c8364e9654f"
+  ],
+  "story_id": "73418c8364e9654f",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797671136.3988166,
+  "text": "🇨🇳🇯🇵 The Yuan Is Chasing Borrowers; The Yen Kept Its Investors – Nikkei\n\n#Forex #China #Japan",
+  "words": [
+   "borrower",
+   "chas",
+   "investor",
+   "kept",
+   "yen",
+   "yuan"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "ab9cbb7adaa2921d"
+  ],
+  "story_id": "ab9cbb7adaa2921d",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797671136.3988166,
+  "text": "🇨🇳🇭🇰 BYD Loses Out On Hong Kong Next-Gen Smart Mass Transit Project – Nikkei\n\n#China #HongKong #Markets",
+  "words": [
+   "byd",
+   "gen",
+   "hong",
+   "kong",
+   "lose",
+   "mass",
+   "next",
+   "project",
+   "smart",
+   "transit"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "61510cb21d278881"
+  ],
+  "story_id": "61510cb21d278881",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797671136.3988166,
+  "text": "🇯🇵 Columbia-Nikkei Journalism Scholarship Awarded To Thisanka Siripala\n\n#Nikkei #Japan #Markets",
+  "words": [
+   "award",
+   "columbia",
+   "journalism",
+   "nikkei",
+   "scholarship",
+   "siripala",
+   "thisanka"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "309951fce2a17a71"
+  ],
+  "story_id": "309951fce2a17a71",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797671136.3988166,
+  "text": "Energy Giants Greenlight $14bn Papua New Guinea LNG Project – Nikkei\n\n#Markets",
+  "words": [
+   "14bn",
+   "energy",
+   "giant",
+   "greenlight",
+   "guinea",
+   "lng",
+   "papua",
+   "project"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "f9e0dc95d673bdb8"
+  ],
+  "story_id": "f9e0dc95d673bdb8",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797671136.3988166,
+  "text": "🇸🇬🇺🇸 Editor's Choice: Singapore's Tech Hub Status Tested By U.S.-China Rivalry – Nikkei\n\n#Singapore #USA #China",
+  "words": [
+   "china",
+   "choice",
+   "editor",
+   "hub",
+   "rivalry",
+   "singapore",
+   "statu",
+   "tech",
+   "test"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "92c5a3d7c9167ceb"
+  ],
+  "story_id": "92c5a3d7c9167ceb",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797671136.3988166,
+  "text": "🇰🇷🇺🇸 South Korea Approves $7.6bn For Texas Power Plant Ahead Of Lee-Trump Talks – Nikkei\n\n#Trump #SouthKorea #USA",
+  "words": [
+   "6bn",
+   "7",
+   "ahead",
+   "approv",
+   "korea",
+   "lee",
+   "plant",
+   "power",
+   "south",
+   "talk",
+   "texa",
+   "trump"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "e73e7ac1dec5ed03"
+  ],
+  "story_id": "9c26be1776bf0349",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797671136.3988166,
+  "text": "🇰🇷🇨🇿 Seoul's Czech Nuclear Power Plans Advance But US Royalties Limit EU Scope – Nikkei\n\n#SouthKorea #Czechia #USA",
+  "words": [
+   "advance",
+   "czech",
+   "limit",
+   "nuclear",
+   "plan",
+   "power",
+   "royalti",
+   "scope",
+   "seoul"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "ea4478bd4793013c"
+  ],
+  "story_id": "ea4478bd4793013c",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797671136.3988166,
+  "text": "🇯🇵🇺🇸 Japan Shelves Nuclear-Armed US Vessel Exemptions In Security Documents – Nikkei\n\n#Japan #USA #Geopolitics",
+  "words": [
+   "armed",
+   "document",
+   "exemption",
+   "japan",
+   "nuclear",
+   "security",
+   "shelv",
+   "vessel"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "d6f198e376483248"
+  ],
+  "story_id": "d6f198e376483248",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797671424.9808633,
+  "text": "🇺🇸🇨🇳 Eurasia Moves To Center Of US Strategic Competition With China – Nikkei\n\n#USA #China #Geopolitics",
+  "words": [
+   "center",
+   "china",
+   "competition",
+   "eurasia",
+   "move",
+   "strategic"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "2a0c13e40a17fb3e"
+  ],
+  "story_id": "2a0c13e40a17fb3e",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797671424.9808633,
+  "text": "🇨🇳🇹🇼 'Time Running Out' As China Bends Taiwan Strait Status Quo: Think Tank – Nikkei\n\n#China #Taiwan #Geopolitics",
+  "words": [
+   "bend",
+   "china",
+   "quo",
+   "runn",
+   "statu",
+   "strait",
+   "taiwan",
+   "tank",
+   "think",
+   "time"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "3993b1aea62628ce"
+  ],
+  "story_id": "3993b1aea62628ce",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797671424.9808633,
+  "text": "🇯🇵 Japan Startup Uses Laser To Keep Drone Flying For 12 Hours – Nikkei\n\n#Japan #Geopolitics",
+  "words": [
+   "12",
+   "drone",
+   "flying",
+   "hour",
+   "japan",
+   "keep",
+   "laser",
+   "startup",
+   "uses"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "9ea618159b924527"
+  ],
+  "story_id": "9ea618159b924527",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797671424.9808633,
+  "text": "🇵🇭 Philippine Senate Convicts Sara Duterte, Removes Her From Office – Nikkei\n\n#Philippines #Geopolitics",
+  "words": [
+   "convict",
+   "duterte",
+   "office",
+   "philippine",
+   "remov",
+   "sara",
+   "senate"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "3ca50b10e28cd0aa"
+  ],
+  "story_id": "3ca50b10e28cd0aa",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797671424.9808633,
+  "text": "🇯🇵 Mitsubishi Heavy Open To Building Nuclear Subs, If Japan Asks – Nikkei\n\n#Japan #Geopolitics",
+  "words": [
+   "asks",
+   "build",
+   "heavy",
+   "japan",
+   "mitsubishi",
+   "nuclear",
+   "open",
+   "subs"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "7fff75f62a38ec07"
+  ],
+  "story_id": "7fff75f62a38ec07",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797678320.7706375,
+  "text": "🇮🇷🇺🇸 Iran Stand-Off Threatens To Derail US Defence Bill For First Time In 65 Years – FT\n\n#Iran #USA #Geopolitics",
+  "words": [
+   "65",
+   "bill",
+   "defence",
+   "derail",
+   "iran",
+   "stand",
+   "threaten",
+   "time"
+  ],
+  "sources": [
+   "FT World"
+  ],
+  "item_ids": [
+   "1dcb85131b57d1f6"
+  ],
+  "story_id": "1dcb85131b57d1f6",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797679826.8948643,
+  "text": "IMF Boosts Congo Loan Programs By $530 Million To Fight Ebola – Bloomberg\n\n#Markets",
+  "words": [
+   "530",
+   "boost",
+   "congo",
+   "ebola",
+   "fight",
+   "imf",
+   "loan",
+   "million",
+   "program"
+  ],
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "item_ids": [
+   "1b6195ab47f598cb"
+  ],
+  "story_id": "1b6195ab47f598cb",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797680422.952485,
+  "text": "🇯🇵🇺🇦 Japan To Give Ukraine $3.5 Billion In Budget Aid, Zelenskyy Says – Bloomberg\n\n#Japan #Ukraine #Markets",
+  "words": [
+   "3",
+   "5",
+   "aid",
+   "billion",
+   "budget",
+   "give",
+   "japan",
+   "ukraine",
+   "zelenskyy"
+  ],
+  "sources": [
+   "Bloomberg Politics"
+  ],
+  "item_ids": [
+   "c57e9c2f62f14524"
+  ],
+  "story_id": "c57e9c2f62f14524",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797681630.0177906,
+  "text": "'Obviously Completely Political': In Sonia Gandhi FIR Order, Congress Senses Opportunity – NDTV\n\n#Geopolitics",
+  "words": [
+   "asli",
+   "bjp",
+   "chor",
+   "completely",
+   "congres",
+   "crie",
+   "dig",
+   "fir",
+   "gandhi",
+   "obviously",
+   "opportunity",
+   "order",
+   "political",
+   "sens",
+   "sonia",
+   "take",
+   "vendetta",
+   "vote"
+  ],
+  "sources": [
+   "NDTV",
+   "Times of India"
+  ],
+  "item_ids": [
+   "89470a3d26da621a",
+   "35c44883c5548d3a"
+  ],
+  "story_id": "89470a3d26da621a",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797681920.4072425,
+  "text": "🇺🇸 'Avengers: Doomsday' Puts CEO Josh D'Amaro's 'One Disney' Strategy In Focus – CNBC\n\n#USA #Markets",
+  "words": [
+   "amaro",
+   "avenger",
+   "ceo",
+   "disney",
+   "doomsday",
+   "focu",
+   "josh",
+   "one",
+   "puts",
+   "strategy"
+  ],
+  "sources": [
+   "CNBC"
+  ],
+  "item_ids": [
+   "63d862313e55b942"
+  ],
+  "story_id": "63d862313e55b942",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797682226.0415065,
+  "text": "KeyBanc Sees 2027 As Stock Pickers' Market For Software Shares, Favors Procore, JFrog – Seeking Alpha\n\n#Markets",
+  "words": [
+   "2027",
+   "favor",
+   "jfrog",
+   "keybanc",
+   "market",
+   "picker",
+   "procore",
+   "sees",
+   "shar",
+   "software",
+   "stock"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "eecf4914ab995c6f"
+  ],
+  "story_id": "eecf4914ab995c6f",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797686140.8930821,
+  "text": "🇺🇸 Trump’s Asia Policy Raises Risks For US Allies – Bloomberg\n\n#Trump #USA #Geopolitics",
+  "words": [
+   "alli",
+   "asia",
+   "policy",
+   "rais",
+   "risk",
+   "trump"
+  ],
+  "sources": [
+   "Bloomberg Tech"
+  ],
+  "item_ids": [
+   "0fc54c5a63905c9e"
+  ],
+  "story_id": "0fc54c5a63905c9e",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797686729.4318137,
+  "text": "🇺🇸 Wall Street’s New ‘Chipdollar’ Theory — That AI Is Fueling The Dollar — Has One Fatal Flaw – WSJ\n\n#Forex #WallStreet #AI",
+  "words": [
+   "chipdollar",
+   "dollar",
+   "fatal",
+   "flaw",
+   "fuel",
+   "has",
+   "one",
+   "street",
+   "theory",
+   "wall"
+  ],
+  "sources": [
+   "MarketWatch"
+  ],
+  "item_ids": [
+   "6fa8ba067f71294d"
+  ],
+  "story_id": "6fa8ba067f71294d",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797687633.518737,
+  "text": "🇫🇷 Shops Boarded Up In Paris As France Prepares For Fresh Protests, 70k Police Deployed – ET\n\n#France #Geopolitics",
+  "words": [
+   "70k",
+   "ahead",
+   "board",
+   "cost",
+   "deploy",
+   "france",
+   "fresh",
+   "living",
+   "nationwide",
+   "pari",
+   "police",
+   "prepar",
+   "protest",
+   "shop"
+  ],
+  "sources": [
+   "Al Jazeera",
+   "Times of India"
+  ],
+  "item_ids": [
+   "7133f38bccacecb0",
+   "eb32f8804dd54ddd"
+  ],
+  "story_id": "7133f38bccacecb0",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797689725.7918231,
+  "text": "🇳🇵🇮🇱 Nepal Demands \"Full Accountability\" After Israeli Strike Kills Peacekeepers – NDTV\n\n#Nepal #Israel #Geopolitics",
+  "words": [
+   "accountability",
+   "demand",
+   "full",
+   "israeli",
+   "kill",
+   "nepal",
+   "peacekeeper",
+   "strike",
+   "syria",
+   "want"
+  ],
+  "sources": [
+   "Al Jazeera",
+   "NDTV"
+  ],
+  "item_ids": [
+   "a94524711ffdfab9",
+   "91b47302cc4a41ec"
+  ],
+  "story_id": "a94524711ffdfab9",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797690026.1548147,
+  "text": "🇷🇺🇺🇦 Russia Kills One, Injures Three In Attacks On Ukraine’s Zaporizhzhia – Al Jazeera\n\n#CrudeOil #Russia #Ukraine",
+  "words": [
+   "attack",
+   "drone",
+   "hit",
+   "injur",
+   "kill",
+   "oil",
+   "one",
+   "refinery",
+   "russia",
+   "southern",
+   "three",
+   "ukraine",
+   "zaporizhzhia"
+  ],
+  "sources": [
+   "Al Jazeera",
+   "Investing.com"
+  ],
+  "item_ids": [
+   "7cec86bd99fa5501",
+   "317b5b8db3632f6e"
+  ],
+  "story_id": "7cec86bd99fa5501",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797690630.6725128,
+  "text": "🇨🇱 Anglo Faces Copper-Mine Shutdown After Fresh Spill In Chile – Bloomberg\n\n#Chile #Markets",
+  "words": [
+   "anglo",
+   "chile",
+   "copper",
+   "face",
+   "fresh",
+   "mine",
+   "shutdown",
+   "spill"
+  ],
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "item_ids": [
+   "546176efd4c5d528"
+  ],
+  "story_id": "546176efd4c5d528",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797690630.6725128,
+  "text": "🇺🇸 Vance And Rubio Pivot Away From Trump As 2028 Shadow Campaign Heats Up – FT\n\n#Trump #USA #Geopolitics",
+  "words": [
+   "2028",
+   "away",
+   "campaign",
+   "heat",
+   "pivot",
+   "rubio",
+   "shadow",
+   "trump",
+   "vance"
+  ],
+  "sources": [
+   "FT World"
+  ],
+  "item_ids": [
+   "61d4b3123f8efcf9"
+  ],
+  "story_id": "61d4b3123f8efcf9",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797692721.39993,
+  "text": "Buy-Now-Pay-Later Is A ‘Slippery Slope’ For Teens Learning To Use Money – WSJ\n\n#Markets",
+  "words": [
+   "buy",
+   "later",
+   "learn",
+   "money",
+   "pay",
+   "slippery",
+   "slope",
+   "teen",
+   "use"
+  ],
+  "sources": [
+   "MarketWatch"
+  ],
+  "item_ids": [
+   "209fdb7a59195966"
+  ],
+  "story_id": "209fdb7a59195966",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797693024.6653833,
+  "text": "🇮🇶🇺🇸 Iraq Lures Exxon, Chevron With Oil Riches As OPEC Relations Sour – Bloomberg\n\n#CrudeOil #Iraq #USA",
+  "words": [
+   "chevron",
+   "exxon",
+   "iraq",
+   "lure",
+   "oil",
+   "opec",
+   "relation",
+   "rich",
+   "sour"
+  ],
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "item_ids": [
+   "2c515b98921b8a48"
+  ],
+  "story_id": "2c515b98921b8a48",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797693024.6653833,
+  "text": "🇯🇵 Japanese Companies Issue Record $160bn In Foreign-Currency Bonds – Nikkei\n\n#Bonds #Forex #Japan",
+  "words": [
+   "160bn",
+   "bond",
+   "compani",
+   "currency",
+   "foreign",
+   "issue",
+   "japanese",
+   "record"
+  ],
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "item_ids": [
+   "733994b170444366"
+  ],
+  "story_id": "733994b170444366",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797693333.2456439,
+  "text": "Crypto Stocks Cap Brutal Year Of Hacks, AI Fears And Politics – Bloomberg\n\n#Crypto #AI #Markets",
+  "words": [
+   "brutal",
+   "cap",
+   "crypto",
+   "fear",
+   "hack",
+   "politic",
+   "stock"
+  ],
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "item_ids": [
+   "8a9e43c6a15798a1"
+  ],
+  "story_id": "8a9e43c6a15798a1",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797695719.5097597,
+  "text": "🇺🇸 Battle Of The Bots: SpaceX's Grok Bot Wins Early AI Agent Ranking Over Meta's Muse – Seeking Alpha\n\n#AI #Meta #USA",
+  "words": [
+   "agent",
+   "battle",
+   "bot",
+   "bots",
+   "early",
+   "grok",
+   "meta",
+   "muse",
+   "rank",
+   "spacex",
+   "wins"
+  ],
+  "sources": [
+   "Seeking Alpha"
+  ],
+  "item_ids": [
+   "c9ed3bd54d870d99"
+  ],
+  "story_id": "c9ed3bd54d870d99",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": false
+ },
+ {
+  "ts": 1797696332.0878358,
+  "text": "🇨🇳 USD/CNY Falls Below 6.7, Now At 6.6950\n\n#Yuan #Markets",
+  "words": [],
+  "sources": [
+   "Market Data"
+  ],
+  "item_ids": [],
+  "story_id": "price:CNY=X:1797696332",
+  "platforms": [
+   "Telegram"
+  ],
+  "breaking": false,
+  "is_price": true
+ }
+]

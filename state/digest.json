@@ -1,0 +1,768 @@
+{
+ "queue": [],
+ "batch": null,
+ "used": {
+  "nike nke trades at a new 52 week low rsi 28": 1797627631.9972804,
+  "ether up 4 1 on the day at 1 494": 1797627631.9972804,
+  "s p 500 rises above 7 300 now at 7 302": 1797629432.7040637,
+  "kevin warsh s battle against inflation spells tough love for wall street": 1797629432.7040637,
+  "kandal m venture receives nasdaq noncompliance notice": 1797629432.7040637,
+  "eaton vance floating rate income trust declares 0 074 dividend": 1797629432.7040637,
+  "vix down 15 8 on the day at 17 17": 1797629432.7040637,
+  "virtus diversified income convertible fund declares 1 154 dividend": 1797629432.7040637,
+  "killam apartment reit declares cad 0 06 dividend": 1797629432.7040637,
+  "capitol federal financial declares 0 04 dividend": 1797629432.7040637,
+  "fold jumps 30 in after hours after setting 1 for 25 reverse stock split": 1797629432.7040637,
+  "anthropic gains 12 as nasdaq 100 inclusion approaches": 1797629432.7040637,
+  "nasdaq adds 5 5 this week as wall street ends in the green": 1797629432.7040637,
+  "ff robotics gets minimum bid price deficiency notice from nasdaq": 1797629432.7040637,
+  "france adopts pre election budget warding off market backlash": 1797629432.7040637,
+  "central eastern europe fund declares 0 7515 dividend": 1797629432.7040637,
+  "japan s defense strategy overhaul a step in right direction pentagon official": 1797629432.7040637,
+  "s p 500 logs strong weekly advance as ai stocks fuel rally": 1797629432.7040637,
+  "franklin templeton raises quarterly dividend by 3 to 0 34 share": 1797629432.7040637,
+  "growing recession fears lurk in stock yield lockstep economist": 1797629432.7040637,
+  "congress is poised to take the lead on ai regulation in 2027": 1797629432.7040637,
+  "bumble taps 300 million private credit loan for take private": 1797631254.3927133,
+  "centrus energy climbs 8 amid broader market upswing": 1797631254.3927133,
+  "starwood property trust declares 0 33 dividend": 1797631254.3927133,
+  "lumen technologies advances 10 alongside sector rally": 1797631254.3927133,
+  "permianville royalty trust raises monthly dividend by 14 7 to 0 0109 share": 1797631254.3927133,
+  "gas bills to rise by 237 a year from january": 1797631254.3927133,
+  "goldman s chief economist on navigating volatility": 1797631254.3927133,
+  "token cat faces nasdaq deficiency notice after 30 day price breach": 1797631254.3927133,
+  "stocks rise for third day but micron stalls chip rally": 1797631254.3927133,
+  "joby aviation gains 13 as peers rally": 1797631254.3927133,
+  "usd cny falls below 6 7 now at 6 6950": 1797631254.3927133,
+  "eu at impasse on excluding japan south korea from ev parts incentives": 1797631254.3927133,
+  "marijuana stocks plunge after judge recommends against rescheduling for recreational weed": 1797631254.3927133,
+  "luigi mangione sentenced to 35 years in prison in killing of unitedhealthcare ceo": 1797631254.3927133,
+  "honda s young new ceo says bosses own mistakes now he s the boss": 1797631254.3927133,
+  "anthropic soars 12 to close above 2 trillion market cap for the first time": 1797631254.3927133,
+  "nasdaq jumps 6 for the week as tech stocks lead rally": 1797631254.3927133,
+  "anthropic tops 2 trillion nike stock eyes its worst year ever this week on wall street": 1797631254.3927133,
+  "ether rises above 1 500 now at 1 506": 1797631254.3927133,
+  "bitcoin paper losses top 400 billion after painful rout": 1797631254.3927133,
+  "nuscale power climbs 16 alongside broader market gains": 1797631254.3927133,
+  "bessent spoke to nvidia board on security company tells senator": 1797631254.3927133,
+  "trump floats potential meeting with north korea s kim next year": 1797633027.974664,
+  "us stocks extend gains on ai optimism": 1797633027.974664,
+  "principal real estate income fund renews share buyback program": 1797633027.974664,
+  "chargepoint extends recent rally with another 14 advance": 1797633027.974664,
+  "opportunity bancorp ceo to retire in may 2027 president to succeed": 1797633027.974664,
+  "trump brings bessent lutnick in for unity meeting amid feud": 1797633027.974664,
+  "goldman s top analysts on why they expect lower inflation in 2027": 1797634833.9077811,
+  "judge orders trump tariff refunds in class action opposed by us": 1797634833.9077811,
+  "trump refers to china as top chipmaker in slight to taiwan": 1797634833.9077811,
+  "guggenheim s siegel on nike earnings turnaround plans": 1797634833.9077811,
+  "carnival forecasts 2027 net income of 3 4b on 3 2 normalized yield growth and 1 8 unit cost growth": 1797634833.9077811,
+  "gold resumes sharp slide on fed rate hike outlook": 1797634833.9077811,
+  "jd sports ceo on shopping trends retail outlook": 1797634833.9077811,
+  "sparta capital ceo resigns": 1797634833.9077811,
+  "gopuff ceo on partnership with influencer ishowspeed": 1797634833.9077811,
+  "mark walter s insurers get credit ratings downgraded by am best": 1797634833.9077811,
+  "us soldier who bet on maduro capture convicted in polymarket trading case": 1797636635.8567462,
+  "closing out 2026 riding out volatility cash maxxxing": 1797636635.8567462,
+  "trump threatens to withdraw troops from korea over trade deficit": 1797636635.8567462,
+  "united nations expected to name guyanese diplomat interim chief": 1797636635.8567462,
+  "canada us almost there on tariff deal carney tells cbc": 1797636635.8567462,
+  "anthropic is now in rarefied air as stock surge pushes valuation above 2 trillion": 1797636635.8567462,
+  "michaels ceo on seasonal crafts and analog experiences": 1797636635.8567462,
+  "oracle openai data center gas pipeline delayed for three months": 1797636635.8567462,
+  "us soldier found guilty of wire fraud in 400 000 bet on maduro s ouster": 1797636635.8567462,
+  "wall street regulator scraps equities trade through rule": 1797638431.4503493,
+  "trump renews wish to fire fed s lisa cook with report due soon": 1797638431.4503493,
+  "esper says china is getting access to advanced us chips": 1797638431.4503493,
+  "hill says nvidia chip investigation is not over": 1797638431.4503493,
+  "trump s foreign student ban sent back to judge for fresh review": 1797638431.4503493,
+  "ether up 5 5 on the day at 1 514": 1797640227.15357,
+  "nvidia s madison huang turns on charm to rebuild father s status": 1797640227.15357,
+  "senate prepares to work through weekend": 1797640227.15357,
+  "sanofi backed biotech diagonal therapeutics files for us ipo": 1797640227.15357,
+  "wall street week making cities investable milk tea goes global ai s year in review": 1797642029.34734,
+  "oil prices mixed friday after ending week higher on middle east attacks": 1797642029.34734,
+  "amazon plans to back vistra nuclear project in pennsylvania": 1797642029.34734,
+  "bitcoin up 3 1 on the day at 47 100": 1797645636.5924623,
+  "blackstone mortgage trust foreclosing on debt of nyc s terminal warehouse": 1797647433.0262892,
+  "trump faces legal challenge over ice use of passenger data to make airport arrests": 1797647433.0262892,
+  "vietjet to take delivery of 14 new aircraft after legal dispute": 1797651029.652121,
+  "more popular than ever trump brushes off republican revolt over epstein files": 1797651029.652121,
+  "trump administration advances nearly 7bn in arms sales to israel nyt": 1797652833.1297753,
+  "lion group gaap eps of 0 00 revenue of 306 7m": 1797654627.7105925,
+  "flanigan s gaap eps of 4 32 revenue of 22 69m": 1797654627.7105925,
+  "sunrise new energy gaap eps of 5 86 revenue of 31 31m": 1797654627.7105925,
+  "the truth is too ominous for our brains simon rich on his openai movie artificial": 1797660032.1929564,
+  "tidings from a christmas carol for the ipo market": 1797660032.1929564,
+  "the ft stock picking game reaches a thrilling conclusion": 1797660032.1929564,
+  "macquarie hands kcom to lenders after 500mn writedown": 1797660032.1929564,
+  "countries are racing to build small nuclear reactors they disagree on who should pay": 1797661825.7109323,
+  "china extends rubber anti dumping duties on us eu and korea": 1797669028.8366988,
+  "merz is piling debt onto world s last big top rated sovereign": 1797670845.6312084,
+  "japan s renesas to buy us chip software developer aras in 2 25bn deal": 1797672629.0038326,
+  "japan cooking oil maker nisshin oillio to buy us peer build italy factory": 1797672629.0038326,
+  "asian shares gain after nvidia powers rise in us tech stocks": 1797672629.0038326,
+  "us set to wall off market from chinese cars as analysts warn of pitfalls": 1797672629.0038326,
+  "foxconn says nvidia ai chips stolen in taiwan": 1797672629.0038326,
+  "toyota workers union sets 1st group wide pay raise target in 7 years": 1797672629.0038326,
+  "kansai electric buys rihga royal hotel osaka from property investor bgo": 1797672629.0038326,
+  "softbank sony backed venture develops sovereign physical ai models for japan": 1797672629.0038326,
+  "boj chief ueda puts wage talks consumption tax cut in focus for 2027": 1797672629.0038326,
+  "kioxia to buy toshiba s philippine ssd assembly plant amid ai boom": 1797672629.0038326,
+  "pakistan signals j 35 buy from china to gain stealth capability": 1797672629.0038326,
+  "myanmar military s fight for border trade puts thailand in a bind": 1797672629.0038326,
+  "the yuan is chasing borrowers the yen kept its investors": 1797672629.0038326,
+  "byd loses out on hong kong next gen smart mass transit project": 1797672629.0038326,
+  "columbia nikkei journalism scholarship awarded to thisanka siripala": 1797672629.0038326,
+  "energy giants greenlight 14bn papua new guinea lng project": 1797672629.0038326,
+  "editor s choice singapore s tech hub status tested by u s china rivalry": 1797672629.0038326,
+  "south korea approves 7 6bn for texas power plant ahead of lee trump talks": 1797672629.0038326,
+  "seoul s czech nuclear power plans advance but us royalties limit eu scope": 1797672629.0038326,
+  "japan shelves nuclear armed us vessel exemptions in security documents": 1797672629.0038326,
+  "eurasia moves to center of us strategic competition with china": 1797672629.0038326,
+  "time running out as china bends taiwan strait status quo think tank": 1797672629.0038326,
+  "japan startup uses laser to keep drone flying for 12 hours": 1797672629.0038326,
+  "philippine senate convicts sara duterte removes her from office": 1797672629.0038326,
+  "mitsubishi heavy open to building nuclear subs if japan asks": 1797672629.0038326,
+  "iran stand off threatens to derail us defence bill for first time in 65 years": 1797679826.8948643,
+  "imf boosts congo loan programs by 530 million to fight ebola": 1797681630.0177906,
+  "japan to give ukraine 3 5 billion in budget aid zelenskyy says": 1797681630.0177906,
+  "obviously completely political in sonia gandhi fir order congress senses opportunity": 1797683441.7456505,
+  "avengers doomsday puts ceo josh d amaro s one disney strategy in focus": 1797683441.7456505,
+  "keybanc sees 2027 as stock pickers market for software shares favors procore jfrog": 1797683441.7456505,
+  "trump s asia policy raises risks for us allies": 1797687030.8144784,
+  "wall street s new chipdollar theory that ai is fueling the dollar has one fatal flaw": 1797687030.8144784,
+  "shops boarded up in paris as france prepares for fresh protests 70k police deployed": 1797688831.571116,
+  "nepal demands full accountability after israeli strike kills peacekeepers": 1797690630.6725128,
+  "russia kills one injures three in attacks on ukraine s zaporizhzhia": 1797690630.6725128,
+  "anglo faces copper mine shutdown after fresh spill in chile": 1797692432.5993133,
+  "vance and rubio pivot away from trump as 2028 shadow campaign heats up": 1797692432.5993133,
+  "buy now pay later is a slippery slope for teens learning to use money": 1797694230.2926211,
+  "iraq lures exxon chevron with oil riches as opec relations sour": 1797694230.2926211,
+  "japanese companies issue record 160bn in foreign currency bonds": 1797694230.2926211,
+  "crypto stocks cap brutal year of hacks ai fears and politics": 1797694230.2926211,
+  "battle of the bots spacex s grok bot wins early ai agent ranking over meta s muse": 1797696032.1555824
+ },
+ "hold": {
+  "YouTube": [
+   {
+    "ts": 1797689725.7918231,
+    "headline": "Nepal Demands \"Full Accountability\" After Israeli Strike Kills Peacekeepers",
+    "credit": "NDTV",
+    "plain": "🇳🇵🇮🇱 Nepal Demands \"Full Accountability\" After Israeli Strike Kills Peacekeepers – NDTV",
+    "words": [
+     "accountability",
+     "demand",
+     "full",
+     "israeli",
+     "kill",
+     "nepal",
+     "peacekeeper",
+     "strike",
+     "syria",
+     "want"
+    ],
+    "tags": [
+     "#Nepal",
+     "#Israel",
+     "#Geopolitics"
+    ],
+    "priority": 2,
+    "focus": false,
+    "story": {
+     "priority": 2,
+     "countries": [
+      "NP",
+      "IL"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   },
+   {
+    "ts": 1797690026.1548147,
+    "headline": "Russia Kills One, Injures Three In Attacks On Ukraine’s Zaporizhzhia",
+    "credit": "Al Jazeera",
+    "plain": "🇷🇺🇺🇦 Russia Kills One, Injures Three In Attacks On Ukraine’s Zaporizhzhia – Al Jazeera",
+    "words": [
+     "attack",
+     "drone",
+     "hit",
+     "injur",
+     "kill",
+     "oil",
+     "one",
+     "refinery",
+     "russia",
+     "southern",
+     "three",
+     "ukraine",
+     "zaporizhzhia"
+    ],
+    "tags": [
+     "#CrudeOil",
+     "#Russia",
+     "#Ukraine",
+     "#Markets"
+    ],
+    "priority": 3,
+    "focus": false,
+    "story": {
+     "priority": 3,
+     "countries": [
+      "RU",
+      "UA"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   },
+   {
+    "ts": 1797690630.6725128,
+    "headline": "Anglo Faces Copper-Mine Shutdown After Fresh Spill In Chile",
+    "credit": "Bloomberg",
+    "plain": "🇨🇱 Anglo Faces Copper-Mine Shutdown After Fresh Spill In Chile – Bloomberg",
+    "words": [
+     "anglo",
+     "chile",
+     "copper",
+     "face",
+     "fresh",
+     "mine",
+     "shutdown",
+     "spill"
+    ],
+    "tags": [
+     "#Chile",
+     "#Markets"
+    ],
+    "priority": 3,
+    "focus": false,
+    "story": {
+     "priority": 3,
+     "countries": [
+      "CL"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   },
+   {
+    "ts": 1797690630.6725128,
+    "headline": "Vance And Rubio Pivot Away From Trump As 2028 Shadow Campaign Heats Up",
+    "credit": "FT",
+    "plain": "🇺🇸 Vance And Rubio Pivot Away From Trump As 2028 Shadow Campaign Heats Up – FT",
+    "words": [
+     "2028",
+     "away",
+     "campaign",
+     "heat",
+     "pivot",
+     "rubio",
+     "shadow",
+     "trump",
+     "vance"
+    ],
+    "tags": [
+     "#Trump",
+     "#USA",
+     "#Geopolitics"
+    ],
+    "priority": 2,
+    "focus": true,
+    "story": {
+     "priority": 2,
+     "countries": [
+      "US"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   },
+   {
+    "ts": 1797692721.39993,
+    "headline": "Buy-Now-Pay-Later Is A ‘Slippery Slope’ For Teens Learning To Use Money",
+    "credit": "WSJ",
+    "plain": "Buy-Now-Pay-Later Is A ‘Slippery Slope’ For Teens Learning To Use Money – WSJ",
+    "words": [
+     "buy",
+     "later",
+     "learn",
+     "money",
+     "pay",
+     "slippery",
+     "slope",
+     "teen",
+     "use"
+    ],
+    "tags": [
+     "#Markets"
+    ],
+    "priority": 3,
+    "focus": false,
+    "story": {
+     "priority": 3,
+     "countries": [],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   },
+   {
+    "ts": 1797693024.6653833,
+    "headline": "Iraq Lures Exxon, Chevron With Oil Riches As OPEC Relations Sour",
+    "credit": "Bloomberg",
+    "plain": "🇮🇶🇺🇸 Iraq Lures Exxon, Chevron With Oil Riches As OPEC Relations Sour – Bloomberg",
+    "words": [
+     "chevron",
+     "exxon",
+     "iraq",
+     "lure",
+     "oil",
+     "opec",
+     "relation",
+     "rich",
+     "sour"
+    ],
+    "tags": [
+     "#CrudeOil",
+     "#Iraq",
+     "#USA",
+     "#Markets"
+    ],
+    "priority": 3,
+    "focus": true,
+    "story": {
+     "priority": 3,
+     "countries": [
+      "IQ",
+      "US"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   },
+   {
+    "ts": 1797693024.6653833,
+    "headline": "Japanese Companies Issue Record $160bn In Foreign-Currency Bonds",
+    "credit": "Nikkei",
+    "plain": "🇯🇵 Japanese Companies Issue Record $160bn In Foreign-Currency Bonds – Nikkei",
+    "words": [
+     "160bn",
+     "bond",
+     "compani",
+     "currency",
+     "foreign",
+     "issue",
+     "japanese",
+     "record"
+    ],
+    "tags": [
+     "#Bonds",
+     "#Forex",
+     "#Japan",
+     "#Markets"
+    ],
+    "priority": 3,
+    "focus": false,
+    "story": {
+     "priority": 3,
+     "countries": [
+      "JP"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   },
+   {
+    "ts": 1797693333.2456439,
+    "headline": "Crypto Stocks Cap Brutal Year Of Hacks, AI Fears And Politics",
+    "credit": "Bloomberg",
+    "plain": "Crypto Stocks Cap Brutal Year Of Hacks, AI Fears And Politics – Bloomberg",
+    "words": [
+     "brutal",
+     "cap",
+     "crypto",
+     "fear",
+     "hack",
+     "politic",
+     "stock"
+    ],
+    "tags": [
+     "#Crypto",
+     "#AI",
+     "#Markets"
+    ],
+    "priority": 3,
+    "focus": false,
+    "story": {
+     "priority": 3,
+     "countries": [],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   },
+   {
+    "ts": 1797695719.5097597,
+    "headline": "Battle Of The Bots: SpaceX's Grok Bot Wins Early AI Agent Ranking Over Meta's Muse",
+    "credit": "Seeking Alpha",
+    "plain": "🇺🇸 Battle Of The Bots: SpaceX's Grok Bot Wins Early AI Agent Ranking Over Meta's Muse – Seeking Alpha",
+    "words": [
+     "agent",
+     "battle",
+     "bot",
+     "bots",
+     "early",
+     "grok",
+     "meta",
+     "muse",
+     "rank",
+     "spacex",
+     "wins"
+    ],
+    "tags": [
+     "#AI",
+     "#Meta",
+     "#USA",
+     "#Markets"
+    ],
+    "priority": 3,
+    "focus": true,
+    "story": {
+     "priority": 3,
+     "countries": [
+      "US"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   }
+  ]
+ },
+ "cards": {
+  "russia kills one injures three in attacks on ukraine s zaporizhzhia": {
+   "url": "https://raw.githubusercontent.com/newsbeforenoise/newsbot/media/1797690649-5687df516557beda.jpg",
+   "ts": 1797692440.3486638
+  },
+  "nepal demands full accountability after israeli strike kills peacekeepers": {
+   "url": "https://raw.githubusercontent.com/newsbeforenoise/newsbot/media/1797690649-faac9e320ba4198e.jpg",
+   "ts": 1797692440.3486664
+  },
+  "anglo faces copper mine shutdown after fresh spill in chile": {
+   "url": "https://raw.githubusercontent.com/newsbeforenoise/newsbot/media/1797692435-c56f81cb7c02df14.jpg",
+   "ts": 1797692440.348657
+  },
+  "vance and rubio pivot away from trump as 2028 shadow campaign heats up": {
+   "url": "https://raw.githubusercontent.com/newsbeforenoise/newsbot/media/1797692435-ecd95b7c37155b77.jpg",
+   "ts": 1797692440.348665
+  },
+  "iraq lures exxon chevron with oil riches as opec relations sour": {
+   "url": "https://raw.githubusercontent.com/newsbeforenoise/newsbot/media/1797699649-9854356960101035.jpg",
+   "photo_id": "122120538765548428",
+   "used_fb": true,
+   "ts": 1797699654.5097523
+  },
+  "crypto stocks cap brutal year of hacks ai fears and politics": {
+   "url": "https://raw.githubusercontent.com/newsbeforenoise/newsbot/media/1797699649-8cdc1124cb7f95ba.jpg",
+   "photo_id": "122120538813548428",
+   "used_fb": true,
+   "ts": 1797699654.5097542
+  },
+  "japanese companies issue record 160bn in foreign currency bonds": {
+   "url": "https://raw.githubusercontent.com/newsbeforenoise/newsbot/media/1797699649-66cd37f7ed05fec0.jpg",
+   "photo_id": "122120538975548428",
+   "used_fb": true,
+   "ts": 1797699654.5097554
+  },
+  "buy now pay later is a slippery slope for teens learning to use money": {
+   "url": "https://raw.githubusercontent.com/newsbeforenoise/newsbot/media/1797699649-9e4be39480b99543.jpg",
+   "photo_id": "122120539065548428",
+   "used_fb": true,
+   "ts": 1797699654.5097566
+  },
+  "battle of the bots spacex s grok bot wins early ai agent ranking over meta s muse": {
+   "url": "https://raw.githubusercontent.com/newsbeforenoise/newsbot/media/1797699649-67f1db1be89be532.jpg",
+   "photo_id": "122120538711548428",
+   "used_fb": true,
+   "ts": 1797699654.5097468
+  }
+ },
+ "used_words": [
+  {
+   "ts": 1797679826.8948643,
+   "words": [
+    "65",
+    "bill",
+    "defence",
+    "derail",
+    "iran",
+    "stand",
+    "threaten",
+    "time"
+   ]
+  },
+  {
+   "ts": 1797681630.0177906,
+   "words": [
+    "530",
+    "boost",
+    "congo",
+    "ebola",
+    "fight",
+    "imf",
+    "loan",
+    "million",
+    "program"
+   ]
+  },
+  {
+   "ts": 1797681630.0177906,
+   "words": [
+    "3",
+    "5",
+    "aid",
+    "billion",
+    "budget",
+    "give",
+    "japan",
+    "ukraine",
+    "zelenskyy"
+   ]
+  },
+  {
+   "ts": 1797683441.7456505,
+   "words": [
+    "asli",
+    "bjp",
+    "chor",
+    "completely",
+    "congres",
+    "crie",
+    "dig",
+    "fir",
+    "gandhi",
+    "obviously",
+    "opportunity",
+    "order",
+    "political",
+    "sens",
+    "sonia",
+    "take",
+    "vendetta",
+    "vote"
+   ]
+  },
+  {
+   "ts": 1797683441.7456505,
+   "words": [
+    "amaro",
+    "avenger",
+    "ceo",
+    "disney",
+    "doomsday",
+    "focu",
+    "josh",
+    "one",
+    "puts",
+    "strategy"
+   ]
+  },
+  {
+   "ts": 1797683441.7456505,
+   "words": [
+    "2027",
+    "favor",
+    "jfrog",
+    "keybanc",
+    "market",
+    "picker",
+    "procore",
+    "sees",
+    "shar",
+    "software",
+    "stock"
+   ]
+  },
+  {
+   "ts": 1797687030.8144784,
+   "words": [
+    "alli",
+    "asia",
+    "policy",
+    "rais",
+    "risk",
+    "trump"
+   ]
+  },
+  {
+   "ts": 1797687030.8144784,
+   "words": [
+    "chipdollar",
+    "dollar",
+    "fatal",
+    "flaw",
+    "fuel",
+    "has",
+    "one",
+    "street",
+    "theory",
+    "wall"
+   ]
+  },
+  {
+   "ts": 1797688831.571116,
+   "words": [
+    "70k",
+    "ahead",
+    "board",
+    "cost",
+    "deploy",
+    "france",
+    "fresh",
+    "living",
+    "nationwide",
+    "pari",
+    "police",
+    "prepar",
+    "protest",
+    "shop"
+   ]
+  },
+  {
+   "ts": 1797690630.6725128,
+   "words": [
+    "accountability",
+    "demand",
+    "full",
+    "israeli",
+    "kill",
+    "nepal",
+    "peacekeeper",
+    "strike",
+    "syria",
+    "want"
+   ]
+  },
+  {
+   "ts": 1797690630.6725128,
+   "words": [
+    "attack",
+    "drone",
+    "hit",
+    "injur",
+    "kill",
+    "oil",
+    "one",
+    "refinery",
+    "russia",
+    "southern",
+    "three",
+    "ukraine",
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "ts": 1797692432.5993133,
+   "words": [
+    "anglo",
+    "chile",
+    "copper",
+    "face",
+    "fresh",
+    "mine",
+    "shutdown",
+    "spill"
+   ]
+  },
+  {
+   "ts": 1797692432.5993133,
+   "words": [
+    "2028",
+    "away",
+    "campaign",
+    "heat",
+    "pivot",
+    "rubio",
+    "shadow",
+    "trump",
+    "vance"
+   ]
+  },
+  {
+   "ts": 1797694230.2926211,
+   "words": [
+    "buy",
+    "later",
+    "learn",
+    "money",
+    "pay",
+    "slippery",
+    "slope",
+    "teen",
+    "use"
+   ]
+  },
+  {
+   "ts": 1797694230.2926211,
+   "words": [
+    "chevron",
+    "exxon",
+    "iraq",
+    "lure",
+    "oil",
+    "opec",
+    "relation",
+    "rich",
+    "sour"
+   ]
+  },
+  {
+   "ts": 1797694230.2926211,
+   "words": [
+    "160bn",
+    "bond",
+    "compani",
+    "currency",
+    "foreign",
+    "issue",
+    "japanese",
+    "record"
+   ]
+  },
+  {
+   "ts": 1797694230.2926211,
+   "words": [
+    "brutal",
+    "cap",
+    "crypto",
+    "fear",
+    "hack",
+    "politic",
+    "stock"
+   ]
+  },
+  {
+   "ts": 1797696032.1555824,
+   "words": [
+    "agent",
+    "battle",
+    "bot",
+    "bots",
+    "early",
+    "grok",
+    "meta",
+    "muse",
+    "rank",
+    "spacex",
+    "wins"
+   ]
+  }
+ ]
+}

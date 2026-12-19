@@ -1,0 +1,33 @@
+{
+ "bells": {
+  "us_close": "2026-12-18"
+ },
+ "cal": {
+  "events": [],
+  "fetched": 1797699923.6151948,
+  "sent": []
+ },
+ "spotlight": {
+  "count": 1,
+  "day": "2026-12-18",
+  "last": 1797627047.0803714,
+  "recent": [
+   {
+    "sym": "NKE",
+    "ts": 1797627047.0803714
+   }
+  ]
+ },
+ "briefs": {
+  "morning": {},
+  "close": {
+   "pending": "2026-12-18",
+   "done": [
+    "Facebook",
+    "Instagram",
+    "Threads"
+   ],
+   "day": "2026-12-18"
+  }
+ }
+}
