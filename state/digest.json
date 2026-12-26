@@ -1,0 +1,716 @@
+{
+ "queue": [],
+ "batch": null,
+ "used": {
+  "chelsea clock company bets on market for heritage pieces": 1798129826.6832428,
+  "anthropic gains neoclouds rise and ai chip stocks remain relatively static": 1798129826.6832428,
+  "usd jpy rises above 162 now at 162 00": 1798129826.6832428,
+  "ai trade faces test on returns says troy gayeski": 1798129826.6832428,
+  "vix falls below 15 now at 14 96": 1798131630.8265219,
+  "s p 500 approaches historic pre christmas streak amid early christmas eve close": 1798131630.8265219,
+  "democrats say they will oppose any us military action in cuba": 1798131630.8265219,
+  "christmas eve rally lifts our stocks and why we re not sweating meta s glasses setback": 1798131630.8265219,
+  "cyberattacks are driving the next big ai trade": 1798131630.8265219,
+  "electra therapeutics advances 12 as shares rebound from four day slide": 1798131630.8265219,
+  "california resources ceo pushes for oil industry revival in his state": 1798131630.8265219,
+  "coinbase s 2027 outlook expect weak bitcoin returns in the next 90 days": 1798133447.5131853,
+  "bitcoin rebounds to near 50k amid broader market rise easing quantum worries": 1798133447.5131853,
+  "red cat holdings climbs 7 as broader market etfs gain": 1798133447.5131853,
+  "mortgage rates stay above 7 for about three months": 1798133447.5131853,
+  "lme makes fourth aluminum market intervention to ease crunch": 1798133447.5131853,
+  "ford warns gas leak tied to 2 deaths on bronco escape suvs can also occur while moving": 1798135235.5224545,
+  "strategy climbs 7 as bitcoin rebounds": 1798135235.5224545,
+  "mortgage rates inch higher offering no help for home buyers limping into 2027": 1798135235.5224545,
+  "diesel drops below 5 a gallon for the first time since the summer easing inflation fears": 1798137031.5882854,
+  "trump to sign new export controls legislation soon nbc reports": 1798137031.5882854,
+  "chinese western firms eye east timor gas field oil minister says": 1798137031.5882854,
+  "a year of market shocks leaves wall street split on 2027 trades": 1798138832.3640785,
+  "ai anxiety adds edge to south korea s student protest against judge impeachment": 1798140643.4802713,
+  "canadian banks seek to ease cash shortage concerns after cyber attack warning": 1798140643.4802713,
+  "japan s car part imports jump 70 in 5 years as automakers turn to china": 1798144231.537204,
+  "japan s oil stockpiling deals are a building block for asia energy security": 1798144231.537204,
+  "revolution to roll out rasonque rapidly under deal with french government": 1798146029.8321245,
+  "more workers fewer good jobs prabowo s indonesian prosperity eclipse": 1798147830.5160758,
+  "wall street higher dollar dips as trump to sign chip crackdown": 1798147830.5160758,
+  "japan stock buybacks surpass dividends as toyota leads surge": 1798149633.0898733,
+  "eur usd falls below 1 07 now at 1 0700": 1798151437.1328845,
+  "saltire appoints mark kozlowski as sanstone ceo and chair": 1798151437.1328845,
+  "berkshire brk b trades 1 5 below its 52 week high 596 92 rsi 55": 1798155030.2021058,
+  "japan stock foreign inflows set for 13 year high in 2026": 1798156833.0708458,
+  "tokyo inflation exceeds 3 keeping boj on track for hikes": 1798156833.0708458,
+  "japan s ana seeks domestic flight profit boost with regional airline buyout": 1798156833.0708458,
+  "bitcoin up 4 6 on the day at 49 167": 1798158628.3002772,
+  "tech ceo s top interview tip be ready to explain how you caught ai mistakes": 1798164030.3250926,
+  "maldives president pushes to revive south asian economic bloc": 1798165828.1011229,
+  "copper faces a 332 billion mining investment gap even as prices slide": 1798167630.7125509,
+  "vietnam to move hanoi stocks to ho chi minh city exchange": 1798169425.1223688,
+  "pm modi pays tribute to atal bihari vajpayee on birth anniversary": 1798174832.9791696,
+  "japan will pay 50 more to host american troops through 2032": 1798176631.9808173,
+  "china stocks erase rally sparked by authorities rare midday vow": 1798176631.9808173,
+  "brookfield real assets income fund declares 0 118 dividend": 1798176631.9808173,
+  "centerspace declares 0 004 special dividend": 1798178432.0982804,
+  "japan s unemployment rate rises to 2 5 in november": 1798178432.0982804,
+  "1911 gold secures 10m gold stream to advance true north project": 1798178432.0982804,
+  "japan china slip as most asian and european markets remain close for christmas": 1798180228.129599,
+  "liquidity indicators in the jgb markets november": 1798183825.78501,
+  "india s christmas shaped by artisans interfaith shoppers and chinese goods": 1798185634.5965166,
+  "bitcoin rises above 50 000 now at 50 058": 1798185634.5965166,
+  "china fines japanese rare earth companies over export violations": 1798187427.2660077,
+  "israeli president herzog looks to reset ties with europe arab states": 1798191029.5601718,
+  "stubb says finland shot down a likely russian missile this week": 1798198227.7197077,
+  "everybody s business in a year of runaway inflation oil prices cool": 1798198227.7197077,
+  "china s central bank flags bond market risks after yields slide": 1798198227.7197077,
+  "china s xi signals he ll press ahead with anti graft campaign": 1798201826.9156394,
+  "thai airways appoints company veteran as first female ceo": 1798203634.1904888,
+  "from soldier field to brazil netflix s big sports push": 1798205430.0507581,
+  "4 executives with generous pay packages despite falling stock prices": 1798207244.4133966,
+  "by 2047 india should be reservation free says up bjp leader congress hits out": 1798210828.1978412,
+  "pope leo laments suffering in gaza sudan ukraine in christmas blessing": 1798210828.1978412,
+  "trinidad and tobago a trump ally downgrades ties with cuba": 1798214450.4261062,
+  "brookstone yield etf declares 0 0634 dividend": 1798218036.035291,
+  "brookstone opportunities etf declares 0 1143 dividend": 1798218036.035291,
+  "us and china extend trade truce by 6 months to july 10": 1798219831.20742,
+  "microstrategy mstr jumps 12 1 in 5 sessions rsi 52": 1798223430.6565201,
+  "japan eyes 3 7bn in investment to revive lng carrier construction": 1798225235.487545,
+  "tokyo washington weigh moving u s forces japan headquarters": 1798225235.487545,
+  "sickos trump targets illegal immigrants in christmas message": 1798228831.7346916,
+  "christmas truce between russia and ukraine ends with no reports of major strikes": 1798234230.0945182,
+  "bitcoin rises above 50 000 now at 50 031": 1798237829.596195,
+  "pakistan shuts al jazeera bureau in islamabad": 1798237829.596195,
+  "micron mu slides 11 6 in 5 sessions rsi 54": 1798241413.2190325,
+  "the wild year in the world s hottest stock market": 1798252243.1341803,
+  "china to speed up ai data rules and build national data market": 1798259445.329701,
+  "us warship spotted near cuba as military tensions escalate": 1798264831.3286989,
+  "myanmar property boom at crossroads as construction delays sap confidence": 1798275626.8675144,
+  "chad says 56 soldiers killed in boko haram attack": 1798277428.5334907,
+  "iraq s kataib hezbollah warns residents near us embassy to move away": 1798290028.2482092,
+  "buffett s children remain in control at berkshire for now": 1798293632.6455865,
+  "an important message pm modi thanks chandigarh after civic body polls": 1798295428.4319808,
+  "trump ukraine will soon receive u s air defense interceptors": 1798295428.4319808,
+  "finland accuses russia of new airspace violation days after shooting down suspected missile": 1798295428.4319808,
+  "kpmg approves funding package for australian business amid audit scandal": 1798297244.4208808,
+  "china pledges retaliatory measures if u s enacts chip export bill": 1798299027.6901047,
+  "nissan shares jump 14 on report of engine tie up talks with toyota": 1798300848.6441069
+ },
+ "hold": {
+  "Facebook": [
+   {
+    "ts": 1798293632.6455865,
+    "headline": "\"An Important Message\": PM Modi Thanks Chandigarh After Civic Body Polls",
+    "credit": "NDTV",
+    "plain": "🇮🇳 \"An Important Message\": PM Modi Thanks Chandigarh After Civic Body Polls – NDTV",
+    "words": [
+     "alliance",
+     "bjp",
+     "body",
+     "chandigarh",
+     "civic",
+     "important",
+     "message",
+     "modi",
+     "poll",
+     "react",
+     "sad",
+     "thank",
+     "win"
+    ],
+    "tags": [
+     "#Modi",
+     "#India",
+     "#Geopolitics"
+    ],
+    "priority": 2,
+    "focus": true,
+    "story": {
+     "priority": 2,
+     "countries": [
+      "IN"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   },
+   {
+    "ts": 1798293926.582585,
+    "headline": "Trump: Ukraine Will Soon Receive U.S. Air Defense Interceptors",
+    "credit": "Seeking Alpha",
+    "plain": "🇺🇸🇺🇦 Trump: Ukraine Will Soon Receive U.S. Air Defense Interceptors – Seeking Alpha",
+    "words": [
+     "air",
+     "defense",
+     "interceptor",
+     "receive",
+     "soon",
+     "trump",
+     "ukraine"
+    ],
+    "tags": [
+     "#Trump",
+     "#USA",
+     "#Ukraine",
+     "#Geopolitics"
+    ],
+    "priority": 2,
+    "focus": true,
+    "story": {
+     "priority": 2,
+     "countries": [
+      "US",
+      "UA"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   },
+   {
+    "ts": 1798293926.582585,
+    "headline": "Finland Accuses Russia Of New Airspace Violation, Days After Shooting Down Suspected Missile",
+    "credit": "BBC",
+    "plain": "🇫🇮🇷🇺 Finland Accuses Russia Of New Airspace Violation, Days After Shooting Down Suspected Missile – BBC",
+    "words": [
+     "accus",
+     "airspace",
+     "days",
+     "finland",
+     "missile",
+     "russia",
+     "shoot",
+     "suspect",
+     "viol"
+    ],
+    "tags": [
+     "#Finland",
+     "#Russia",
+     "#Geopolitics"
+    ],
+    "priority": 2,
+    "focus": false,
+    "story": {
+     "priority": 2,
+     "countries": [
+      "FI",
+      "RU"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   },
+   {
+    "ts": 1798296625.4375486,
+    "headline": "KPMG Approves Funding Package For Australian Business Amid Audit Scandal",
+    "credit": "Straits Times",
+    "plain": "🇦🇺 KPMG Approves Funding Package For Australian Business Amid Audit Scandal – Straits Times",
+    "words": [
+     "approv",
+     "audit",
+     "australian",
+     "busines",
+     "fund",
+     "kpmg",
+     "package",
+     "scandal"
+    ],
+    "tags": [
+     "#Australia",
+     "#Markets"
+    ],
+    "priority": 3,
+    "focus": false,
+    "story": {
+     "priority": 3,
+     "countries": [
+      "AU"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   },
+   {
+    "ts": 1798298438.481646,
+    "headline": "China Pledges Retaliatory Measures If U.S. Enacts Chip Export Bill",
+    "credit": "Seeking Alpha",
+    "plain": "🇨🇳🇺🇸 China Pledges Retaliatory Measures If U.S. Enacts Chip Export Bill – Seeking Alpha",
+    "words": [
+     "bill",
+     "china",
+     "chip",
+     "enact",
+     "export",
+     "measur",
+     "pledg",
+     "retaliatory"
+    ],
+    "tags": [
+     "#China",
+     "#USA",
+     "#Markets"
+    ],
+    "priority": 3,
+    "focus": true,
+    "story": {
+     "priority": 3,
+     "countries": [
+      "CN",
+      "US"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   },
+   {
+    "ts": 1798299926.5397022,
+    "headline": "Nissan Shares Jump 14% On Report Of Engine Tie-Up Talks With Toyota",
+    "credit": "Nikkei",
+    "plain": "🇯🇵 Nissan Shares Jump 14% On Report Of Engine Tie-Up Talks With Toyota – Nikkei",
+    "words": [
+     "14",
+     "engine",
+     "jump",
+     "nissan",
+     "shar",
+     "talk",
+     "tie",
+     "toyota"
+    ],
+    "tags": [
+     "#Japan",
+     "#Markets"
+    ],
+    "priority": 3,
+    "focus": false,
+    "story": {
+     "priority": 3,
+     "countries": [
+      "JP"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   }
+  ],
+  "YouTube": [
+   {
+    "ts": 1798293632.6455865,
+    "headline": "\"An Important Message\": PM Modi Thanks Chandigarh After Civic Body Polls",
+    "credit": "NDTV",
+    "plain": "🇮🇳 \"An Important Message\": PM Modi Thanks Chandigarh After Civic Body Polls – NDTV",
+    "words": [
+     "alliance",
+     "bjp",
+     "body",
+     "chandigarh",
+     "civic",
+     "important",
+     "message",
+     "modi",
+     "poll",
+     "react",
+     "sad",
+     "thank",
+     "win"
+    ],
+    "tags": [
+     "#Modi",
+     "#India",
+     "#Geopolitics"
+    ],
+    "priority": 2,
+    "focus": true,
+    "story": {
+     "priority": 2,
+     "countries": [
+      "IN"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   },
+   {
+    "ts": 1798293926.582585,
+    "headline": "Trump: Ukraine Will Soon Receive U.S. Air Defense Interceptors",
+    "credit": "Seeking Alpha",
+    "plain": "🇺🇸🇺🇦 Trump: Ukraine Will Soon Receive U.S. Air Defense Interceptors – Seeking Alpha",
+    "words": [
+     "air",
+     "defense",
+     "interceptor",
+     "receive",
+     "soon",
+     "trump",
+     "ukraine"
+    ],
+    "tags": [
+     "#Trump",
+     "#USA",
+     "#Ukraine",
+     "#Geopolitics"
+    ],
+    "priority": 2,
+    "focus": true,
+    "story": {
+     "priority": 2,
+     "countries": [
+      "US",
+      "UA"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   },
+   {
+    "ts": 1798293926.582585,
+    "headline": "Finland Accuses Russia Of New Airspace Violation, Days After Shooting Down Suspected Missile",
+    "credit": "BBC",
+    "plain": "🇫🇮🇷🇺 Finland Accuses Russia Of New Airspace Violation, Days After Shooting Down Suspected Missile – BBC",
+    "words": [
+     "accus",
+     "airspace",
+     "days",
+     "finland",
+     "missile",
+     "russia",
+     "shoot",
+     "suspect",
+     "viol"
+    ],
+    "tags": [
+     "#Finland",
+     "#Russia",
+     "#Geopolitics"
+    ],
+    "priority": 2,
+    "focus": false,
+    "story": {
+     "priority": 2,
+     "countries": [
+      "FI",
+      "RU"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   },
+   {
+    "ts": 1798296625.4375486,
+    "headline": "KPMG Approves Funding Package For Australian Business Amid Audit Scandal",
+    "credit": "Straits Times",
+    "plain": "🇦🇺 KPMG Approves Funding Package For Australian Business Amid Audit Scandal – Straits Times",
+    "words": [
+     "approv",
+     "audit",
+     "australian",
+     "busines",
+     "fund",
+     "kpmg",
+     "package",
+     "scandal"
+    ],
+    "tags": [
+     "#Australia",
+     "#Markets"
+    ],
+    "priority": 3,
+    "focus": false,
+    "story": {
+     "priority": 3,
+     "countries": [
+      "AU"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   },
+   {
+    "ts": 1798298438.481646,
+    "headline": "China Pledges Retaliatory Measures If U.S. Enacts Chip Export Bill",
+    "credit": "Seeking Alpha",
+    "plain": "🇨🇳🇺🇸 China Pledges Retaliatory Measures If U.S. Enacts Chip Export Bill – Seeking Alpha",
+    "words": [
+     "bill",
+     "china",
+     "chip",
+     "enact",
+     "export",
+     "measur",
+     "pledg",
+     "retaliatory"
+    ],
+    "tags": [
+     "#China",
+     "#USA",
+     "#Markets"
+    ],
+    "priority": 3,
+    "focus": true,
+    "story": {
+     "priority": 3,
+     "countries": [
+      "CN",
+      "US"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   },
+   {
+    "ts": 1798299926.5397022,
+    "headline": "Nissan Shares Jump 14% On Report Of Engine Tie-Up Talks With Toyota",
+    "credit": "Nikkei",
+    "plain": "🇯🇵 Nissan Shares Jump 14% On Report Of Engine Tie-Up Talks With Toyota – Nikkei",
+    "words": [
+     "14",
+     "engine",
+     "jump",
+     "nissan",
+     "shar",
+     "talk",
+     "tie",
+     "toyota"
+    ],
+    "tags": [
+     "#Japan",
+     "#Markets"
+    ],
+    "priority": 3,
+    "focus": false,
+    "story": {
+     "priority": 3,
+     "countries": [
+      "JP"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   }
+  ],
+  "Instagram": [
+   {
+    "ts": 1798298438.481646,
+    "headline": "China Pledges Retaliatory Measures If U.S. Enacts Chip Export Bill",
+    "credit": "Seeking Alpha",
+    "plain": "🇨🇳🇺🇸 China Pledges Retaliatory Measures If U.S. Enacts Chip Export Bill – Seeking Alpha",
+    "words": [
+     "bill",
+     "china",
+     "chip",
+     "enact",
+     "export",
+     "measur",
+     "pledg",
+     "retaliatory"
+    ],
+    "tags": [
+     "#China",
+     "#USA",
+     "#Markets"
+    ],
+    "priority": 3,
+    "focus": true,
+    "story": {
+     "priority": 3,
+     "countries": [
+      "CN",
+      "US"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   },
+   {
+    "ts": 1798299926.5397022,
+    "headline": "Nissan Shares Jump 14% On Report Of Engine Tie-Up Talks With Toyota",
+    "credit": "Nikkei",
+    "plain": "🇯🇵 Nissan Shares Jump 14% On Report Of Engine Tie-Up Talks With Toyota – Nikkei",
+    "words": [
+     "14",
+     "engine",
+     "jump",
+     "nissan",
+     "shar",
+     "talk",
+     "tie",
+     "toyota"
+    ],
+    "tags": [
+     "#Japan",
+     "#Markets"
+    ],
+    "priority": 3,
+    "focus": false,
+    "story": {
+     "priority": 3,
+     "countries": [
+      "JP"
+     ],
+     "followup": false,
+     "is_price": null,
+     "spotlight": null
+    }
+   }
+  ]
+ },
+ "cards": {
+  "iraq s kataib hezbollah warns residents near us embassy to move away": {
+   "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/981384479_122122567665548428_2547034841500943161_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=054031&_nc_ohc=2nW1tAALkDEQ7kNvwGxX1Ra&_nc_oc=AdrHtOsD8RX0KcfxoTKdkZDP4nqRQ8llqimcOld1LfW9CA8bVWK0NFNknqEgyEwM0no&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=I2XeqbDrKMBe_4PrYmkH0A&_nc_tpa=Q5bMBQIT31HUPS5MrZSOCSHnaRJ9AM_RZC2wQcfHq482DPuLjiiP4ahZdRaz3YhgLb62zDp7wa1Bt9KMeQ&oh=00_AQWu5Z3SD_ioXlHhrtkH3ROTmwuqHlnQksfqZ-bqrS7n2A&oe=6B3598D7",
+   "photo_id": "122122567659548428",
+   "used_fb": true,
+   "ts": 1798293638.2014475
+  },
+  "buffett s children remain in control at berkshire for now": {
+   "url": "https://raw.githubusercontent.com/newsbeforenoise/newsbot/media/1798293642-88d3ef0f9a599dac.jpg",
+   "photo_id": "122122567611548428",
+   "used_fb": true,
+   "ts": 1798293646.6191602
+  },
+  "trump ukraine will soon receive u s air defense interceptors": {
+   "url": "https://raw.githubusercontent.com/newsbeforenoise/newsbot/media/1798295430-b269ea27f40318e8.jpg",
+   "ts": 1798297250.9878337
+  },
+  "an important message pm modi thanks chandigarh after civic body polls": {
+   "url": "https://raw.githubusercontent.com/newsbeforenoise/newsbot/media/1798295430-981205dba29d09ac.jpg",
+   "ts": 1798297250.9878356
+  },
+  "finland accuses russia of new airspace violation days after shooting down suspected missile": {
+   "url": "https://raw.githubusercontent.com/newsbeforenoise/newsbot/media/1798295430-5a97c18c8cf0e60c.jpg",
+   "ts": 1798297250.987837
+  },
+  "kpmg approves funding package for australian business amid audit scandal": {
+   "url": "https://raw.githubusercontent.com/newsbeforenoise/newsbot/media/1798297246-b92bee939768e9c6.jpg",
+   "ts": 1798297250.9878247
+  },
+  "china pledges retaliatory measures if u s enacts chip export bill": {
+   "url": "https://raw.githubusercontent.com/newsbeforenoise/newsbot/media/1798299029-b1db316982a80eb6.jpg",
+   "ts": 1798299034.101478
+  },
+  "nissan shares jump 14 on report of engine tie up talks with toyota": {
+   "url": "https://raw.githubusercontent.com/newsbeforenoise/newsbot/media/1798300850-da8f027eeb86ee54.jpg",
+   "ts": 1798300855.8115695
+  }
+ },
+ "used_words": [
+  {
+   "ts": 1798290028.2482092,
+   "words": [
+    "avoid",
+    "away",
+    "embassy",
+    "hezbollah",
+    "iraq",
+    "kataib",
+    "move",
+    "near",
+    "people",
+    "resident",
+    "security",
+    "tighten",
+    "warn"
+   ]
+  },
+  {
+   "ts": 1798293632.6455865,
+   "words": [
+    "berkshire",
+    "buffett",
+    "children",
+    "control",
+    "remain"
+   ]
+  },
+  {
+   "ts": 1798295428.4319808,
+   "words": [
+    "alliance",
+    "bjp",
+    "body",
+    "chandigarh",
+    "civic",
+    "important",
+    "message",
+    "modi",
+    "poll",
+    "react",
+    "sad",
+    "thank",
+    "win"
+   ]
+  },
+  {
+   "ts": 1798295428.4319808,
+   "words": [
+    "air",
+    "defense",
+    "interceptor",
+    "receive",
+    "soon",
+    "trump",
+    "ukraine"
+   ]
+  },
+  {
+   "ts": 1798295428.4319808,
+   "words": [
+    "accus",
+    "airspace",
+    "days",
+    "finland",
+    "missile",
+    "russia",
+    "shoot",
+    "suspect",
+    "viol"
+   ]
+  },
+  {
+   "ts": 1798297244.4208808,
+   "words": [
+    "approv",
+    "audit",
+    "australian",
+    "busines",
+    "fund",
+    "kpmg",
+    "package",
+    "scandal"
+   ]
+  },
+  {
+   "ts": 1798299027.6901047,
+   "words": [
+    "bill",
+    "china",
+    "chip",
+    "enact",
+    "export",
+    "measur",
+    "pledg",
+    "retaliatory"
+   ]
+  },
+  {
+   "ts": 1798300848.6441069,
+   "words": [
+    "14",
+    "engine",
+    "jump",
+    "nissan",
+    "shar",
+    "talk",
+    "tie",
+    "toyota"
+   ]
+  }
+ ]
+}
