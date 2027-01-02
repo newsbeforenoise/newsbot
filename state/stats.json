@@ -1,0 +1,849 @@
+{
+ "feeds": [
+  49,
+  58
+ ],
+ "alarms": {
+  "fail:Telegram": 1797945323.2140298,
+  "quiet": 1798828229.9391818
+ },
+ "fails": [
+  {
+   "ts": 1798733136.5311618,
+   "platform": "Telegram",
+   "error": "network error: [Errno 104] Connection reset by peer"
+  }
+ ],
+ "digests": [
+  {
+   "ts": 1798731026.9730122,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798732835.3402135,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798734639.3202162,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798736430.4187381,
+   "done": [
+    "Facebook",
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798738243.5147326,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798740030.142706,
+   "done": [
+    "Facebook",
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1798741826.9730158,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798743615.4058301,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798745429.1156147,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798747233.1882029,
+   "done": [
+    "Facebook",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798749026.4340312,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798750832.339429,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798752624.9180164,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798754429.0896502,
+   "done": [
+    "Facebook",
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1798756241.5520732,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798758025.9944148,
+   "done": [
+    "Facebook",
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798759843.803058,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798761639.8405604,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798765230.2749348,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798767039.5686052,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798768828.4815187,
+   "done": [
+    "Facebook",
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1798772426.9980767,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798774241.571071,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798777824.8071127,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798779626.4147933,
+   "done": [
+    "Facebook",
+    "Instagram"
+   ]
+  },
+  {
+   "ts": 1798781426.315455,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798783225.7185335,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798785037.452849,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798786825.375075,
+   "done": [
+    "Instagram"
+   ]
+  },
+  {
+   "ts": 1798790428.3553617,
+   "done": [
+    "Facebook"
+   ]
+  },
+  {
+   "ts": 1798794025.8146896,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798795840.833173,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798797624.7673948,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798799436.0063074,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798801229.5509648,
+   "done": [
+    "Facebook",
+    "Instagram"
+   ]
+  },
+  {
+   "ts": 1798803023.238816,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798804827.4598045,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798808425.575779,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798810221.6724885,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798812032.036587,
+   "done": [
+    "Facebook",
+    "Instagram",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1798813841.9253192,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798815630.6038542,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798817423.7310019,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798819229.8293052,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798821024.576316,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798822825.849099,
+   "done": [
+    "Facebook",
+    "Instagram"
+   ]
+  },
+  {
+   "ts": 1798826427.0537038,
+   "done": [
+    "Facebook",
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1798830030.2323008,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798831842.8242738,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798833641.8547492,
+   "done": [
+    "Facebook"
+   ]
+  },
+  {
+   "ts": 1798837230.0814893,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798839045.9382448,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798840829.070176,
+   "done": [
+    "Facebook",
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1798848027.1741312,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798849824.576487,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798851642.7989016,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798853422.4315867,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798855228.1081133,
+   "done": [
+    "Facebook",
+    "Instagram",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1798858827.492696,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798860623.7118213,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798862427.3810322,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798864234.5685077,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798866025.7178917,
+   "done": [
+    "Facebook",
+    "Instagram"
+   ]
+  },
+  {
+   "ts": 1798867822.5775437,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798869625.6817887,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798871441.3424418,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798873228.3870528,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798876826.6024215,
+   "done": [
+    "Facebook"
+   ]
+  },
+  {
+   "ts": 1798878625.9435673,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798880425.9765182,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798882225.2570665,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798887626.9736588,
+   "done": [
+    "Facebook",
+    "Instagram"
+   ]
+  },
+  {
+   "ts": 1798894826.5610793,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798896639.1506133,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798898429.5389488,
+   "done": [
+    "Facebook",
+    "Instagram",
+    "Threads",
+    "YouTube"
+   ]
+  },
+  {
+   "ts": 1798900223.856419,
+   "done": [
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798902029.2512152,
+   "done": [
+    "Instagram",
+    "Threads"
+   ]
+  },
+  {
+   "ts": 1798903821.548773,
+   "done": [
+    "Threads"
+   ]
+  }
+ ],
+ "reels": [
+  {
+   "ts": 1798759843.803058,
+   "done": [
+    "Instagram",
+    "Facebook",
+    "Telegram",
+    "YouTube",
+    "Private"
+   ]
+  },
+  {
+   "ts": 1798846224.637796,
+   "done": [
+    "Instagram",
+    "Facebook",
+    "Telegram",
+    "YouTube",
+    "Private"
+   ]
+  }
+ ],
+ "followers_prev": {
+  "Telegram": 11,
+  "Instagram": 36,
+  "Facebook": 3,
+  "Threads": 3
+ },
+ "followers": {
+  "Telegram": 11,
+  "Instagram": 36,
+  "Facebook": 3,
+  "Threads": 3
+ },
+ "history": {
+  "2026-12-18": {
+   "followers": {
+    "Telegram": 11,
+    "Instagram": 39,
+    "Facebook": 3,
+    "Threads": 1
+   },
+   "posts": {
+    "Telegram": 84,
+    "Facebook": 4,
+    "Threads": 11,
+    "Instagram": 5,
+    "YouTube": 2
+   },
+   "fails": {
+    "Telegram": 1
+   }
+  },
+  "2026-12-19": {
+   "followers": {
+    "Telegram": 11,
+    "Instagram": 38,
+    "Facebook": 3,
+    "Threads": 1
+   },
+   "posts": {
+    "Telegram": 75,
+    "Facebook": 11,
+    "Instagram": 17,
+    "Threads": 29,
+    "YouTube": 5
+   },
+   "fails": {
+    "Telegram": 1
+   }
+  },
+  "2026-12-20": {
+   "followers": {
+    "Telegram": 11,
+    "Instagram": 38,
+    "Facebook": 3,
+    "Threads": 2
+   },
+   "posts": {
+    "Telegram": 60,
+    "Instagram": 16,
+    "Threads": 32,
+    "Facebook": 10,
+    "YouTube": 4
+   },
+   "fails": {
+    "Telegram": 1,
+    "Threads weekly": 1,
+    "YouTube weekly": 1
+   }
+  },
+  "2026-12-21": {
+   "followers": {
+    "Telegram": 11,
+    "Instagram": 37,
+    "Facebook": 3,
+    "Threads": 2
+   },
+   "posts": {
+    "Telegram": 307,
+    "Facebook": 12,
+    "Threads": 50,
+    "Instagram": 16,
+    "YouTube": 4
+   },
+   "fails": {
+    "Instagram": 1,
+    "Telegram": 1
+   }
+  },
+  "2026-12-22": {
+   "followers": {
+    "Telegram": 11,
+    "Instagram": 37,
+    "Facebook": 3,
+    "Threads": 2
+   },
+   "posts": {
+    "Telegram": 320,
+    "Facebook": 12,
+    "Threads": 50,
+    "Instagram": 14,
+    "YouTube": 4
+   },
+   "fails": {
+    "Telegram": 8,
+    "Instagram": 4,
+    "Telegram reel": 1,
+    "Threads": 1
+   }
+  },
+  "2026-12-23": {
+   "followers": {
+    "Telegram": 11,
+    "Instagram": 37,
+    "Facebook": 3,
+    "Threads": 2
+   },
+   "posts": {
+    "Telegram": 216,
+    "Facebook": 13,
+    "Threads": 49,
+    "Instagram": 17,
+    "YouTube": 5
+   },
+   "fails": {
+    "Threads": 1
+   }
+  },
+  "2026-12-24": {
+   "followers": {
+    "Telegram": 11,
+    "Instagram": 36,
+    "Facebook": 3,
+    "Threads": 2
+   },
+   "posts": {
+    "Telegram": 151,
+    "Facebook": 13,
+    "Threads": 45,
+    "Instagram": 16,
+    "YouTube": 5
+   },
+   "fails": {
+    "Telegram": 3,
+    "Instagram": 2
+   }
+  },
+  "2026-12-25": {
+   "followers": {
+    "Telegram": 11,
+    "Instagram": 36,
+    "Facebook": 3,
+    "Threads": 2
+   },
+   "posts": {
+    "Telegram": 39,
+    "Facebook": 12,
+    "Threads": 28,
+    "Instagram": 15,
+    "YouTube": 4
+   },
+   "fails": {}
+  },
+  "2026-12-26": {
+   "followers": {
+    "Telegram": 11,
+    "Instagram": 36,
+    "Facebook": 3,
+    "Threads": 2
+   },
+   "posts": {
+    "Telegram": 34,
+    "Facebook": 10,
+    "YouTube": 5,
+    "Threads": 25,
+    "Instagram": 15
+   },
+   "fails": {
+    "Telegram": 1
+   }
+  },
+  "2026-12-27": {
+   "followers": {
+    "Telegram": 11,
+    "Instagram": 36,
+    "Facebook": 3,
+    "Threads": 2
+   },
+   "posts": {
+    "Telegram": 77,
+    "Threads": 33,
+    "Instagram": 15,
+    "Facebook": 9,
+    "YouTube": 4
+   },
+   "fails": {
+    "Telegram": 1,
+    "Threads weekly": 1,
+    "YouTube weekly": 1
+   }
+  },
+  "2026-12-28": {
+   "followers": {
+    "Telegram": 11,
+    "Instagram": 36,
+    "Facebook": 3,
+    "Threads": 3
+   },
+   "posts": {
+    "Telegram": 191,
+    "Facebook": 12,
+    "Threads": 47,
+    "Instagram": 16,
+    "YouTube": 4
+   },
+   "fails": {
+    "Instagram": 1
+   }
+  },
+  "2026-12-29": {
+   "followers": {
+    "Telegram": 11,
+    "Instagram": 36,
+    "Facebook": 3,
+    "Threads": 3
+   },
+   "posts": {
+    "Telegram": 181,
+    "Facebook": 12,
+    "Threads": 44,
+    "Instagram": 16,
+    "YouTube": 4
+   },
+   "fails": {
+    "Telegram": 2,
+    "Instagram reel": 1
+   }
+  },
+  "2026-12-30": {
+   "followers": {
+    "Telegram": 11,
+    "Instagram": 36,
+    "Facebook": 3,
+    "Threads": 3
+   },
+   "posts": {
+    "Telegram": 194,
+    "Facebook": 13,
+    "Threads": 49,
+    "Instagram": 17,
+    "YouTube": 5
+   },
+   "fails": {
+    "Telegram": 5,
+    "Instagram": 2
+   }
+  },
+  "2026-12-31": {
+   "followers": {
+    "Telegram": 11,
+    "Instagram": 36,
+    "Facebook": 3,
+    "Threads": 3
+   },
+   "posts": {
+    "Telegram": 163,
+    "Facebook": 13,
+    "Threads": 50,
+    "Instagram": 16,
+    "YouTube": 5
+   },
+   "fails": {
+    "Telegram": 3,
+    "Instagram": 2
+   }
+  },
+  "2027-01-01": {
+   "followers": {
+    "Telegram": 11,
+    "Instagram": 36,
+    "Facebook": 3,
+    "Threads": 3
+   },
+   "posts": {
+    "Telegram": 50,
+    "Facebook": 12,
+    "Threads": 32,
+    "Instagram": 16,
+    "YouTube": 5
+   },
+   "fails": {}
+  }
+ },
+ "report_day": "2027-01-01"
+}
